@@ -1,5 +1,6 @@
 ---
 series_id: enterprise-architecture
+series_type: non_fiction
 title: Enterprise Architecture in Practice
 author: Gary Wallage
 genre: Non-Fiction / Enterprise Architecture & AI Strategy
