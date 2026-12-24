@@ -27,9 +27,9 @@ status: active
 
 # Enterprise Architecture in Practice — Series Bible
 
-**Author:** Gary (David) Wallage (`https://www.linkedin.com/in/garywallage/`)  
+**Author:** Gary (David) Wallage (born 1970 · [LinkedIn](https://www.linkedin.com/in/garywallage/) · [GitHub](https://github.com/gdwallage) · [Quattro Technology Ltd](https://www.quattrotech.co.uk/))  
 **Audience:** Enterprise Architects, Solution Architects, CIOs, CTOs, Heads of Change, and Senior Engineering Leaders.  
-**Core Thesis:** Architecture is no longer about drawing static maps of the territory—it is about connecting strategy to **live operational reality** so organisations can govern complex change, rationalise legacy estates, and deploy agentic AI safely.
+**Core Thesis:** Architecture is no longer about drawing static maps of the territory—it is about connecting strategy to **live operational reality** so organisations can govern complex change, rationalise legacy estates, and deploy agentic AI safely. Written from a 35-year practitioner perspective and an openly autistic ("spiky profile") systems-thinking lens.
 
 ## Planned Book Line-Up
 1. **Book 1: *From Disconnected Silos to Live Operational Reality*** — Moving EA from stale spreadsheets to a unified CMDB/CSDM foundation (APM, TPM, automated rationalisation, and real-time governance).
