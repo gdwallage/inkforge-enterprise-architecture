@@ -32,11 +32,17 @@ status: active
 **Audience:** Enterprise Architects, Solution Architects, CIOs, CTOs, Heads of Change, and Senior Engineering Leaders.  
 **Core Thesis:** Architecture is no longer about drawing static maps of the territory—it is about connecting strategy to **live operational reality** so organisations can govern complex change, rationalise legacy estates, and deploy agentic AI safely. Written from a 35-year practitioner perspective and an openly autistic ("spiky profile") systems-thinking lens.
 
-## Planned Book Line-Up
-1. **Book 1: *From Disconnected Silos to Live Operational Reality*** — Moving EA from stale spreadsheets to a unified CMDB/CSDM foundation (APM, TPM, automated rationalisation, and real-time governance).
-2. **Book 2: *I Read 1,000+ Pages of Enterprise Frameworks So You Don't Have To*** — A pragmatic practitioner's field guide to combining TOGAF 9/10, ArchiMate 3, TBM, SAFe Lean Portfolio Management, and Architecture Decision Records (ADRs) without drowning in ceremony.
-3. **Book 3: *Agentic AI Inside Regulated Enterprises*** — Designing safe, inspectable, ISO/IEC 42001 & 27001-aligned AI adoption programmes (*AI@Work*) and air-gapped demonstration/deployment architectures (*Frontier Deployment Engine*) for banks and government.
-4. **Book 4: *The T-Shaped Architect & The Spiky Profile*** — Leading multi-disciplinary architecture practices, thriving with neurodivergent systems thinking, and moving from "vibe coding" back to intentional architecture.
+## Complete 10-Book Series Plan
+1. **Book 1: *From Disconnected Silos to Live Operational Reality*** (`book-01-from-silos-to-live-reality`) — Moving EA from stale spreadsheets to a unified CMDB/CSDM foundation (ServiceNow APM/TPM, automated rationalisation, real-time governance).
+2. **Book 2: *I Read 1,000+ Pages of Enterprise Frameworks So You Don't Have To*** (`book-02-enterprise-frameworks-without-the-fog`) — Distilling TOGAF 9/10, ArchiMate 3, TBM, SAFe Lean Portfolio Management, COBIT, and Operating Model Canvas into usable Monday-morning practice.
+3. **Book 3: *Agentic AI Inside Regulated Enterprises*** (`book-03-agentic-ai-in-regulated-enterprises`) — ISO/IEC 42001 & 27001 governance, CTO-sponsored *AI@Work* adoption baselines, and air-gapped custody architectures (*Frontier Deployment Engine*) for banks and government.
+4. **Book 4: *The Design Authority That Actually Ships*** (`book-04-the-design-authority-that-ships`) — Stage-gated governance, Architecture Decision Records (ADRs), and managing technical and process "debt" alongside operating "interest".
+5. **Book 5: *Replacing Legacy ERP Without Breaking the Organisation*** (`book-05-legacy-erp-exit-playbook`) — Real-world lessons from Oracle EBS replacement (SHARP), mandating compliant identity (GOV.UK One Login), and surviving Systems Integrator politics.
+6. **Book 6: *Cloud, FinOps & Stopping the £1.8M Overspend*** (`book-06-cloud-finops-and-cost-control`) — Hybrid AWS/Azure foundations (pan-Defra Cloud Ecosystem), Office 365 breakout savings, revenue recovery modelling, and commercial discipline for architects.
+7. **Book 7: *From Vibe Coding Back to Intentional Architecture*** (`book-07-from-vibe-coding-to-intentional-architecture`) — Why generative AI turns engineers into architects, raises the stakes for system boundaries, and makes information architecture (Natural Person vs. Legal Entity) non-negotiable.
+8. **Book 8: *The T-Shaped Architect & The Spiky Profile*** (`book-08-the-t-shaped-architect-and-spiky-profile`) — Building high-trust neurodiverse architecture practices, enabling autistic systems-thinking peaks, managing the social battery, and normalising the spikes.
+9. **Book 9: *Practical AI for SMEs: No Hype, Just Margin*** (`book-09-practical-ai-for-smes`) — Translating enterprise-grade AI governance and automation (RPA/Blue Prism to modern agents) into pragmatic, affordable wins for UK small and medium businesses (*Quattro Technology Ltd* field guide).
+10. **Book 10: *Thirty-Five Years in the Room*** (`book-10-thirty-five-years-in-the-room`) — Architectural war stories and timeless lessons from Heathrow Terminal 5 (£4bn), Inland Revenue's 69,000-workstation NT rollout, Defra EU Exit, IBM $100M insurance delivery, and briefing Ministers and boards.
 
 ## Non-Negotiable Editorial Rules
 - **British English** throughout (`programme`, `organisation`, `rationalisation`, `optimise`, `£`).
