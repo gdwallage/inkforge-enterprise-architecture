@@ -7,27 +7,28 @@ title: De-AI & Line-Edit (Sepia / Humanizer) — From Disconnected Silos to Live
   Reality
 book_id: book-01-from-silos-to-live-reality
 status: open
-open_actions: 26
+open_actions: 32
 completed_actions: 0
 chapters_reviewed:
 - 01-why-traditional-ea-fails-in-the-boardroom
 - 02-maps-vs-gps-the-live-operational-reality-model
 - 03-frameworks-without-the-fog
 - 04-usage-driven-application-rationalisation
+- 05-the-design-authority-that-ships
 has_markup: true
-updated_at: '2026-12-27T02:09:31.480853+00:00'
-chapter_path: enterprise-architecture/book-01-from-silos-to-live-reality/chapters/04-usage-driven-application-rationalisation.md
-latest_diff_path: enterprise-architecture/book-01-from-silos-to-live-reality/reviews/.diffs/04-usage-driven-application-rati-de-ai-line-edit.diff.json
+updated_at: '2026-12-27T02:11:46.972486+00:00'
+chapter_path: enterprise-architecture/book-01-from-silos-to-live-reality/chapters/05-the-design-authority-that-ships.md
+latest_diff_path: enterprise-architecture/book-01-from-silos-to-live-reality/reviews/.diffs/05-the-design-authority-that-shi-de-ai-line-edit.diff.json
 applied: true
-quality_score: 94
-quality_score_before: 88
-added_words: 232
-removed_words: 410
+quality_score: 100
+quality_score_before: 100
+added_words: 168
+removed_words: 209
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** From Disconnected Silos to Live Operational Reality (`book-01-from-silos-to-live-reality`)
-**Status:** Open Actions · **Open Actions:** 26 (0 done) · **Chapters Reviewed:** 4
+**Status:** Open Actions · **Open Actions:** 32 (0 done) · **Chapters Reviewed:** 5
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -346,3 +347,65 @@ The editorial pass successfully transitions the text from a "Generative AI" styl
 ### Overall Narrative Shift
 The editorial pass moves the text from **"Synthetic Explanatory"** to **"Consultative Authority."** The original draft suffered from "AI-isms"—excessive transitional phrases, passive definitions, and flowery hypotheticals that create a distance between the writer and the reader. The "Humanizer" pass strips away this decorative layer, replacing it with a lean, active voice that respects the reader's time. The result is a narrative that feels less like a generated summary and more like a high-level briefing from a subject matter expert.
 <!-- /CHAPTER:04-usage-driven-application-rationalisation -->
+
+<!-- CHAPTER:05-the-design-authority-that-ships -->
+### The Design Authority That Ships (`05-the-design-authority-that-ships`)
+*Score:* 100 -> 100/100 · *Markup:* +168 / -209 words (10 passages) · *Status:* Applied · *Updated:* 2026-12-27 02:11 UTC
+
+### **Developmental & Continuity Editorial Audit**
+
+**Project:** *Enterprise Architecture in Practice*
+**Chapter:** 5 — *The Design Authority That Ships*
+**Author:** Gary Wallage
+**Current Mode:** CONTINUITY | **Heat Level:** 1/5
+
+---
+
+#### **1. British English & Voice Authenticity**
+*   **Status:** *Passable, but leaning towards "Global Corporate" rather than "British Executive."*
+*   **Observations:** The spelling is correct (`organisation`, `rationalisation`), but the cadence lacks the "understated authority" typical of a UK senior practitioner. It feels slightly "over-polished" in a way that mimics US-centric corporate coaching.
+*   **Specific Fixes:** 
+    *   Reduce the use of "In the heart of..." and "By implementing these strategies..."—these are high-frequency AI markers that dilute the author's 35-year authority.
+    *   The term "Stage-gates" is perfect for UK Gov/Finance contexts; ensure the distinction between "Governance" and "Bureaucracy" remains sharp.
+
+#### **2. Genre & POV Consistency**
+*   **Status:** *Consistent.*
+*   **Observations:** The POV is correctly positioned as a practitioner-led guide. However, the transition from "Technical Architecture" to "Town Halls" feels slightly jarring. In a book for CIOs/CTOs, "Town Halls" should be framed specifically as *Architecture Transparency* or *Stakeholder Alignment* rather than general corporate culture.
+
+#### **3. Knowledge-Asymmetry & Technical Accuracy**
+*   **Status:** *Minor Risk.*
+*   **Observations:** The text uses **ADR** to mean "Application Design Review." In many modern engineering circles (especially those influenced by the "Spiky Profile" mentioned in Ch 10), **ADR** stands for "Architecture Decision Record." 
+*   **Action:** Clarify that these are *Reviews* (the process) or ensure the distinction is clear so a technical reader doesn't assume you are referring to the lightweight documentation pattern.
+
+#### **4. Continuity & Pacing**
+*   **Bridge from Ch 4 (Usage-Driven Rationalisation):** The transition is logical. Ch 4 provides the *data* (telemetry); Ch 5 provides the *governance* to act on that data. 
+*   **Bridge to Ch 6 (Legacy Exit):** The chapter ends on a "cohesive reality" note. To set up Ch 6 (Legacy Exit), the conclusion of Ch 5 needs to hint at the *difficulty* of applying these "lightweight" gates to "heavy" legacy estates. If the gates work perfectly on new projects, why is the legacy exit still a "train wreck"? The "friction" of legacy needs to be teased here.
+
+#### **5. AI Slop & Cliché Detection**
+*   **High Alert:** 
+    *   *"In the heart of any enterprise lies..."* (Classic AI opening).
+    *   *"By implementing these strategies, organizations can..."* (Standard AI summary).
+    *   *"Not only... but also..."* (Used in the final paragraph; feels like a "wrap-up" move).
+    *   *"A cohesive, living reality"* (Abstract fluff).
+
+---
+
+### **Action Plan: `- [ ]`**
+
+- [ ] **Rewrite the Opening:** Remove "In the heart of any enterprise..." and replace with a direct, practitioner-led observation about the friction between "Architecture as a Map" and "Architecture as a Gatekeeper."
+- [ ] **Refine the ADR Definition:** Explicitly state "Application Design Reviews (ADRs)" to distinguish from "Architecture Decision Records" to avoid confusing the engineering audience.
+- [ ] **Tighten the "Town Hall" Section:** Reframe "Town Halls" as "Architecture Transparency Forums" or "Stakeholder Alignment Sessions" to keep the focus on the *Architecture* function rather than general HR/Culture.
+- [ ] **Inject "Practitioner Grit":** Replace "By implementing these strategies" with a more active, authoritative transition. (e.g., *"When these gates are calibrated correctly, the Design Authority stops being a bottleneck and starts becoming a catalyst."*)
+- [ ] **Strengthen the Ch 6 Bridge:** Add a concluding sentence to the chapter that acknowledges the "gravity" of legacy systems. (e.g., *"While these lightweight gates streamline the path for new initiatives, the true test of a robust Design Authority lies in its ability to navigate the 'gravity' of legacy estates—a challenge we explore in the next chapter."*)
+- [ ] **Sloptrim Pass:** Remove the "Not only... but also" construction in the final paragraph to ensure a punchier, more executive finish.
+
+#### Narrative Effect of Markup
+**Narrative Note**
+
+**Where / Beat:** Introduction / Problem Statement
+**What Changed:** Replaced the metaphorical opening ("In the heart of any enterprise lies...") with direct, industry-standard terminology ("Enterprise environments are defined by..."). Swapped the general term "challenges" for the specific "technical debt" and replaced the soft verb "explores" with the more decisive "outlines."
+**Narrative Effect:** This edit shifts the voice from a "storyteller" to a "subject matter expert." By removing the flowery prose and introducing "technical debt," the text immediately builds credibility with a technical audience. The pacing becomes more urgent and authoritative; it stops *describing* a situation and starts *diagnosing* a problem, positioning the subsequent solution (the design authority) as a necessary intervention rather than a theoretical exploration.
+
+**Overall Narrative Shift**
+The editorial pass moves the text away from a "soft" educational tone toward a "hard" professional authority. By stripping away decorative language and replacing it with precise architectural vocabulary, the narrative feels more grounded in reality. The shift transforms the chapter from a general overview into a strategic roadmap, establishing a more serious, high-stakes atmosphere that demands the reader's attention.
+<!-- /CHAPTER:05-the-design-authority-that-ships -->
