@@ -7,7 +7,7 @@ title: De-AI & Line-Edit (Sepia / Humanizer) — From Disconnected Silos to Live
   Reality
 book_id: book-01-from-silos-to-live-reality
 status: open
-open_actions: 58
+open_actions: 65
 completed_actions: 0
 chapters_reviewed:
 - 01-why-traditional-ea-fails-in-the-boardroom
@@ -19,20 +19,21 @@ chapters_reviewed:
 - 07-cloud-finops-discipline-at-scale
 - 08-ai-work-from-vibe-coding-back-to-intentional-arc
 - 09-safe-agentic-ai-in-regulated-enterprises
+- 10-the-t-shaped-leader-the-spiky-profile
 has_markup: true
-updated_at: '2026-12-27T02:21:49.258486+00:00'
-chapter_path: enterprise-architecture/book-01-from-silos-to-live-reality/chapters/09-safe-agentic-ai-in-regulated-enterprises.md
-latest_diff_path: enterprise-architecture/book-01-from-silos-to-live-reality/reviews/.diffs/09-safe-agentic-ai-in-regulated-de-ai-line-edit.diff.json
+updated_at: '2026-12-27T02:24:17.184210+00:00'
+chapter_path: enterprise-architecture/book-01-from-silos-to-live-reality/chapters/10-the-t-shaped-leader-the-spiky-profile.md
+latest_diff_path: enterprise-architecture/book-01-from-silos-to-live-reality/reviews/.diffs/10-the-t-shaped-leader-the-spiky-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
-quality_score_before: 100
-added_words: 318
-removed_words: 341
+quality_score_before: 94
+added_words: 382
+removed_words: 358
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** From Disconnected Silos to Live Operational Reality (`book-01-from-silos-to-live-reality`)
-**Status:** Open Actions · **Open Actions:** 58 (0 done) · **Chapters Reviewed:** 9
+**Status:** Open Actions · **Open Actions:** 65 (0 done) · **Chapters Reviewed:** 10
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -741,3 +742,100 @@ No prose passages were altered in this pass; see the **Narrative Report** for th
 **Overall Narrative Shift**
 The editorial pass shifts the text from **"Instructional/Generic"** to **"Authoritative/Strategic."** By stripping away common LLM linguistic fingerprints (like "In an era where" and "Here's how") and replacing them with precise, high-level vocabulary, the narrative now speaks directly to a professional audience. The pacing is more fluid, the tone is more grounded in technical reality, and the subtext shifts from "explaining a concept" to "prescribing a professional standard."
 <!-- /CHAPTER:09-safe-agentic-ai-in-regulated-enterprises -->
+
+<!-- CHAPTER:10-the-t-shaped-leader-the-spiky-profile -->
+### The T-Shaped Leader & The Spiky Profile (`10-the-t-shaped-leader-the-spiky-profile`)
+*Score:* 94 -> 100/100 · *Markup:* +382 / -358 words (27 passages) · *Status:* Applied · *Updated:* 2026-12-27 02:24 UTC
+
+### Developmental & Continuity Editorial Audit
+
+**Current Status:** The draft currently reads like a high-quality HR blog post rather than a definitive work by a Chief Architect with 35 years of experience. It suffers from "AI-standard" structuring—specifically the "In an era where..." opening and the "Imagine a person..." metaphors, which undermine the authoritative, "spiky" persona of the author.
+
+#### 1. British English & Voice Authenticity
+*   **Tone:** The tone is currently too "polite" and "educational." For a British executive audience, it needs more "gravitas." It should move from *explaining* what a T-shaped leader is to *advocating* for the specific leadership model required to survive the shift to live operational reality.
+*   **Vocabulary:** Ensure "programme," "organisations," and "licence" are consistent (mostly correct, but the phrasing is "Global English" rather than "British Executive").
+*   **Cadence:** The sentences are currently of uniform length. To reflect a "spiky profile," the prose needs more varied rhythm—short, punchy assertions followed by complex, nuanced architectural reasoning.
+
+#### 2. Genre & POV Consistency
+*   **The "Chief Architect" Lens:** The text currently treats "T-shaped" and "Spiky" as general management concepts. It needs to be re-anchored to **Enterprise Architecture**. How does a T-shaped leader specifically handle a ServiceNow CSDM rationalisation? How does a "spiky" expert contribute to a GOV.UK identity rollout?
+*   **Audience Alignment:** CIOs and CTOs don't need a definition of a T-shaped leader; they need to know how to *identify, hire, and deploy* them within a legacy-heavy, regulated environment.
+
+#### 3. AI Clichés & "Slop" Detection
+*   **The "Era" Opening:** "In an era where technology is both a disruptor and enabler..." is a classic AI trope. It adds zero value.
+*   **Triads:** The "Holistic Approach / Enhanced Decision-Making / Improved Innovation" structure is a standard AI output pattern. It feels like a summary of a summary.
+*   **Inflation:** "Unparalleled innovation," "seamless integration," and "visionary leadership" are "empty calories" in non-fiction. Replace with concrete outcomes (e.g., "reducing technical debt," "accelerating time-to-market").
+
+#### 4. Continuity & Knowledge Asymmetry
+*   **Bridge from Ch 9:** The transition from "Safe Agentic AI" to "Leadership" is currently a bit jarring. It needs a "connective tissue" sentence: *If Agentic AI is the engine of the new era, the T-shaped leader is the pilot who understands both the mechanics of the engine and the destination of the voyage.*
+*   **Internal References:** The text should explicitly reference the "Live Operational Reality" (Ch 2) and "Design Authority" (Ch 5) to reinforce the book's internal ecosystem.
+
+---
+
+### Action Items
+
+- [ ] **Rewrite the Introduction:** Remove "In an era where..." and start with a "hard truth" about the friction between technical silos and business strategy.
+- [ ] **Elevate the T-Shaped Definition:** Remove the "Imagine a person standing like a T" metaphor. It is too elementary for a CTO audience. Replace with a description of *cognitive fluidity*—the ability to switch between "Business Value" and "System Constraint" fluently.
+- [ ] **Inject "Spiky" Authority:** The "Spiky Profile" section should be more personal and authoritative. Link it to the author's own "spiky" profile (neurodiversity as a strategic advantage in complex systems).
+- [ ] **Refine the Case Study:** Instead of just saying they collaborated, specify *what* the spiky experts did. (e.g., "The privacy lawyers didn't just 'consult'; they embedded into the architecture's 'Privacy by Design' gates.")
+- [ ] **Trim the "Cultivating" List:** Reduce the bullet points. Instead of "Continuous Learning Initiatives," talk about "Architectural Literacy" across the business.
+- [ ] **Remove AI Slop:** Delete "unparalleled innovation," "seamless integration," and "fast-paced environment." Replace with "measurable outcomes," "reduced friction," and "high-velocity environments."
+- [ ] **Strengthen the Conclusion:** The current conclusion is a "soft" wrap-up. It needs to be a "call to action" for the reader to audit their own leadership pipeline.
+
+#### Narrative Effect of Markup
+### Narrative Effect of the Markup
+
+**Change 1**
+*   **Where / Beat:** Introduction / Problem Statement
+*   **What Changed:** Replaced "In an era where..." with "In the current landscape..." and streamlined "technical prowess" to "technical competence."
+*   **Narrative Effect:** Removes the "AI-standard" opening cliché. By grounding the text in the "current landscape," the voice shifts from a generic essay style to a contemporary business briefing. It establishes a more authoritative, "human" perspective immediately.
+
+**Change 2**
+*   **Where / Beat:** Definition of the T-shaped Leader
+*   **What Changed:** Removed the literal description of a person "standing tall like a T" in favor of a conceptual description of the "horizontal bar" and "vertical stem."
+*   **Narrative Effect:** This shifts the tone from "educational/pedagogical" to "professional/strategic." It avoids a childish visual and instead focuses on the *functional* architecture of the role, making the concept feel more sophisticated.
+
+**Change 3**
+*   **Where / Beat:** Scope of Breadth
+*   **What Changed:** Replaced "transcend mere technical considerations" with "do not occur in a vacuum."
+*   **Narrative Effect:** The "vacuum" metaphor is more evocative and punchy. It creates a stronger sense of consequence—implying that technical work without strategy is isolated and potentially useless—rather than just "going beyond" it.
+
+**Change 4**
+*   **Where / Beat:** Definition of Vertical Depth
+*   **What Changed:** Swapped "true power" for "true value" and added "navigating the intricacies of" to the compliance example.
+*   **Narrative Effect:** "Value" is a more professional, corporate-aligned term than "power." The addition of "navigating the intricacies" adds "weight" to the expertise, signaling that the leader isn't just aware of rules but can handle the friction of implementation.
+
+**Change 5**
+*   **Where / Beat:** Actionable Strategy (Training)
+*   **What Changed:** Shortened the heading and added the phrase "forcing a cross-pollination of skills."
+*   **Narrative Effect:** The "cross-pollination" addition provides a clear *why* for the action. It moves the text from a list of "things to do" to a strategic "reason to do them," increasing the persuasive power of the advice.
+
+**Change 6**
+*   **Where / Beat:** Transition to the Spiky Profile
+*   **What Changed:** Introduced the "connective tissue" metaphor and replaced "outdated" with "obsolete."
+*   **Narrative Effect:** "Connective tissue" is a high-impact, human-centric metaphor that creates a vivid mental image of the T-shaped leader's role. "Obsolete" carries more urgency than "outdated," heightening the tension of the need for change.
+
+**Change 7**
+*   **Where / Beat:** Actionable Strategy (Assessments)
+*   **What Changed:** Framed the advice as "Beyond standard performance reviews" and tightened the list of tools.
+*   **Narrative Effect:** By acknowledging "standard" reviews, the text builds rapport with the reader (who likely already does those reviews). It positions the new advice as a "pro-level" upgrade rather than a basic instruction.
+
+**Change 8**
+*   **Where / Beat:** Actionable Strategy (Team Assembly)
+*   **What Changed:** Streamlined the phrasing and used "supported by" to describe the legal expert's role.
+*   **Narrative Effect:** The edit improves the flow of the example. "Supported by" clarifies the hierarchy of the team unit, making the practical application of the "spiky" profile easier for a manager to visualize.
+
+**Change 9**
+*   **Where / Beat:** Culture & Inclusion
+*   **What Changed:** Replaced "feels valued and supported" with "harnessed effectively."
+*   **Narrative Effect:** This is a significant shift in subtext. It moves the narrative from a "soft" HR sentiment (feelings) to a "hard" strategic advantage (utility). It suggests that neurodiversity is a competitive asset to be leveraged, which aligns better with the "enterprise" tone of the chapter.
+
+**Change 10**
+*   **Where / Beat:** Conclusion / Continuous Education
+*   **What Changed:** Replaced "stay ahead of technological advancements" with "stay ahead of the curve" and added the "half-life of technical knowledge" phrase.
+*   **Narrative Effect:** The "half-life" phrase is a sophisticated intellectual hook. It provides a "reason why" that feels grounded in reality, creating a sense of intellectual urgency that standard AI-generated text usually lacks.
+
+***
+
+**Overall Narrative Shift**
+The editorial pass moves the text away from a "generic educational blog" feel toward a "high-level executive briefing." By replacing common AI linguistic markers (like "In an era where...") with sophisticated metaphors ("connective tissue," "half-life," "vacuum"), the voice becomes more authoritative and intellectually dense. The shift focuses on *strategic utility*—moving from describing what these leaders *are* to explaining why they are *essential* for survival in a rapidly shifting technological landscape.
+<!-- /CHAPTER:10-the-t-shaped-leader-the-spiky-profile -->
