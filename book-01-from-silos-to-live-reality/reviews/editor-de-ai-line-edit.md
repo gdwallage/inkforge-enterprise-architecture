@@ -7,7 +7,7 @@ title: De-AI & Line-Edit (Sepia / Humanizer) — From Disconnected Silos to Live
   Reality
 book_id: book-01-from-silos-to-live-reality
 status: open
-open_actions: 52
+open_actions: 58
 completed_actions: 0
 chapters_reviewed:
 - 01-why-traditional-ea-fails-in-the-boardroom
@@ -18,20 +18,21 @@ chapters_reviewed:
 - 06-legacy-exit-without-the-train-wreck
 - 07-cloud-finops-discipline-at-scale
 - 08-ai-work-from-vibe-coding-back-to-intentional-arc
+- 09-safe-agentic-ai-in-regulated-enterprises
 has_markup: true
-updated_at: '2026-12-27T02:19:11.278963+00:00'
-chapter_path: enterprise-architecture/book-01-from-silos-to-live-reality/chapters/08-ai-work-from-vibe-coding-back-to-intentional-arc.md
-latest_diff_path: enterprise-architecture/book-01-from-silos-to-live-reality/reviews/.diffs/08-ai-work-from-vibe-coding-back-de-ai-line-edit.diff.json
-applied: false
+updated_at: '2026-12-27T02:21:49.258486+00:00'
+chapter_path: enterprise-architecture/book-01-from-silos-to-live-reality/chapters/09-safe-agentic-ai-in-regulated-enterprises.md
+latest_diff_path: enterprise-architecture/book-01-from-silos-to-live-reality/reviews/.diffs/09-safe-agentic-ai-in-regulated-de-ai-line-edit.diff.json
+applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 0
-removed_words: 0
+added_words: 318
+removed_words: 341
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** From Disconnected Silos to Live Operational Reality (`book-01-from-silos-to-live-reality`)
-**Status:** Open Actions · **Open Actions:** 52 (0 done) · **Chapters Reviewed:** 8
+**Status:** Open Actions · **Open Actions:** 58 (0 done) · **Chapters Reviewed:** 9
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -650,3 +651,93 @@ The editorial pass successfully transitions the text from **"AI-generated corpor
 #### Narrative Effect of Markup
 No prose passages were altered in this pass; see the **Narrative Report** for the editor's commentary and checklist.
 <!-- /CHAPTER:08-ai-work-from-vibe-coding-back-to-intentional-arc -->
+
+<!-- CHAPTER:09-safe-agentic-ai-in-regulated-enterprises -->
+### Safe Agentic AI in Regulated Enterprises (`09-safe-agentic-ai-in-regulated-enterprises`)
+*Score:* 100 -> 100/100 · *Markup:* +318 / -341 words (20 passages) · *Status:* Applied · *Updated:* 2026-12-27 02:21 UTC
+
+### Editorial Audit: Chapter 9 — Safe Agentic AI in Regulated Enterprises
+
+**Current Status:** Draft Review
+**Heat Level:** 1/5 (Analytical/Developmental)
+**Author Voice Alignment:** Moderate (Needs more "practitioner grit" and less "white paper" polish).
+
+---
+
+### 1. British English & Realism Audit
+*   **Spelling/Grammar:** Correct (e.g., *organisation*, *licence*).
+*   **Terminology:** The use of "Security teams" is standard, but in a UK Government/Finance context, referencing the **CISO office** or **Information Assurance (IA)** units adds a layer of authentic "insider" texture.
+*   **Realism Check:** The "Air-Gapped" section feels slightly academic. In modern UK Gov/Finance (especially with the move toward Cloud/Hybrid mentioned in Ch 7), a "physical air-gap" is increasingly rare for agentic AI. The text should distinguish between **Physical Isolation** and **Logical/Network Segmentation** (e.g., VPC peering restrictions, private links) to maintain credibility with senior architects.
+
+### 2. AI Cliché & "Slop" Detection
+*   **§1 Staging/Inflation:** "In an era where..." is a classic AI opening. It signals importance without adding a fact.
+*   **§2 Triads:** "Security, privacy, or regulatory compliance" and "legal, ethical, and technical norms" are repetitive structural patterns.
+*   **§3 Inflation:** "Unprecedented insights," "transformative power," and "meticulously aligning" are high-frequency AI "filler" words that dilute Gary’s authoritative, 35-year-experience voice.
+*   **§4 Wrong Reader:** The definition of an "air-gap" is likely unnecessary for a CTO/Enterprise Architect audience. They know what it is; they need to know how to *architect* it for an agentic workflow.
+
+### 3. Continuity & Knowledge Asymmetry
+*   **Bridge from Ch 8:** The transition from "Vibe Coding" to "ISO 42001" is a bit abrupt. We need to lean harder into the *intentionality* mentioned in the previous chapter.
+*   **Bridge to Ch 10:** The "Building Trust" section is the perfect setup for the "T-Shaped Leader." It should emphasize that trust is a human/leadership outcome of a technical architecture.
+*   **Knowledge Leak:** The text treats "Agentic AI" as a monolith. To align with the "Live Operational Reality" premise (CMDB/CSDM), the AI's *grounding* in the CMDB needs to be more explicit. How does the agent interact with the live CI data?
+
+---
+
+### 4. Developmental Action Items
+
+- [ ] **Rewrite the Opening:** Delete "In an era where..." Start with the friction. *Example: "For the Chief Architect in a regulated space, the 'move fast and break things' ethos of generative AI hits a brick wall of compliance reality."*
+- [ ] **Refine "Air-Gapped Inspection":** Clarify that in a modern hybrid estate, this often refers to **Isolated Execution Environments (IEEs)** or **Confidential Computing** nodes rather than just "disconnected wires."
+- [ ] **Inject Practitioner Grit:** Replace "Security teams often hold a cautious stance" with a more nuanced observation of the *friction* between the "Innovation" budget and the "Risk" budget.
+- [ ] **Strengthen the CMDB Link:** Explicitly state that agentic AI is only as safe as the data it is grounded in. If the CMDB (the "Live Operational Reality") is messy, the agent's actions will be unpredictable.
+- [ ] **Trim the "What is ISO" content:** The audience knows what ISO 27001 is. Shift the focus from *what* the standards are to *how* to map the specific controls of 42001 onto an existing 27001 framework.
+- [ ] **Tone Adjustment:** Move from "Educational" to "Prescriptive." Use more "should" and "must" regarding architectural decisions, and fewer "could" and "might" regarding possibilities.
+
+---
+
+### 5. Suggested "Humanised" Rewrite Snippet (Intro & Air-Gap)
+
+*Original:* "In an era where artificial intelligence (AI) is becoming a critical component of enterprise operations, the challenge for regulated enterprises is not just about leveraging its benefits but doing so safely and effectively within stringent compliance frameworks."
+
+*Suggested Rewrite:* "The transition from 'chatbots' to 'agentic AI'—systems capable of executing multi-step workflows autonomously—introduces a significant friction point for regulated enterprises. In UK Government and Financial Services, the mandate is clear: innovation cannot come at the expense of integrity. To move from experimental 'vibe coding' to production-grade agentic workflows, we must anchor the AI in a framework of intentional architecture, specifically leveraging ISO/IEC 42001 and 27001 not as hurdles, but as the blueprint for safe deployment."
+
+*Original:* "An air-gap refers to a physical isolation between networks..."
+
+*Suggested Rewrite:* "While the term 'air-gap' traditionally implies physical isolation, in the context of modern agentic AI, we are looking at 'Logical Air-Gapping' and 'Isolated Execution Environments.' For a system interacting with sensitive CMDB data, this means ensuring the agent's reasoning engine operates in a restricted zone—utilising Hardware Security Modules (HSMs) and strictly defined egress points—to ensure that even an autonomous agent cannot 'wander' into unauthorized network segments."
+
+#### Narrative Effect of Markup
+### Narrative Effect of the Markup
+
+**Change 1**
+*   **Where / Beat:** Chapter Introduction / Problem Statement
+*   **What Changed:** Removed the "In an era where..." preamble; streamlined the definition of agentic AI.
+*   **Narrative Effect:** Eliminates the "AI-generated" essay trope. By removing the sweeping, generic opening, the text immediately adopts a more authoritative, executive tone. It shifts the focus from a broad observation to a specific professional challenge.
+
+**Change 2**
+*   **Where / Beat:** Industry Context / Landscape Analysis
+*   **What Changed:** Replaced "unprecedented insights" with "data synthesis"; swapped "complex hurdles" for "high-stakes sectors."
+*   **Narrative Effect:** Moves the text from "marketing hype" to "technical precision." Using "data synthesis" instead of "insights" grounds the narrative in actual enterprise utility, making the author sound like a practitioner rather than a generalist.
+
+**Change 3**
+*   **Where / Beat:** Technical Requirements (Air-Gapping)
+*   **What Changed:** Reframed the air-gap definition from a standalone "dictionary" entry into a "prerequisite" for the system.
+*   **Narrative Effect:** Improves narrative flow by removing the "textbook" pause. Instead of stopping to define a term for a novice, the edit assumes a level of professional competence, focusing on the *strategic necessity* of the isolation rather than the definition of the word.
+
+**Change 4**
+*   **Where / Beat:** Framework Overview (ISO Standards)
+*   **What Changed:** Replaced the informal "Here’s how:" with "This integration is achieved through four key pillars."
+*   **Narrative Effect:** Elevates the perceived weight of the framework. "Key pillars" suggests a robust, architectural foundation, which aligns better with the gravity of ISO compliance than a simple instructional list.
+
+**Change 5**
+*   **Where / Beat:** Stakeholder Management / Trust Building
+*   **What Changed:** Added nuance to the security team’s perspective (past failures, constant pressure) and replaced "Trust is crucial" with "Securing buy-in."
+*   **Narrative Effect:** Adds psychological depth and empathy. By acknowledging the *reasons* for security teams' caution (past trauma/pressure), the text feels less like a "how-to" guide and more like a sophisticated piece of organizational strategy.
+
+**Change 6**
+*   **Where / Beat:** Case Study Introduction
+*   **What Changed:** Removed the "A practical case study involves..." lead-in in favor of a direct statement about the platform.
+*   **Narrative Effect:** Creates a seamless transition into the evidence. It moves the narrative from "I am about to tell you a story" to "Here is the proof," making the case study feel like an integrated part of the argument rather than a separate appendix.
+
+***
+
+**Overall Narrative Shift**
+The editorial pass shifts the text from **"Instructional/Generic"** to **"Authoritative/Strategic."** By stripping away common LLM linguistic fingerprints (like "In an era where" and "Here's how") and replacing them with precise, high-level vocabulary, the narrative now speaks directly to a professional audience. The pacing is more fluid, the tone is more grounded in technical reality, and the subtext shifts from "explaining a concept" to "prescribing a professional standard."
+<!-- /CHAPTER:09-safe-agentic-ai-in-regulated-enterprises -->
