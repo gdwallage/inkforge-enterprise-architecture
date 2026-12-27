@@ -1,7 +1,7 @@
 # Reviews & Editorial Scorecard — From Disconnected Silos to Live Operational Reality
 
 - **Average Reader Score:** _Pending_
-- **Total Open Editor Actions:** **19**
+- **Total Open Editor Actions:** **26**
 
 ## Reader Reviews & Scores
 | Reader Style | Status | Chapters Reviewed | Score |
@@ -15,7 +15,7 @@
 ## Editor Reports & Action Items
 | Editor Style | Status | Chapters Reviewed | Actions |
 | :--- | :--- | :---: | :--- |
-| [De-AI & Line-Edit (Sepia / Humanizer)](./editor-de-ai-line-edit.md) | open | 3 | **19** open / 0 done |
+| [De-AI & Line-Edit (Sepia / Humanizer)](./editor-de-ai-line-edit.md) | open | 4 | **26** open / 0 done |
 | [UK West Midlands Voice & Dialogue](./editor-uk-voice-polish.md) | pending | 0 | **0** open / 0 done |
 | [Pacing, Tension & Scene Hooks](./editor-pacing-hooks.md) | pending | 0 | **0** open / 0 done |
 | [Continuity, Ground Rules & Secrets Audit](./editor-continuity-audit.md) | pending | 0 | **0** open / 0 done |

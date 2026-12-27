@@ -7,26 +7,27 @@ title: De-AI & Line-Edit (Sepia / Humanizer) — From Disconnected Silos to Live
   Reality
 book_id: book-01-from-silos-to-live-reality
 status: open
-open_actions: 19
+open_actions: 26
 completed_actions: 0
 chapters_reviewed:
 - 01-why-traditional-ea-fails-in-the-boardroom
 - 02-maps-vs-gps-the-live-operational-reality-model
 - 03-frameworks-without-the-fog
+- 04-usage-driven-application-rationalisation
 has_markup: true
-updated_at: '2026-12-27T02:07:07.228851+00:00'
-chapter_path: enterprise-architecture/book-01-from-silos-to-live-reality/chapters/03-frameworks-without-the-fog.md
-latest_diff_path: enterprise-architecture/book-01-from-silos-to-live-reality/reviews/.diffs/03-frameworks-without-the-fog-de-ai-line-edit.diff.json
+updated_at: '2026-12-27T02:09:31.480853+00:00'
+chapter_path: enterprise-architecture/book-01-from-silos-to-live-reality/chapters/04-usage-driven-application-rationalisation.md
+latest_diff_path: enterprise-architecture/book-01-from-silos-to-live-reality/reviews/.diffs/04-usage-driven-application-rati-de-ai-line-edit.diff.json
 applied: true
-quality_score: 100
-quality_score_before: 100
-added_words: 223
-removed_words: 248
+quality_score: 94
+quality_score_before: 88
+added_words: 232
+removed_words: 410
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** From Disconnected Silos to Live Operational Reality (`book-01-from-silos-to-live-reality`)
-**Status:** Open Actions · **Open Actions:** 19 (0 done) · **Chapters Reviewed:** 3
+**Status:** Open Actions · **Open Actions:** 26 (0 done) · **Chapters Reviewed:** 4
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -272,3 +273,76 @@ The draft is structurally sound but suffers from "AI-standard" prose—it is too
 **Overall Narrative Shift**
 The editorial pass successfully transitions the text from a "Generative AI" style—characterized by conversational filler, hypothetical scenarios, and tentative "should" statements—to a "Professional Authority" style. The pacing has been tightened by removing meta-commentary, and the voice has been hardened to sound like a seasoned practitioner. The subtext has shifted from *explaining* Enterprise Architecture to *commanding* a specific, high-standard approach to it.
 <!-- /CHAPTER:03-frameworks-without-the-fog -->
+
+<!-- CHAPTER:04-usage-driven-application-rationalisation -->
+### Usage-Driven Application Rationalisation (`04-usage-driven-application-rationalisation`)
+*Score:* 88 -> 94/100 · *Markup:* +232 / -410 words (17 passages) · *Status:* Applied · *Updated:* 2026-12-27 02:09 UTC
+
+### Developmental & Continuity Editorial Audit
+
+**Current Mode:** CONTINUITY
+**Scene Heat Level:** 1/5 (Professional/Authoritative)
+
+---
+
+#### 1. Voice & Tone Audit (British Executive Non-Fiction)
+*   **AI Cliché Detection:** High. The text suffers from "Staging" (§1) and "Inflation" (§3). Phrases like *"In the realm of,"* *"However, the advent of,"* *"Imagine a scenario,"* and *"In conclusion"* are classic AI linguistic markers that dilute Gary’s 35-year authority.
+*   **British English Authenticity:** The spelling is correct (rationalisation, organisation), but the *cadence* is too "smooth." It lacks the understated, pragmatic "no-nonsense" tone of a UK Chief Architect. It reads like a brochure; it needs to read like a briefing.
+*   **Author Persona Alignment:** The text is currently too "safe." Gary’s profile suggests a "spiky" expertise. The writing should lean harder into the *frustration* of the status quo (the "silos") and the *rigour* of the solution.
+
+#### 2. Continuity & Pacing
+*   **Bridge from Ch 3:** The transition is weak. Chapter 3 ends on "distilling complex frameworks into actionable strategies." Chapter 4 should open by immediately applying that "distillation" to the specific problem of application sprawl. It currently resets the scene too broadly.
+*   **Bridge to Ch 5:** The conclusion of Ch 4 mentions "steering us toward... solutions," but it fails to set up the *governance* of those solutions. It needs a "hook" that points toward the Design Authority (Ch 5) as the mechanism that prevents the "data-driven science" from being hijacked by the very politics the chapter seeks to avoid.
+*   **Pacing:** The "Playbook" section is structurally sound but lacks "practitioner weight." It describes *what* to do, but not the *friction* of doing it in a regulated environment (e.g., dealing with "shadow IT" or "legacy-locked" departments).
+
+#### 3. Knowledge-Asymmetry & Technical Depth
+*   **ServiceNow/CSDM Integration:** Since Gary’s profile highlights ServiceNow APM/CSDM, the text should be more specific. Instead of "Corporate Service Desk Management (CSDM) system," it should refer to the **Common Service Data Model (CSDM)** specifically, as that is the standard terminology for the "live operational reality" mentioned in the book's premise.
+*   **AI-Assisted Scoring:** This section is slightly "fluffy." To maintain authority, it should briefly mention *how* (e.g., "clustering algorithms to identify redundant functional overlaps" rather than "identifying patterns and anomalies").
+
+---
+
+#### 4. Specific "Slop" & AI Patterns Identified
+*   **§1 (Staging):** *"In the realm of enterprise architecture..."* (Delete. Start with the problem.)
+*   **§3 (Inflation):** *"transform application rationalisation... into a precise science"* (Overstated. Use: "move from subjective guesswork to a data-led methodology.")
+*   **§4 (Formatting by Rule):** The "Playbook" uses standard bolding/numbering that feels like a generic list. It needs more "Actionable Playbook" grit.
+
+---
+
+### Action Items
+
+- [ ] **Rewrite the Opening:** Remove "In the realm of..." and the "However, the advent of..." sentence. Start with a punchy statement about the "political tax" of manual application inventories.
+- [ ] **Correct Technical Terminology:** Ensure "CSDM" is correctly identified as the *Common Service Data Model* to align with the ServiceNow expertise in the bio.
+- [ ] **Inject "Practitioner Grit":** In the "Subjectivity and Bias" section, add a specific reference to the "Excel-based inventory" or "legacy-locked" mindset common in UK Government/Finance.
+- [ ] **Refine the AI Section:** Replace "Machine learning algorithms can process vast amounts of data" (generic) with a more specific architectural outcome, such as "automated identification of functional redundancy across the estate."
+- [ ] **Strengthen the Bridge to Ch 5:** End the chapter by noting that while data provides the *evidence* for rationalisation, a robust Design Authority provides the *authority* to execute it.
+- [ ] **Tone Polish:** Scan for and remove "Imagine a scenario" and "In conclusion." Replace with direct, authoritative transitions.
+- [ ] **British English Check:** Ensure "programme" (if used) and "organisations" remain consistent, and ensure the "West Midlands/UK Executive" understated tone is maintained (less "exclamation," more "evidence").
+
+#### Narrative Effect of Markup
+### Narrative Notes: De-AI & Line-Edit Pass
+
+**Change 1**
+*   **Where / Beat:** Introduction / Problem Statement.
+*   **What Changed:** Removed "In the realm of" and "the advent of" filler; tightened the description of legacy systems and the transition to "live" reality.
+*   **Narrative Effect:** This removes the "AI-generated" veneer of grandiosity. By starting with the subject (Enterprise architecture) rather than a prepositional phrase, the voice becomes more authoritative and direct. It shifts the tone from a detached academic observation to a professional, problem-solving stance.
+
+**Change 2**
+*   **Where / Beat:** The "Subjectivity" Problem.
+*   **What Changed:** Replaced the "Imagine sitting around a conference table" hypothetical with a direct contrast between "boardroom debate" and "objective criteria."
+*   **Narrative Effect:** The original "Imagine..." phrasing felt like a forced narrative trope common in AI writing. The edit replaces a "story" with a "critique." This shifts the subtext from a hypothetical scenario to a professional reality, making the argument feel more grounded and less like a lecture.
+
+**Change 3**
+*   **Where / Beat:** Defining Telemetry.
+*   **What Changed:** Converted the passive definition ("involves collecting and analysing") into an active description ("captures").
+*   **Narrative Effect:** This increases the "velocity" of the prose. By cutting the "definition" preamble, the reader is moved more quickly toward the actual data points. It feels less like a textbook and more like a technical briefing, improving the flow into the financial services example.
+
+**Change 4**
+*   **Where / Beat:** The Role of AI.
+*   **What Changed:** Excised the "plays a crucial role in transforming" filler and started the paragraph directly with the subject (Machine learning algorithms).
+*   **Narrative Effect:** This eliminates "marketing fluff." AI models often use "crucial role" as a bridge to avoid getting straight to the point. By removing it, the text gains "human" precision—it tells the reader what the technology *does* rather than telling them that the technology is *important*.
+
+***
+
+### Overall Narrative Shift
+The editorial pass moves the text from **"Synthetic Explanatory"** to **"Consultative Authority."** The original draft suffered from "AI-isms"—excessive transitional phrases, passive definitions, and flowery hypotheticals that create a distance between the writer and the reader. The "Humanizer" pass strips away this decorative layer, replacing it with a lean, active voice that respects the reader's time. The result is a narrative that feels less like a generated summary and more like a high-level briefing from a subject matter expert.
+<!-- /CHAPTER:04-usage-driven-application-rationalisation -->
