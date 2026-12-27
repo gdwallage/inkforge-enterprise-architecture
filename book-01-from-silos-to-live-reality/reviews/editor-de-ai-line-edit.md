@@ -7,7 +7,7 @@ title: De-AI & Line-Edit (Sepia / Humanizer) — From Disconnected Silos to Live
   Reality
 book_id: book-01-from-silos-to-live-reality
 status: open
-open_actions: 32
+open_actions: 39
 completed_actions: 0
 chapters_reviewed:
 - 01-why-traditional-ea-fails-in-the-boardroom
@@ -15,20 +15,21 @@ chapters_reviewed:
 - 03-frameworks-without-the-fog
 - 04-usage-driven-application-rationalisation
 - 05-the-design-authority-that-ships
+- 06-legacy-exit-without-the-train-wreck
 has_markup: true
-updated_at: '2026-12-27T02:11:46.972486+00:00'
-chapter_path: enterprise-architecture/book-01-from-silos-to-live-reality/chapters/05-the-design-authority-that-ships.md
-latest_diff_path: enterprise-architecture/book-01-from-silos-to-live-reality/reviews/.diffs/05-the-design-authority-that-shi-de-ai-line-edit.diff.json
+updated_at: '2026-12-27T02:14:36.623767+00:00'
+chapter_path: enterprise-architecture/book-01-from-silos-to-live-reality/chapters/06-legacy-exit-without-the-train-wreck.md
+latest_diff_path: enterprise-architecture/book-01-from-silos-to-live-reality/reviews/.diffs/06-legacy-exit-without-the-train-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 168
-removed_words: 209
+added_words: 235
+removed_words: 394
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** From Disconnected Silos to Live Operational Reality (`book-01-from-silos-to-live-reality`)
-**Status:** Open Actions · **Open Actions:** 32 (0 done) · **Chapters Reviewed:** 5
+**Status:** Open Actions · **Open Actions:** 39 (0 done) · **Chapters Reviewed:** 6
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -409,3 +410,107 @@ The editorial pass moves the text from **"Synthetic Explanatory"** to **"Consult
 **Overall Narrative Shift**
 The editorial pass moves the text away from a "soft" educational tone toward a "hard" professional authority. By stripping away decorative language and replacing it with precise architectural vocabulary, the narrative feels more grounded in reality. The shift transforms the chapter from a general overview into a strategic roadmap, establishing a more serious, high-stakes atmosphere that demands the reader's attention.
 <!-- /CHAPTER:05-the-design-authority-that-ships -->
+
+<!-- CHAPTER:06-legacy-exit-without-the-train-wreck -->
+### Legacy Exit Without the Train Wreck (`06-legacy-exit-without-the-train-wreck`)
+*Score:* 100 -> 100/100 · *Markup:* +235 / -394 words (22 passages) · *Status:* Applied · *Updated:* 2026-12-27 02:14 UTC
+
+### Developmental & Continuity Editorial Audit
+
+**Current Mode:** CONTINUITY | **Scene Heat Level:** 1/5
+**Author Voice Alignment:** Gary Wallage (Practitioner-led, authoritative, precise, "spiky" profile)
+
+---
+
+#### 1. Continuity & Bridge Analysis
+*   **The Bridge Gap:** The transition from Chapter 5 to Chapter 6 is currently a "hard reset." Chapter 5 ends on the concept of a *unified infrastructure where every component functions in concert*. Chapter 6 opens with a generic "In the world of enterprise technology..." 
+    *   *Correction:* Chapter 6 should open by framing the "Legacy Exit" as the ultimate stress test for the Design Authority established in the previous chapter.
+*   **Contextual Flow:** The jump from the Oracle EBS $\rightarrow$ SHARP case study to the GOV.UK One Login section feels like two separate articles joined by a header. They need a connective tissue—specifically, how identity management (One Login) serves as the "connective tissue" or "gatekeeper" for the very platforms (like SHARP) being migrated.
+
+#### 2. Voice & AI Cliché Audit (Sloptrim)
+*   **High-Frequency AI Tells Found:**
+    *   *"In the world of..."* (Standard AI opening).
+    *   *"Behemoth elephant, lumbering through..."* (Overused metaphor).
+    *   *"Tangled webs of outdated processes..."* (Cliché).
+    *   *"Data integrity was paramount..."* (Generic filler).
+    *   *"Crucial role..."* (Weak transition).
+    *   *"A blend of..."* (AI-typical phrasing).
+*   **Tone Check:** The prose is currently "Safe Corporate." To align with Gary’s "spiky profile" and 35-year expertise, it needs more *friction*. It describes the "what" well, but needs more of the "why it was difficult" (the practitioner's scars).
+
+#### 3. Knowledge-Asymmetry & Technical Accuracy
+*   **SHARP Context:** For a reader outside the specific project, "SHARP" needs a one-sentence technical anchor (e.g., "a bespoke service hosting platform designed for...").
+*   **Identity Standards:** The mention of SAML and OAuth is accurate, but the "Impact and Outcomes" section feels like a marketing brochure. It should be framed as *architectural wins* (e.g., "reducing the attack surface by eliminating redundant credential storage").
+
+#### 4. Pacing & Structure
+*   **The "Lessons Learned" Problem:** This section is currently a summary of the preceding text. In a practitioner-led book, this should be a **"Practitioner’s Playbook"** or **"Hard-Won Truths."** It should offer insights that *weren't* explicitly stated in the narrative—the "unwritten rules" of legacy exit.
+
+---
+
+### Action Items
+
+- [ ] **Bridge the Chapters:** Rewrite the opening of Chapter 6 to explicitly reference the Design Authority. *Example: "If the Design Authority is the architect of the new estate, the legacy exit is the demolition of the old one. It is where the principles of unified infrastructure are most rigorously tested."*
+- [ ] **Purge Metaphors:** Remove "behemoth elephant" and "tangled webs." Replace with precise architectural descriptions (e.g., "monolithic technical debt," "opaque dependencies," or "calcified legacy stacks").
+- [ ] **Inject "Friction":** In the EBS $\rightarrow$ SHARP section, add one specific "pain point" (e.g., a specific data mapping hurdle or a cultural resistance point) to move from "report" to "narrative."
+- [ ] **Refine the One Login Transition:** Add a transitional sentence between the two case studies. *Example: "While SHARP addressed the backend operational core, the GOV.UK One Login initiative addressed the front-end gatekeeper: identity."*
+- [ ] **Transform "Lessons Learned":** Re-title this section to **"The Legacy Exit Playbook"** and rewrite the points to be actionable "Rules of Engagement" rather than a summary of the chapter.
+- [ ] **British English Polish:** Ensure "organisations," "standardising," and "licence" are consistent (the draft is currently good on this, but keep it under watch).
+- [ ] **Tighten the Conclusion:** Remove "Whether moving from... or implementing..." (repetitive). End on a sharp, authoritative closing statement about the "opportunity for renewal."
+
+#### Narrative Effect of Markup
+### Narrative Notes: De-AI & Line-Edit Pass
+
+**Change 1**
+*   **Where / Beat:** Introduction of legacy system challenges.
+*   **What Changed:** Replaced the "behemoth elephant" metaphor with "anchors" and streamlined the description of "tangled webs."
+*   **Narrative Effect:** Removes the "over-written" AI flair. By swapping a flowery metaphor for a grounded one, the tone shifts from poetic to professional. It establishes the author as a pragmatic expert rather than a storyteller.
+
+**Change 2**
+*   **Where / Beat:** Introducing the SHARP migration case study.
+*   **What Changed:** Tightened the description of SHARP’s purpose, replacing "addressing many of its shortcomings" with "designed to address its inherent limitations."
+*   **Narrative Effect:** Increases technical authority. "Inherent limitations" is a more precise, professional descriptor that suggests a deeper understanding of the source system's flaws.
+
+**Change 3**
+*   **Where / Beat:** Detailing the assessment methodology.
+*   **What Changed:** Converted passive/wordy phrasing ("Firstly, the team conducted...") into direct, active sentences.
+*   **Narrative Effect:** Improves momentum. By removing "filler" transition words, the methodology feels more decisive and faster-paced, moving the reader quickly through the "how" to the "result."
+
+**Change 4**
+*   **Where / Beat:** Explaining microservices vs. monolithic architecture.
+*   **What Changed:** Refined vocabulary ("incorporated" vs "included") and used an em-dash to create a sharper contrast between the two architectures.
+*   **Narrative Effect:** Enhances the "starkness" of the technical shift. The punctuation change forces a rhythmic pause that emphasizes the superiority of the new system over the old.
+
+**Change 5**
+*   **Where / Beat:** Describing data integrity and migration.
+*   **What Changed:** Swapped "paramount" and "employed a comprehensive" for "the priority" and "used a robust."
+*   **Narrative Effect:** "De-AI" effect. Words like "paramount" are high-frequency AI markers. Replacing them with simpler, stronger verbs makes the text feel more human-authored and less like a generated summary.
+
+**Change 6**
+*   **Where / Beat:** Change management and user engagement.
+*   **What Changed:** Streamlined the description of training and feedback, replacing "Training materials were customized" with "tailoring materials."
+*   **Narrative Effect:** Shifts the voice from "reporting on a process" to "owning the action." "Tailoring" implies active human effort, which builds more trust with the reader.
+
+**Change 7**
+*   **Where / Beat:** Transitioning to identity management.
+*   **What Changed:** Replaced "Another key success factor... is effective identity management" with "Effective identity management is another pillar..."
+*   **Narrative Effect:** Strengthens the structural imagery. "Pillar" creates a more stable, architectural feel to the argument, making the success factors feel like a cohesive foundation.
+
+**Change 8**
+*   **Where / Beat:** Defining the GOV.UK One Login goals.
+*   **What Changed:** Removed "sought to create" and "The primary goals were" in favor of "aimed to create" and "The goals were clear."
+*   **Narrative Effect:** Increases confidence. "The goals were clear" is a definitive statement that eliminates the "hedging" often found in AI-generated text, making the project's intent feel more intentional.
+
+**Change 9**
+*   **Where / Beat:** Technical specs for federated identity.
+*   **What Changed:** Removed the introductory "To achieve these objectives" and tightened the description of government bodies.
+*   **Narrative Effect:** Improves the signal-to-noise ratio. In a technical section, the reader wants the facts immediately; removing the "bridge" sentence allows the technical choices to stand out more clearly.
+
+**Change 10**
+*   **Where / Beat:** Conclusion on compliance and governance.
+*   **What Changed:** Replaced "cornerstone" with "foundational" and removed "all aspects of" and "structures."
+*   **Narrative Effect:** Tightens the final beat. By stripping away the "padding" (e.g., "all aspects of"), the statement on compliance feels more absolute and legally robust.
+
+***
+
+**Overall Narrative Shift**
+The editorial pass moves the text from **"Marketing Prose" to "Expert Testimony."** The AI-heavy original relied on flowery metaphors (elephants, corridors, paramount) and "bridge" sentences that slowed the reader down. The humanized version prioritizes **active verbs, technical precision, and structural clarity.** This shift changes the reader's perception of the author from a narrator describing a project to a practitioner who led it, creating a more authoritative and trustworthy "voice" throughout the piece.
+<!-- /CHAPTER:06-legacy-exit-without-the-train-wreck -->
