@@ -7,25 +7,26 @@ title: De-AI & Line-Edit (Sepia / Humanizer) — From Disconnected Silos to Live
   Reality
 book_id: book-01-from-silos-to-live-reality
 status: open
-open_actions: 12
+open_actions: 19
 completed_actions: 0
 chapters_reviewed:
 - 01-why-traditional-ea-fails-in-the-boardroom
 - 02-maps-vs-gps-the-live-operational-reality-model
+- 03-frameworks-without-the-fog
 has_markup: true
-updated_at: '2026-12-27T02:04:46.520421+00:00'
-chapter_path: enterprise-architecture/book-01-from-silos-to-live-reality/chapters/02-maps-vs-gps-the-live-operational-reality-model.md
-latest_diff_path: enterprise-architecture/book-01-from-silos-to-live-reality/reviews/.diffs/02-maps-vs-gps-the-live-operatio-de-ai-line-edit.diff.json
+updated_at: '2026-12-27T02:07:07.228851+00:00'
+chapter_path: enterprise-architecture/book-01-from-silos-to-live-reality/chapters/03-frameworks-without-the-fog.md
+latest_diff_path: enterprise-architecture/book-01-from-silos-to-live-reality/reviews/.diffs/03-frameworks-without-the-fog-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
-quality_score_before: 94
-added_words: 123
-removed_words: 135
+quality_score_before: 100
+added_words: 223
+removed_words: 248
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** From Disconnected Silos to Live Operational Reality (`book-01-from-silos-to-live-reality`)
-**Status:** Open Actions · **Open Actions:** 12 (0 done) · **Chapters Reviewed:** 2
+**Status:** Open Actions · **Open Actions:** 19 (0 done) · **Chapters Reviewed:** 3
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -195,3 +196,79 @@ The editorial pass moves the text from **"Theatrical Presentation" to "Executive
 **Overall Narrative Shift**
 The editorial pass moves the text away from a "synthetic" AI style—characterized by repetitive structures, redundant adjectives, and generic introductory phrases—toward a "humanized" professional white paper. The pacing is now more fluid, with varied sentence lengths that prevent reader fatigue. By sharpening the metaphors (Static vs. Dynamic) and using more precise vocabulary (Systemic, Patchwork, Maintaining), the text gains a sense of authority and urgency, positioning the author as an expert practitioner rather than a content generator.
 <!-- /CHAPTER:02-maps-vs-gps-the-live-operational-reality-model -->
+
+<!-- CHAPTER:03-frameworks-without-the-fog -->
+### Frameworks Without the Fog (`03-frameworks-without-the-fog`)
+*Score:* 100 -> 100/100 · *Markup:* +223 / -248 words (23 passages) · *Status:* Applied · *Updated:* 2026-12-27 02:07 UTC
+
+This audit evaluates the draft for **Chapter 3: Frameworks Without the Fog** against the *Enterprise Architecture in Practice* series bible and the specific persona of Gary Wallage.
+
+### Executive Summary
+The draft is structurally sound but suffers from "AI-standard" prose—it is too polite, uses predictable metaphors, and lacks the "practitioner's grit" expected from a 35-year veteran. It reads like a high-quality summary of a framework rather than a masterclass on *implementing* one in a high-stakes environment (UK Gov/Regulated Finance).
+
+---
+
+### 1. British English & Voice Authenticity
+*   **Spelling:** The text uses "organizations" (US) instead of "organisations" (UK).
+*   **Cadence:** The tone is currently "Consultant-lite." It needs to shift toward "Practitioner-authoritative." It should sound like a seasoned architect speaking to a peer over a coffee in a Birmingham boardroom—direct, slightly understated, but technically uncompromising.
+*   **Vocabulary:** Avoid "laser-like focus" and "navigating the ever-changing digital landscape"—these are low-value AI filler phrases.
+
+### 2. AI Slop & Cliché Detection
+*   **Staging (§1):** *"Imagine standing amidst the sprawling expanse..."* This is a classic AI opening. A practitioner wouldn't ask the reader to imagine a data centre; they would describe the *pain* of the data centre.
+*   **Triads & Parallelism (§2):** The "Core Components" and "Practical Implementation" sections use perfectly balanced bullet points. While clean, they lack the "uneven and specific" choices of a human writer.
+*   **Inflation (§3):** *"In essence, we turn our strategic vision into a real-time GPS..."* This repeats the Chapter 2 metaphor too closely. It feels like a placeholder rather than a progression of thought.
+
+### 3. Continuity & Knowledge Asymmetry
+*   **Bridge from Ch 2:** The transition from "Maps vs. GPS" is present but feels like a repeat. We need to move from *why* we need a GPS to *how* we calibrate the instruments (the frameworks).
+*   **Bridge to Ch 4:** The "Usage-Driven" section in Ch 4 requires a stronger "hook" here. Ch 3 should end by highlighting that even with a "GPS," if your data (telemetry) is bad, the map is still wrong.
+*   **Technical Depth:** For an audience of CIOs and Architects, the "Design Authority" section is too thin. It needs to mention the *friction* of a Design Authority—how to prevent it from becoming a "bottleneck" (a key concern in UK Gov).
+
+---
+
+### 4. Developmental Action Items
+
+- [ ] **Correct Spelling:** Global search and replace "organizations" $\rightarrow$ "organisations".
+- [ ] **Kill the "Imagine" Opening:** Replace the "Imagine standing amidst..." paragraph with a concrete observation about the "Architecture Debt" accumulated in large-scale UK public sector projects.
+- [ ] **De-clutter the Metaphor:** Reduce the "GPS" repetition. Use it once as a foundational anchor, then move into the "mechanics" of the framework.
+- [ ] **Inject "Practitioner Grit":** In the *Design Authority* section, add a sentence about the "political" reality of getting a Design Authority to actually "ship" (referencing Ch 5).
+- [ ] **Refine "T-Shaped Leadership":** Instead of a generic definition, describe the *specific* friction of a T-shaped leader trying to bridge the gap between a "Cloud Architect" and a "Business Capability Owner."
+- [ ] **Strengthen the "Fog" Analogy:** The title promises to clear the "fog" of TOGAF/ArchiMate. Ensure the text explicitly mentions *why* these frameworks are often "foggy" (e.g., over-documentation vs. actionable outputs).
+- [ ] **Trim the Conclusion:** Remove "In summary" and the "laser-like focus" sentence. End on a punchy, authoritative statement about the move from *theory* to *telemetry*.
+
+### Revised Snippet Example (Voice Adjustment)
+*Original:* "Imagine standing amidst the sprawling expanse of a large enterprise, surrounded by towering data centers..."
+*Suggested:* "In a large-scale enterprise—be it a government department or a Tier-1 bank—the architecture is often a labyrinth of 'legacy islands.' We see it every day: systems that exist in a vacuum, documented in a Visio diagram that hasn't been updated since 2019. This isn't just a documentation failure; it's a strategic risk."
+
+#### Narrative Effect of Markup
+### Narrative Effect of the Markup
+
+**Change 1**
+*   **Where / Beat:** Introduction / Thesis Statement
+*   **What Changed:** Replaced "art form" with "craft"; swapped "mired in the same traps" for "hamstrung by"; converted "aims to distill" to the active "distils."
+*   **Narrative Effect:** This shift moves the voice from "enthusiastic narrator" to "authoritative expert." By replacing the slightly flowery "art form" with "craft," the text feels more grounded in professional reality. The move to active verbs ("distils") removes the "AI-filler" of announcing intentions, making the text feel more decisive and confident.
+
+**Change 2**
+*   **Where / Beat:** Problem Statement / Imagery
+*   **What Changed:** Removed the "Imagine standing amidst..." hypothetical opening; replaced "acts like" with "operates as"; added a concluding punchline about "maps drawn for a territory."
+*   **Narrative Effect:** This is a significant "De-AI" move. AI frequently uses "Imagine [scenario]" to build context, which can feel patronizing or slow. By cutting the fluff and starting with a direct statement of fact, the pacing accelerates. The new closing line adds a layer of subtext—it implies that the reader's current strategy is fundamentally obsolete, increasing the tension and the "need" for the solution provided in the chapter.
+
+**Change 3**
+*   **Where / Beat:** Framework Breakdown / List Introduction
+*   **What Changed:** Replaced "Let’s break down" with "The following elements form the foundation"; changed "should be updated" to "must be updated."
+*   **Narrative Effect:** This removes the "tutor" persona (which often uses "Let's" to soften instructions) and replaces it with a "consultant" persona. The shift from "should" to "must" increases the sense of urgency and technical necessity, signaling to the reader that these aren't just suggestions, but requirements for success.
+
+**Change 4**
+*   **Where / Beat:** Actionable Steps / Implementation
+*   **What Changed:** Removed "Now let’s outline how to put these concepts into action" in favor of a direct instruction; streamlined the phrasing of the inventory review.
+*   **Narrative Effect:** This improves information density. By stripping away the "meta-talk" (the narrator talking about what they are about to do), the reader is pushed directly into the "doing" phase. It creates a smoother transition from theory to practice, making the text feel more like a high-level manual and less like a classroom lecture.
+
+**Change 5**
+*   **Where / Beat:** Conclusion / Success Metrics
+*   **What Changed:** Rephrased the definition of success from a "not solely about" construction to a "defined by... rather than" construction; tightened the list of metrics.
+*   **Narrative Effect:** This change reinforces the "Humanizer" pass by adopting a more sophisticated rhetorical structure. The "rather than" construction creates a sharper contrast between "methodology" (the process) and "outcomes" (the goal). It elevates the final takeaway, ensuring the reader leaves the section with a clear, high-level principle rather than a list of observations.
+
+***
+
+**Overall Narrative Shift**
+The editorial pass successfully transitions the text from a "Generative AI" style—characterized by conversational filler, hypothetical scenarios, and tentative "should" statements—to a "Professional Authority" style. The pacing has been tightened by removing meta-commentary, and the voice has been hardened to sound like a seasoned practitioner. The subtext has shifted from *explaining* Enterprise Architecture to *commanding* a specific, high-standard approach to it.
+<!-- /CHAPTER:03-frameworks-without-the-fog -->
