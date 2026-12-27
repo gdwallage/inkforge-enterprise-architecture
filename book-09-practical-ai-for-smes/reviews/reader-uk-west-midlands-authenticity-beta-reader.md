@@ -1,0 +1,22 @@
+---
+id: reader-uk-west-midlands-authenticity-beta-reader
+type: reader_review
+style: UK West Midlands Authenticity Beta Reader
+style_label: UK West Midlands Authenticity Beta Reader
+persona: UK West Midlands Authenticity Beta Reader
+title: 'UK West Midlands Authenticity Beta Reader — Practical AI for SMEs: No Hype,
+  Just Margin'
+book_id: book-09-practical-ai-for-smes
+status: pending
+score: null
+chapter_scores: {}
+chapters_reviewed: []
+updated_at: null
+---
+
+# Reader Review: UK West Midlands Authenticity Beta Reader
+**Book:** Practical AI for SMEs: No Hype, Just Margin (`book-09-practical-ai-for-smes`)
+**Overall Book Score:** _Pending_ / 10
+
+## Chapter Scores & Narrative Critiques
+_Run this Reader Style on any chapter to populate scores and feedback._
