@@ -7,7 +7,7 @@ title: De-AI & Line-Edit (Sepia / Humanizer) — From Disconnected Silos to Live
   Reality
 book_id: book-01-from-silos-to-live-reality
 status: open
-open_actions: 39
+open_actions: 46
 completed_actions: 0
 chapters_reviewed:
 - 01-why-traditional-ea-fails-in-the-boardroom
@@ -16,20 +16,21 @@ chapters_reviewed:
 - 04-usage-driven-application-rationalisation
 - 05-the-design-authority-that-ships
 - 06-legacy-exit-without-the-train-wreck
+- 07-cloud-finops-discipline-at-scale
 has_markup: true
-updated_at: '2026-12-27T02:14:36.623767+00:00'
-chapter_path: enterprise-architecture/book-01-from-silos-to-live-reality/chapters/06-legacy-exit-without-the-train-wreck.md
-latest_diff_path: enterprise-architecture/book-01-from-silos-to-live-reality/reviews/.diffs/06-legacy-exit-without-the-train-de-ai-line-edit.diff.json
+updated_at: '2026-12-27T02:17:34.510118+00:00'
+chapter_path: enterprise-architecture/book-01-from-silos-to-live-reality/chapters/07-cloud-finops-discipline-at-scale.md
+latest_diff_path: enterprise-architecture/book-01-from-silos-to-live-reality/reviews/.diffs/07-cloud-finops-discipline-at-sc-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
-quality_score_before: 100
-added_words: 235
-removed_words: 394
+quality_score_before: 94
+added_words: 82
+removed_words: 91
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** From Disconnected Silos to Live Operational Reality (`book-01-from-silos-to-live-reality`)
-**Status:** Open Actions · **Open Actions:** 39 (0 done) · **Chapters Reviewed:** 6
+**Status:** Open Actions · **Open Actions:** 46 (0 done) · **Chapters Reviewed:** 7
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -514,3 +515,84 @@ The editorial pass moves the text away from a "soft" educational tone toward a "
 **Overall Narrative Shift**
 The editorial pass moves the text from **"Marketing Prose" to "Expert Testimony."** The AI-heavy original relied on flowery metaphors (elephants, corridors, paramount) and "bridge" sentences that slowed the reader down. The humanized version prioritizes **active verbs, technical precision, and structural clarity.** This shift changes the reader's perception of the author from a narrator describing a project to a practitioner who led it, creating a more authoritative and trustworthy "voice" throughout the piece.
 <!-- /CHAPTER:06-legacy-exit-without-the-train-wreck -->
+
+<!-- CHAPTER:07-cloud-finops-discipline-at-scale -->
+### Cloud & FinOps Discipline at Scale (`07-cloud-finops-discipline-at-scale`)
+*Score:* 94 -> 100/100 · *Markup:* +82 / -91 words (15 passages) · *Status:* Applied · *Updated:* 2026-12-27 02:17 UTC
+
+This is a developmental audit of **Chapter 7: Cloud & FinOps Discipline at Scale**. 
+
+The draft provides a solid structural foundation, but it currently suffers from "Textbook Syndrome"—it reads like a high-quality corporate brochure rather than a gritty, authoritative practitioner’s guide. To align with the "Live Operational Reality" thesis and Gary’s "spiky profile" persona, we need to strip the AI-generated fluff and ground the technical advice in the specific friction of UK public sector/regulated finance environments.
+
+### 1. British English & Realism Audit
+*   **Currency Error:** The text repeatedly uses `$` (dollars). Given the author’s background and the UK Government/Regulated Finance setting, this must be `£` (pounds).
+*   **Spelling:** "Organization" and "utilization" appear. These must be "organisation" and "utilisation."
+*   **Terminology:** The phrase "moving workloads" is standard, but in a UK Government context, "migrating estates" or "transitioning services" often carries more weight.
+
+### 2. AI Slop & Tone Analysis
+*   **The "In the digital age" Opener:** This is a classic AI trope (§1 Staging). It adds zero value. The chapter should start with the *problem* (the fiscal chaos of unmanaged cloud spend), not a platitude about the era.
+*   **The "Enter [Term]" Structure:** "Enter FinOps—a blend of..." is a hallmark of AI transitionary writing. It feels like a script. We should integrate the definition into the narrative of the problem.
+*   **Triadic Lists:** The "Cost Optimization / Security Posture / Disaster Recovery" section uses the "Rule of Three" too cleanly. It feels like a slide deck. We need to inject more "practitioner friction"—e.g., the difficulty of balancing Spot Instances against the strict availability requirements of a regulated service.
+*   **The "Jane Smith" Archetype:** This feels like a generic placeholder. For a book by a 35-year veteran, this should feel like a "war story" or a specific leadership profile. It currently lacks the "spiky" detail of a real person's career pivot.
+
+### 3. Continuity & Knowledge Asymmetry
+*   **Bridge from Ch 6:** Chapter 6 ends on "Legacy Exit." Chapter 7 should acknowledge the "messy middle"—the fact that once you exit a legacy ERP (like Oracle EBS), the cloud environment often becomes a "Wild West" without the FinOps guardrails described here.
+*   **The "Live Operational Reality" Link:** The book's core thesis is anchoring EA to live data (CMDB/CSDM). This chapter mentions "cost-recovery mechanisms" but fails to explicitly link them to the **CMDB**. To be consistent with Chapter 2, the "source of truth" for who owns a cloud resource must be the live CMDB, not a manual spreadsheet.
+*   **Bridge to Ch 8:** The mention of "AI-driven tools for predictive analytics" is a perfect seed for Chapter 8. We should slightly heighten this mention to ensure the "Vibe Coding" transition feels earned.
+
+### 4. Developmental Action Items
+
+- [ ] **Currency Correction:** Global search and replace `$` with `£`.
+- [ ] **Spelling Correction:** Change `organization` to `organisation` and `utilization` to `utilisation`.
+- [ ] **Delete the Intro:** Remove "In the digital age..." and the "water and electricity" metaphor. Start directly with the fiscal reality of unmanaged cloud growth in large-scale enterprises.
+- [ ] **Inject "Live Reality" Context:** Explicitly state that the "rigorous cost-recovery mechanism" is powered by the **CMDB/CSDM** data. If the business unit ownership isn't mapped in the live operational data, the FinOps framework collapses.
+- [ ] **Humanise the Case Study:** Rewrite the "Jane Smith" section to be less of a resume and more of a "leadership pivot." Describe the specific friction of moving from a "code-first" mindset to a "cost-and-governance" mindset.
+- [ ] **Refine the "£1M+ Overspend" Story:** Add a "practitioner's note" on *why* it happened (e.g., a developer spinning up a high-spec instance for a test and forgetting to kill it). This adds the "real-world" texture Gary is known for.
+- [ ] **Tone Polish:** Remove "Enter FinOps," "At the heart of," and "A prime example of." Replace with direct, authoritative transitions.
+
+### Revised Opening Suggestion (for Tone Alignment):
+> *“Cloud infrastructure is no longer a peripheral IT concern; it is the fundamental utility of the modern enterprise. However, without disciplined architecture, that utility quickly becomes a fiscal liability. In large-scale environments—particularly within regulated sectors—the transition from 'provisioning' to 'optimising' is where most organisations stumble. This is where FinOps moves from a buzzword to a survival mechanism...”*
+
+#### Narrative Effect of Markup
+### Narrative Effect of the Markup
+
+**Change 1**
+*   **Where / Beat:** Introduction / Context Setting
+*   **What Changed:** Removed the "In the digital age" cliché; localized currency to pounds; streamlined the transition to the definition of FinOps.
+*   **Narrative Effect:** Strips away the "AI-essay" opening, which often signals generic content to a reader. By starting directly with the utility of cloud services, the text gains immediate authority. The transition to FinOps feels like a logical progression rather than a forced "Enter [Topic]" announcement.
+
+**Change 2**
+*   **Where / Beat:** Technical Foundation / Infrastructure
+*   **What Changed:** Simplified "unwavering commitment" and "evolved beyond" to more direct, active phrasing.
+*   **Narrative Effect:** Reduces "marketing fluff." The original phrasing felt performative; the edit makes the organization sound like a pragmatic engineering team. It shifts the tone from *promising* a philosophy to *describing* a functional reality.
+
+**Change 3**
+*   **Where / Beat:** Technical Specifications (List)
+*   **What Changed:** Standardized spelling to British English ("maximise").
+*   **Narrative Effect:** Ensures regional consistency. While subtle, maintaining a single dialect (UK vs. US) is critical for professional credibility and prevents the reader from feeling like the text was assembled from disparate sources.
+
+**Change 4**
+*   **Where / Beat:** Operational Strategy / Cost Management
+*   **What Changed:** Replaced "One of the biggest challenges" with "A primary challenge"; swapped "drives efficiencies" for "drives efficiency"; changed "ties back" to "maps directly."
+*   **Narrative Effect:** Sharpens the logic. "Maps directly" is a more precise, professional verb that implies a structured system. The shift to "efficiency" (singular) feels more natural in a corporate context, moving away from the plural "efficiencies" which can sound like a generic AI output.
+
+**Change 5**
+*   **Where / Beat:** Leadership Philosophy / Case Study Intro
+*   **What Changed:** Removed "encapsulated by the concept of" and the "Consider Jane Smith" prompt; integrated the anecdote more fluidly.
+*   **Narrative Effect:** Removes the "textbook" feel. The original phrasing was overly academic; the edit makes the transition to the human element (Jane Smith) feel like a natural piece of storytelling rather than a forced example.
+
+**Change 6**
+*   **Where / Beat:** Case Study / Evidence
+*   **What Changed:** Localized currency to pounds (£) and swapped "prime example" for "clear example."
+*   **Narrative Effect:** Grounds the narrative in a specific regional context. "Clear" is a more grounded, less hyperbolic descriptor than "prime," which helps maintain a sober, professional tone during a success story.
+
+**Change 7**
+*   **Where / Beat:** Conclusion / Summary
+*   **What Changed:** Corrected subject-verb agreement ("requires" vs "require") and added "the use of" for clarity.
+*   **Narrative Effect:** Polishes the final takeaway. By fixing the grammatical friction in the opening sentence of the conclusion, the final "call to action" feels more stable and authoritative.
+
+***
+
+**Overall Narrative Shift**
+The editorial pass successfully transitions the text from **"AI-generated corporate brochure"** to **"Human-authored executive insight."** By stripping away common AI tropes (e.g., "In the digital age," "unwavering commitment," "encapsulated by"), the edit removes the "uncanny valley" of corporate writing where the prose is technically correct but feels hollow. The localization to UK English and currency provides a cohesive regional identity, while the tightening of verbs (e.g., "maps directly") replaces vague descriptions with professional precision. The result is a narrative that sounds like it was written by a practitioner who understands the nuances of the work, rather than a machine summarizing the concepts.
+<!-- /CHAPTER:07-cloud-finops-discipline-at-scale -->
