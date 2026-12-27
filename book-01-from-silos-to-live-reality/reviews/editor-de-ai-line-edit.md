@@ -7,7 +7,7 @@ title: De-AI & Line-Edit (Sepia / Humanizer) — From Disconnected Silos to Live
   Reality
 book_id: book-01-from-silos-to-live-reality
 status: open
-open_actions: 46
+open_actions: 52
 completed_actions: 0
 chapters_reviewed:
 - 01-why-traditional-ea-fails-in-the-boardroom
@@ -17,20 +17,21 @@ chapters_reviewed:
 - 05-the-design-authority-that-ships
 - 06-legacy-exit-without-the-train-wreck
 - 07-cloud-finops-discipline-at-scale
+- 08-ai-work-from-vibe-coding-back-to-intentional-arc
 has_markup: true
-updated_at: '2026-12-27T02:17:34.510118+00:00'
-chapter_path: enterprise-architecture/book-01-from-silos-to-live-reality/chapters/07-cloud-finops-discipline-at-scale.md
-latest_diff_path: enterprise-architecture/book-01-from-silos-to-live-reality/reviews/.diffs/07-cloud-finops-discipline-at-sc-de-ai-line-edit.diff.json
-applied: true
+updated_at: '2026-12-27T02:19:11.278963+00:00'
+chapter_path: enterprise-architecture/book-01-from-silos-to-live-reality/chapters/08-ai-work-from-vibe-coding-back-to-intentional-arc.md
+latest_diff_path: enterprise-architecture/book-01-from-silos-to-live-reality/reviews/.diffs/08-ai-work-from-vibe-coding-back-de-ai-line-edit.diff.json
+applied: false
 quality_score: 100
-quality_score_before: 94
-added_words: 82
-removed_words: 91
+quality_score_before: 100
+added_words: 0
+removed_words: 0
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** From Disconnected Silos to Live Operational Reality (`book-01-from-silos-to-live-reality`)
-**Status:** Open Actions · **Open Actions:** 46 (0 done) · **Chapters Reviewed:** 7
+**Status:** Open Actions · **Open Actions:** 52 (0 done) · **Chapters Reviewed:** 8
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -596,3 +597,56 @@ The draft provides a solid structural foundation, but it currently suffers from 
 **Overall Narrative Shift**
 The editorial pass successfully transitions the text from **"AI-generated corporate brochure"** to **"Human-authored executive insight."** By stripping away common AI tropes (e.g., "In the digital age," "unwavering commitment," "encapsulated by"), the edit removes the "uncanny valley" of corporate writing where the prose is technically correct but feels hollow. The localization to UK English and currency provides a cohesive regional identity, while the tightening of verbs (e.g., "maps directly") replaces vague descriptions with professional precision. The result is a narrative that sounds like it was written by a practitioner who understands the nuances of the work, rather than a machine summarizing the concepts.
 <!-- /CHAPTER:07-cloud-finops-discipline-at-scale -->
+
+<!-- CHAPTER:08-ai-work-from-vibe-coding-back-to-intentional-arc -->
+### AI@Work: From Vibe Coding Back to Intentional Architecture (`08-ai-work-from-vibe-coding-back-to-intentional-arc`)
+*Score:* 100 -> 100/100 · *Markup:* +0 / -0 words (0 passages) · *Status:* Preview (Not Yet Applied) · *Updated:* 2026-12-27 02:19 UTC
+
+### Editorial Audit: Chapter 8 — AI@Work: From Vibe Coding Back to Intentional Architecture
+
+**Current Mode:** CONTINUITY | **Scene Heat Level:** 1/5
+**Editor:** InkForge
+
+---
+
+#### 1. British English & Voice Authenticity
+*   **Spelling/Grammar:** Correct (e.g., *optimise*, *organisations*).
+*   **Tone Check:** The draft currently leans slightly too far into "Consultancy Brochure" territory. It lacks the "spiky" precision of Gary’s persona. It feels like it’s trying to be "inspiring" rather than "authoritative."
+*   **Idiom/Cadence:** The phrase "Imagine an organisation..." is a classic AI-generated narrative hook. A practitioner of 35 years would likely start with a problem statement or a direct observation of a failure.
+
+#### 2. AI Cliché Detection (Sloptrim Report)
+*   **§1 Staging:** "Imagine an organisation where each department operates as a separate island..." — *High Alert.* This is a standard AI trope.
+*   **§3 Inflation:** "Unprecedented insights and efficiencies," "profound impact," "living, breathing architecture." — *Medium Alert.* These are "filler" adjectives that don't add technical weight.
+*   **§5 Leftovers:** "The future is now." — *Critical Alert.* This is a hallmark of low-effort AI summaries. It must be excised.
+
+#### 3. Knowledge-Asymmetry & Continuity
+*   **Bridge from Ch 7:** The transition from FinOps (cost/cloud) to AI (governance/architecture) is logical, but the draft doesn't explicitly link the *cost* of bad architecture to the *risk* of AI.
+*   **Bridge to Ch 9:** The chapter sets up "Safe Agentic AI" well, but it needs to emphasize the *autonomy* of agents more clearly to justify the next chapter's focus on ISO 42001.
+*   **Technical Specificity:** The "Oracle EBS to SHARP" case study is good but slightly "thin." It mentions AI "helped identify areas of overlap," but for a technical audience, it needs a hint of *how* (e.g., "automated dependency mapping" or "LLM-assisted schema comparison").
+
+#### 4. Developmental Observations
+*   **"Vibe Coding" Definition:** The text explains "vibe coding" twice in two paragraphs. It should be defined once, sharply, and then used as a pivot point for the solution.
+*   **The List:** The four points (Live Data, Design Authorities, Governance, T-shaped) are the "GPS" of this chapter. They need to feel like a *remedy* for the "Vibe Coding" mess described earlier.
+
+---
+
+### Action Items
+
+- [ ] **Remove the "Imagine..." hook.** Replace with a direct observation about the current state of AI deployment in UK public sector/finance (e.g., "We are seeing a surge in 'shadow AI' where departments deploy LLM wrappers without understanding the underlying data lineage.")
+- [ ] **Trim the "Vibe Coding" section.** Consolidate the two paragraphs into one punchy definition. Focus on the *consequence* (technical debt/fragility) rather than just the definition.
+- [ ] **Inject "Spiky" Precision.** Replace "unprecedented insights" and "profound impact" with specific architectural outcomes (e.g., "reduced mean-time-to-recovery," "standardised API contracts," "traceable data lineage").
+- [ ] **Strengthen the Case Study.** Add one sentence of technical "how" to the SHARP transition. (e.g., "We utilised AI-driven discovery tools to map legacy dependencies that had been undocumented for a decade.")
+- [ ] **Kill the "Future is Now" conclusion.** Replace with a "Call to Action" for the Architect. Instead of a visionary statement, provide a "Next Step" (e.g., "The task for the modern architect is to move from being a gatekeeper of static diagrams to the curator of the live data pipelines that feed the AI.")
+- [ ] **Tighten the "Live Data" point.** Explicitly link it back to the "GPS" analogy from Chapter 2 to ensure series-wide continuity.
+
+---
+
+### Revised Snippet (Example of Voice Adjustment)
+
+*Original:* "Imagine an organisation where each department operates as a separate island, isolated by legacy systems and manual processes."
+
+*InkForge Revision:* "In many of the UK's largest enterprises, departments still operate as functional silos, shielded by legacy systems and 'tribal knowledge' processes. While these silos generate vast amounts of data, that data remains trapped—a stagnant pool rather than a flowing stream. AI thrives on flow. Without a robust architectural framework to connect these silos, AI doesn't provide intelligence; it simply accelerates the production of noise."
+
+#### Narrative Effect of Markup
+No prose passages were altered in this pass; see the **Narrative Report** for the editor's commentary and checklist.
+<!-- /CHAPTER:08-ai-work-from-vibe-coding-back-to-intentional-arc -->
