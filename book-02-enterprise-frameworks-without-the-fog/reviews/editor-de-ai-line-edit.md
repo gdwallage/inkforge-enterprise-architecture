@@ -7,7 +7,7 @@ title: De-AI & Line-Edit (Sepia / Humanizer) — I Read 1,000+ Pages of Enterpri
   So You Don't Have To
 book_id: book-02-enterprise-frameworks-without-the-fog
 status: open
-open_actions: 37
+open_actions: 43
 completed_actions: 0
 chapters_reviewed:
 - 01-why-frameworks-fail-when-treated-as-religion
@@ -16,20 +16,21 @@ chapters_reviewed:
 - 04-technology-business-management-tbm-speaking-fina
 - 05-the-operating-model-canvas-meets-ea-vision
 - 06-safe-lean-portfolio-management-without-bureaucra
+- 07-cobit-iso-iec-27001-governance-that-doesn-t-stal
 has_markup: true
-updated_at: '2026-12-28T02:15:22.087406+00:00'
-chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/06-safe-lean-portfolio-management-without-bureaucra.md
-latest_diff_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/reviews/.diffs/06-safe-lean-portfolio-managemen-de-ai-line-edit.diff.json
+updated_at: '2026-12-28T02:16:37.338798+00:00'
+chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/07-cobit-iso-iec-27001-governance-that-doesn-t-stal.md
+latest_diff_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/reviews/.diffs/07-cobit-iso-iec-27001-governanc-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 515
-removed_words: 534
+added_words: 333
+removed_words: 402
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** I Read 1,000+ Pages of Enterprise Frameworks So You Don't Have To (`book-02-enterprise-frameworks-without-the-fog`)
-**Status:** Open Actions · **Open Actions:** 37 (0 done) · **Chapters Reviewed:** 6
+**Status:** Open Actions · **Open Actions:** 43 (0 done) · **Chapters Reviewed:** 7
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -430,3 +431,84 @@ The editorial pass moves the text from a "translated" or "assembled" feel toward
 **Overall Narrative Shift**
 The editorial pass successfully moves the text from a "Standard AI Output" (characterized by conversational fillers, repetitive sentence structures, and "teacher-to-student" phrasing) to a "Professional Consultant" voice. The narrative now feels more authoritative and streamlined; it prioritizes high-impact verbs and precise industry terminology over descriptive fluff. By adding subjects to the case study and removing "hand-holding" transitions, the text flows with a more natural, human-led logic that builds credibility with a sophisticated professional audience.
 <!-- /CHAPTER:06-safe-lean-portfolio-management-without-bureaucra -->
+
+<!-- CHAPTER:07-cobit-iso-iec-27001-governance-that-doesn-t-stal -->
+### COBIT & ISO/IEC 27001: Governance That Doesn't Stall Delivery (`07-cobit-iso-iec-27001-governance-that-doesn-t-stal`)
+*Score:* 100 -> 100/100 · *Markup:* +333 / -402 words (18 passages) · *Status:* Applied · *Updated:* 2026-12-28 02:16 UTC
+
+### Developmental & Continuity Editorial Audit
+
+**Current Status:** 2/5 (Heat Level)
+**Tone Assessment:** The current draft leans too heavily into "Textbook Mode." It describes the frameworks rather than *deconstructing* them for the reader. For a book titled *I Read 1,000+ Pages... So You Don't Have To*, the current text is doing the opposite—it is presenting a list of what the reader already knows (or can find on Wikipedia) rather than the "20% that drives decisions."
+
+---
+
+### 1. British English & Voice Authenticity
+*   **The "AI Slop" Check:** The opening sentence ("In today’s fast-paced digital environment...") is a hallmark of AI-generated filler. It is a "low-value" sentence that provides no unique insight.
+*   **Vocabulary:** Spelling is correct (organisational, etc.), but the cadence is "Global Corporate." It lacks the "British Executive" weight—the understated, slightly cynical, but highly authoritative tone of a 35-year veteran.
+*   **The "Gary" Factor:** The "spiky profile" (autistic) perspective should manifest as a preference for **precision over fluff**. The current draft uses "win-win scenario" and "crucial to strike a balance"—these are "soft" phrases. Gary’s voice should be "harder": *“Governance is the friction point where strategy meets reality.”*
+
+### 2. Genre & POV Consistency
+*   **The "20%" Rule:** The book's premise is to strip away the 1,000 pages. However, the draft lists 6 COBIT categories and 10 ISO sections. This is "Framework Religion." To stay true to the book's promise, you should consolidate these into the *functional* distinctions that matter to a CIO.
+*   **Knowledge Asymmetry:** The draft assumes the reader doesn't know what COBIT is. In reality, the target audience (Enterprise Architects/CTOs) knows what it is; they just hate how cumbersome it feels to implement. The writing should pivot from *definition* to *distillation*.
+
+### 3. Continuity & Pacing
+*   **Bridge from Ch 6:** Chapter 6 ends on "Operational Efficiency" and "Risk Mitigation." This chapter should pick up that thread immediately. Instead of a new intro, it should start by saying: *"If SAFe gives you the 'how' of delivery, COBIT and ISO 27001 provide the 'guardrails' that ensure that delivery doesn't result in a catastrophic breach or a regulatory fine."*
+*   **Bridge to Ch 8:** The conclusion needs to point more aggressively toward the "90-Day Playbook." It should hint that while these frameworks are heavy, the *practice* of using them can be lean.
+
+---
+
+### 4. Specific "Slop" Identifications
+*   **§1 Staging:** "Two key standards that have stood the test of time..." (Signals importance without adding a fact).
+*   **§3 Inflation:** "Navigating the complexities of integrating..." (Ordinary fact dressed as a pivotal journey).
+*   **§4 Formatting by rule:** The numbered lists for COBIT and ISO sections are "Wikipedia-style" and should be condensed into a narrative or a high-impact summary table.
+
+---
+
+### Action Items
+
+- [ ] **Rewrite the Introduction:** Remove "fast-paced digital environment." Start with a "hard truth" about why governance is usually seen as the "Department of No" and how to flip that script.
+- [ ] **Condense the Framework Lists:** Instead of 10 points for ISO and 6 for COBIT, group them into three "Executive Pillars": *Risk, Compliance, and Velocity.*
+- [ ] **Inject "Practitioner Grit":** Replace "win-win scenario" and "crucial to strike a balance" with specific architectural trade-offs (e.g., "The trade-off between 'Perfect Security' and 'Time-to-Market'").
+- [ ] **Refine the Case Study:** Make the UK Central Government example more specific. Instead of "clear ROI," mention a specific hurdle (e.g., "moving legacy departmental silos into a unified security posture without breaking existing service delivery").
+- [ ] **Strengthen the Bridge:** Explicitly reference the "Lean Portfolio Management" metrics from Chapter 6 to show how COBIT/ISO feed into those specific KPIs.
+- [ ] **Remove AI Clichés:** Delete "stood the test of time," "navigating the complexities," and "meaningful change." Replace with active, punchy verbs.
+
+#### Narrative Effect of Markup
+### Narrative Effect of the Markup
+
+**Change 1**
+*   **Where / Beat:** Introduction / Opening Hook
+*   **What Changed:** Removed the generic "In today’s fast-paced digital environment" filler; replaced it with a punchier hook regarding "compliance boxes" and "implementation paralysis."
+*   **Narrative Effect:** This removes the "AI-standard" opening, which often signals a lack of original thought to the reader. By identifying a specific pain point (paralysis), the text immediately establishes a "problem/solution" arc, making the technical content feel like a necessary remedy rather than a dry academic summary.
+
+**Change 2**
+*   **Where / Beat:** COBIT Framework Overview
+*   **What Changed:** Swapped generic verbs (provides/covers) for more precise, professional terminology (offers/encompasses/lifecycle).
+*   **Narrative Effect:** This polishes the professional "veneer." It shifts the voice from a student-level description to an expert-level commentary. Using "lifecycle" instead of "managing acquisitions" adds a layer of industry-specific authority that builds trust with a technical audience.
+
+**Change 3**
+*   **Where / Beat:** ISO/IEC 27001 Overview
+*   **What Changed:** Replaced "cornerstone" with "definitive"; tightened bullet point descriptions to be more action-oriented (Setting, Identifying, Defining).
+*   **Narrative Effect:** The shift to "definitive" increases the "weight" of the standard. By using active verbs in the list, the text moves from a passive description of what the sections *are* to a dynamic list of what the sections *do*, making the requirements feel more tangible and actionable.
+
+**Change 4**
+*   **Where / Beat:** Integration Strategies
+*   **What Changed:** Replaced colloquial advice ("Start Small but Think Big") with professional terminology ("Incremental Implementation").
+*   **Narrative Effect:** This shifts the tone from "friendly advice" to "strategic consulting." "Start Small but Think Big" is a common cliché that can undermine a professional white paper; "Incremental Implementation" aligns the text with the vocabulary of an enterprise architect.
+
+**Change 5**
+*   **Where / Beat:** Case Study (UK Central Government)
+*   **What Changed:** Refined vocabulary (Notable/Takeaways) and tightened the sentence structure to flow more naturally.
+*   **Narrative Effect:** It improves the "flow" of the evidence. By smoothing out the transition into the case study, the example feels integrated into the argument rather than tacked on as an afterthought. It moves the reader more fluidly from theory to real-world application.
+
+**Change 6**
+*   **Where / Beat:** Conclusion / Summary
+*   **What Changed:** Replaced "slowing down" with "bottleneck" and removed the "set yourself up for success" cliché.
+*   **Narrative Effect:** The conclusion now ends on a high-authority note. By stripping away the "cheerleader" tone of the original, the final paragraph feels like a professional guarantee of efficiency. It leaves the reader feeling empowered by a strategic insight rather than just "encouraged" by a generic summary.
+
+***
+
+**Overall Narrative Shift**
+The editorial pass successfully moves the text from a **passive, educational tone** (which often feels like an AI-generated summary) to an **authoritative, consultative voice.** By removing "filler" phrases and clichés, the markup heightens the professional stakes of the content. The narrative now functions less like a textbook and more like a strategic briefing, prioritizing "friction" and "paralysis" as the problems and "pragmatism" and "alignment" as the solutions.
+<!-- /CHAPTER:07-cobit-iso-iec-27001-governance-that-doesn-t-stal -->
