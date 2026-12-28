@@ -1,6 +1,6 @@
 ---
 chapter_number: 1
-title: "Why Frameworks Fail When Treated as Religion"
+title: Why Frameworks Fail When Treated as Religion
 published: false
 ---
 
