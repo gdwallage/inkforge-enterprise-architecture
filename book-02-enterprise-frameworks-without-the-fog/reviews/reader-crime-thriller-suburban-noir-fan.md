@@ -8,24 +8,26 @@ title: Crime Thriller & Suburban Noir Fan — I Read 1,000+ Pages of Enterprise 
   So You Don't Have To
 book_id: book-02-enterprise-frameworks-without-the-fog
 status: open
-score: 6.7
+score: 6.6
 chapter_scores:
   01-why-frameworks-fail-when-treated-as-religion: 7.4
   02-togaf-9-10-in-plain-english-what-to-keep-what-to: 7.2
   03-archimate-3-as-a-common-language-lessons-from-de: 5.5
   04-technology-business-management-tbm-speaking-fina: 6.5
+  05-the-operating-model-canvas-meets-ea-vision: 6.5
 chapters_reviewed:
 - 01-why-frameworks-fail-when-treated-as-religion
 - 02-togaf-9-10-in-plain-english-what-to-keep-what-to
 - 03-archimate-3-as-a-common-language-lessons-from-de
 - 04-technology-business-management-tbm-speaking-fina
-updated_at: '2026-12-28T03:14:42.121377+00:00'
-chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/04-technology-business-management-tbm-speaking-fina.md
+- 05-the-operating-model-canvas-meets-ea-vision
+updated_at: '2026-12-28T03:18:31.214759+00:00'
+chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/05-the-operating-model-canvas-meets-ea-vision.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** I Read 1,000+ Pages of Enterprise Frameworks So You Don't Have To (`book-02-enterprise-frameworks-without-the-fog`)
-**Overall Book Score:** **6.7 / 10** (4 chapter(s) reviewed)
+**Overall Book Score:** **6.6 / 10** (5 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -176,3 +178,42 @@ The content is technically sound and logically structured, but it lacks the "hum
 - **Voice & Authenticity:** The voice was authentic and fitting for the topic, but could be slightly more conversational for better engagement.
 - **Line/Scene:** Specific lines and scenes could use more context or examples to enhance engagement.
 <!-- /CHAPTER:04-technology-business-management-tbm-speaking-fina -->
+
+<!-- CHAPTER:05-the-operating-model-canvas-meets-ea-vision -->
+### The Operating Model Canvas Meets EA Vision (`05-the-operating-model-canvas-meets-ea-vision`)
+*Score:* **6.5/10** · *Updated:* 2026-12-28 03:18 UTC
+
+As a fan of Crime Thriller and Suburban Noir, I’m used to looking for the "gritty truth" beneath a polished surface. I look for the motive, the tension, and the human cost of a situation. When I read this chapter, I’m looking for the "crime scene"—the organizational chaos that happens when architecture fails—and the "detective"—the architect who fixes it.
+
+Here is my candid feedback.
+
+### 1. What hooked you
+To be honest, as a noir fan, the "hook" is currently missing because the stakes aren't visceral enough. You start with a high-level observation: *"In the quest to align business strategy..."* This is a "safe" opening. 
+
+What would hook me is the **consequence of failure**. In a thriller, we start with the body on the floor. In this book, the "body" is a multi-million pound project that collapsed because the Operating Model was a fantasy. If you start with the *pain*—the frustration of a C-suite executive watching their strategy evaporate into a "framework clutter" graveyard—you’ll grab my attention much faster.
+
+### 2. Where tension dipped or felt artificial/AI-written
+The prose is very "smooth," which is often a red flag for AI-generated content or overly sanitized corporate copy. 
+*   **The "Balanced" Structure:** Every section follows a perfect, predictable rhythm (Definition -> Example -> Conclusion). While logically sound, it lacks the "pulse" of a human expert sharing a hard-won truth. 
+*   **The "Safe" Examples:** The examples (microservices, data science) are the "default" settings of the tech world. They don't feel like they were pulled from a specific, messy, real-world battle. 
+*   **Lack of Friction:** There is no mention of the *difficulty* of this process. In noir, the protagonist struggles. Here, the transition from "Current State" to "Future State" feels like a clean jump. Where is the resistance? Where is the "villain" (legacy debt, bureaucratic inertia, fear of change)?
+
+### 3. Character & UK Voice Authenticity
+You asked for **West Midlands UK** authenticity. Currently, the voice is "Global Corporate Neutral." It could be written by someone in London, New York, or Sydney.
+
+To inject that West Midlands/UK "straight-talking" grit into a professional context:
+*   **Directness:** The Midlands voice often leans into a "no-nonsense" practicality. It’s about getting the job done without the fluff. 
+*   **The "Spiky Profile":** Since you mentioned your "spiky profile" in the series bible, let that bleed into the prose. Don't just provide the "standard" view; provide the *obsessive, deep-dive* view. Use sharper, more decisive verbs.
+*   **Vocabulary:** Instead of "indispensable guidepost" (very flowery), consider something more grounded like "the blueprint that actually holds water."
+
+### 4. Specific line/scene suggestions
+*   **The Intro:** Instead of *"In the quest to align..."*, try something with more "Noir" stakes: *"Most enterprise architectures are just beautiful maps of a territory that doesn't exist. They look great on a slide deck, but they fail the moment they hit the reality of a live operating model."*
+*   **The "Current State" Section:** You mention "compliance and risk management become paramount." Give me a "crime scene" detail here. *“In the regulated financial sector, a lack of alignment isn't just an inefficiency—it’s a regulatory landmine waiting to go off.”*
+*   **The Roadmap:** You mention "managing resistance." This is where the "Suburban Noir" element lives. Describe the *human* friction. Who is resisting? Why? Is it a manager afraid of losing power? A team exhausted by "change fatigue"? Give that some weight.
+*   **The Conclusion:** It’s a bit "happily ever after." End on a "Call to Action" that feels like a command. *“The goal isn't to finish the roadmap; it’s to ensure that when the next crisis hits, the organization’s 'nervous system' is robust enough to handle the shock.”*
+
+**Summary for the Author:**
+The content is technically excellent and logically sound. However, to move it from "competent manual" to "authoritative masterpiece," you need to inject more **friction** and **personality**. Stop trying to be "perfectly professional" and start being "brutally practical." Show me the scars you've earned in the trenches of UK government and banking transformation.
+
+**Score: 6.5/10**
+<!-- /CHAPTER:05-the-operating-model-canvas-meets-ea-vision -->
