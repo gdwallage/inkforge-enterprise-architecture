@@ -17,6 +17,7 @@ chapter_scores:
   05-the-operating-model-canvas-meets-ea-vision: 5.5
   06-safe-lean-portfolio-management-without-bureaucra: 7.2
   07-cobit-iso-iec-27001-governance-that-doesn-t-stal: 5.8
+  08-your-minimum-viable-architecture-practice-90-day: 6.2
 chapters_reviewed:
 - 01-why-frameworks-fail-when-treated-as-religion
 - 02-togaf-9-10-in-plain-english-what-to-keep-what-to
@@ -25,13 +26,14 @@ chapters_reviewed:
 - 05-the-operating-model-canvas-meets-ea-vision
 - 06-safe-lean-portfolio-management-without-bureaucra
 - 07-cobit-iso-iec-27001-governance-that-doesn-t-stal
-updated_at: '2026-12-28T03:27:10.032114+00:00'
-chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/07-cobit-iso-iec-27001-governance-that-doesn-t-stal.md
+- 08-your-minimum-viable-architecture-practice-90-day
+updated_at: '2026-12-28T03:30:56.550188+00:00'
+chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/08-your-minimum-viable-architecture-practice-90-day.md
 ---
 
 # Reader Review: Dark Comedy & Character-Driven Fiction Reader
 **Book:** I Read 1,000+ Pages of Enterprise Frameworks So You Don't Have To (`book-02-enterprise-frameworks-without-the-fog`)
-**Overall Book Score:** **6.1 / 10** (7 chapter(s) reviewed)
+**Overall Book Score:** **6.1 / 10** (8 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -276,3 +278,41 @@ The chapter is currently a "Map." It tells me where the mountains are, but it do
 
 **Score: 5.8/10** (High on technical utility, low on "narrative" hook and unique voice).
 <!-- /CHAPTER:07-cobit-iso-iec-27001-governance-that-doesn-t-stal -->
+
+<!-- CHAPTER:08-your-minimum-viable-architecture-practice-90-day -->
+### Your Minimum Viable Architecture Practice (90-Day Playbook) (`08-your-minimum-viable-architecture-practice-90-day`)
+*Score:* **6.2/10** · *Updated:* 2026-12-28 03:30 UTC
+
+As a **Dark Comedy & Character-Driven Fiction Reader**, I’m approaching this text as if the "Enterprise Architecture Practice" is the protagonist and the "90-Day Playbook" is its journey. I’m looking for the "soul" in the machine—the grit, the human friction, and the specific "flavor" of the narrator.
+
+Here is my candid feedback:
+
+### 1. What hooked me
+The "90-Day" timeframe is the hook. In fiction, this is the "ticking clock." It creates an immediate sense of urgency. You aren't just telling me how to do architecture; you’re promising a transformation before the quarter ends. That "Minimum Viable" framing also appeals to my love of "scrappy" protagonists—the idea of stripping away the bloated, useless "noise" feels like a rebellion against a bloated system, which I find narratively satisfying.
+
+### 2. Where tension dipped or felt artificial/AI-written
+The tension drops significantly once we hit the "Step 1 through Step 9" structure. While logically sound, it feels like a "perfect world" scenario. 
+*   **The "AI" Feel:** The prose is very "clean." It lacks the "scars" of a 35-year career. It reads like a high-quality summary of a textbook rather than a battle-hardened practitioner sharing secrets. 
+*   **The Friction Gap:** There is no mention of the *resistance*. In a character-driven story, the "villain" is the inertia of the organization, the "hidden" legacy debt, or the stakeholder who refuses to move. By making every step look like a smooth transition, you lose the "dark comedy" of how messy and frustrating real enterprise transformation actually is.
+
+### 3. Character & UK Voice Authenticity
+**This is where the biggest gap lies.** 
+*   **The Voice:** Currently, the voice is "Global Corporate Neutral." It is polished, professional, and utterly devoid of regional flavor. 
+*   **West Midlands Authenticity:** You asked for West Midlands UK authenticity, but the text currently sounds like a McKinsey consultant in a glass tower in Canary Wharf. To ground this in the West Midlands (or a practitioner's authentic "working" voice), we need more "plain-speaking" grit. 
+*   **The "Spiky Profile":** Your bio mentions an "openly autistic/spiky profile." That is a massive narrative asset. The current text is too "smooth" to reflect that. I want to hear the *precision* of that profile—the obsession with the "why" of a specific technical failure, the disdain for "corporate buzzword filler" (which you mention in your goals but haven't fully executed in this chapter's prose).
+
+### 4. Specific line/scene suggestions
+*   **Inject "War Stories":** Instead of just "Step 3: Set Up a Baseline Inventory," add a "Reality Check" or "The Horror Story" sidebar. *Example:* "You’ll find a server in a cupboard that hasn't been touched since 2004 and is somehow still powering the payroll system. That’s your baseline."
+*   **The "Anti-Buzzword" Pass:** You have a directive to cut "AI clichés." In Step 5 (Reference Architecture), the phrase "modular and adaptable" is a bit of a cliché. Try something more visceral: "Build a blueprint that doesn't shatter the moment someone tries to plug a new service into it."
+*   **Voice Tweak:** To bring in that West Midlands/Practitioner weight, lean into more direct, slightly more "no-nonsense" phrasing. 
+    *   *Current:* "These objectives must dictate your architectural strategy."
+    *   *Suggested:* "If the Board doesn't care about it, it shouldn't be in your architecture. Period."
+
+### 5. Summary of Friction
+The "plot" of this chapter is: *Problem -> Solution.* 
+The "character" of this chapter is: *The Perfect Consultant.* 
+To make it a "Page Turner" for a professional audience, the character needs to be: *The Experienced Practitioner who has seen the bodies buried in the legacy code and is showing the reader how to dig them up safely.*
+
+**Score: 6.2/10**
+*(High on structure and clarity, but currently lacking the "voice" and "grit" that makes non-fiction memorable and authoritative.)*
+<!-- /CHAPTER:08-your-minimum-viable-architecture-practice-90-day -->
