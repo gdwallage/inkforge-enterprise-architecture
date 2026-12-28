@@ -17,6 +17,7 @@ chapter_scores:
   05-the-operating-model-canvas-meets-ea-vision: 7.8
   06-safe-lean-portfolio-management-without-bureaucra: 8.2
   07-cobit-iso-iec-27001-governance-that-doesn-t-stal: 7.2
+  08-your-minimum-viable-architecture-practice-90-day: 7.2
 chapters_reviewed:
 - 01-why-frameworks-fail-when-treated-as-religion
 - 02-togaf-9-10-in-plain-english-what-to-keep-what-to
@@ -25,13 +26,14 @@ chapters_reviewed:
 - 05-the-operating-model-canvas-meets-ea-vision
 - 06-safe-lean-portfolio-management-without-bureaucra
 - 07-cobit-iso-iec-27001-governance-that-doesn-t-stal
-updated_at: '2026-12-28T03:28:40.137899+00:00'
-chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/07-cobit-iso-iec-27001-governance-that-doesn-t-stal.md
+- 08-your-minimum-viable-architecture-practice-90-day
+updated_at: '2026-12-28T03:32:26.783263+00:00'
+chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/08-your-minimum-viable-architecture-practice-90-day.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** I Read 1,000+ Pages of Enterprise Frameworks So You Don't Have To (`book-02-enterprise-frameworks-without-the-fog`)
-**Overall Book Score:** **7.1 / 10** (7 chapter(s) reviewed)
+**Overall Book Score:** **7.1 / 10** (8 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -275,3 +277,35 @@ The structure is rock solid, and the content is high-quality. However, it curren
 
 **Score: 7.2/10**
 <!-- /CHAPTER:07-cobit-iso-iec-27001-governance-that-doesn-t-stal -->
+
+<!-- CHAPTER:08-your-minimum-viable-architecture-practice-90-day -->
+### Your Minimum Viable Architecture Practice (90-Day Playbook) (`08-your-minimum-viable-architecture-practice-90-day`)
+*Score:* **7.2/10** · *Updated:* 2026-12-28 03:32 UTC
+
+Alright, let’s have a look at this. I’m coming at this from a West Midlands perspective—which, in a professional context, means I’ve got zero time for "fluff." I want to see the "how" and the "why" without the corporate window-dressing. If it sounds like it was written by a committee to please everyone, I’m going to flag it.
+
+Here is my feedback on the **Minimum Viable Architecture Practice (90-Day Playbook)**.
+
+### 1. What hooked you
+The **"90-Day Playbook"** framing is the strongest hook. In the world of Enterprise Architecture, things often feel like they take forever to move an inch. Giving a specific, finite timeframe (90 days) creates an immediate sense of urgency and achievability. It promises a "quick win" in a space usually dominated by "multi-year transformations." That’s a very effective way to grab a busy CTO’s attention.
+
+### 2. Where tension dipped or felt artificial/AI-written
+The tension here is low because the text is very "perfect." It reads like a polished brochure rather than a battle-hardened playbook. 
+*   **The "Easy Button" Problem:** Steps like "Task a cross-functional team with a comprehensive asset audit" (Step 3) feel a bit like "AI-generated advice." In reality, getting a cross-functional team to actually do a comprehensive audit is a massive political and logistical headache. 
+*   **Lack of Friction:** Because there’s no mention of the *resistance* you’ll face (the "messy middle"), the pacing feels a bit too smooth. It tells me *what* to do, but it doesn't acknowledge the "blood, sweat, and tears" of doing it in a legacy environment. It feels a bit like a "happy path" description.
+
+### 3. Character & UK Voice Authenticity
+Since this is non-fiction, "character" refers to the **Authorial Voice**. 
+*   **The Voice:** It’s very "Standard Corporate." It’s professional and clear, but it lacks the "spiky profile" or the "practitioner's grit" mentioned in your series bible. 
+*   **West Midlands/UK Check:** It’s perfectly acceptable "British Executive" English. However, to make it feel more authentic to a seasoned UK practitioner, it could use a bit more "straight talk." It’s currently very "safe." A West Midlands professional often values the "no-nonsense" approach—cutting through the jargon to get to the point. Right now, it’s a bit "polite."
+
+### 4. Specific line/scene suggestions
+*   **Step 3 (The Inventory):** This is where most projects die. I’d suggest adding a "Reality Check" or "Pro-Tip" box here. *Example: "Warning: You will find things you didn't know existed. Don't try to map everything perfectly on Day 1; focus on the 'crown jewels' first."*
+*   **Step 6 (Governance):** "Establish governance to manage changes" is a bit dry. To make it more "playbook" style, give it a bit more teeth. *Suggestion: "Build a governance framework that doesn't become a bottleneck. The goal is 'guardrails,' not 'gatekeepers.'"*
+*   **The Conclusion:** It’s a bit standard. I’d love to see a final "Day 91" thought—a call to action that acknowledges that while the MVA is the foundation, the real work of evolution begins now.
+
+### Summary of Experience
+It’s a very clean, logical flow. It’s easy to skim, which is great for executives. However, it feels like the "What" and the "How" are there, but the "Whoa, that's actually hard" part is missing. To make this a true "Playbook," it needs to acknowledge the friction of the 90-day sprint.
+
+**Score: 7.2/10**
+<!-- /CHAPTER:08-your-minimum-viable-architecture-practice-90-day -->
