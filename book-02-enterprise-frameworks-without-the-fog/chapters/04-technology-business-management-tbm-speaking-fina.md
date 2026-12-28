@@ -1,6 +1,6 @@
 ---
 chapter_number: 4
-title: "Technology Business Management (TBM): Speaking Finance to the CFO"
+title: 'Technology Business Management (TBM): Speaking Finance to the CFO'
 published: false
 ---
 
@@ -14,7 +14,7 @@ At its core, TBM is a strategic approach that integrates the budgeting process, 
 
 **Step 1: Cost Management**
 
-Organizations must first understand where they’re spending money on technology. This involves detailed categorization of costs across various functions such as hardware, software, support services, and cloud subscriptions. TBM recommends breaking these down into discrete components to ensure accuracy and transparency.
+Organizations must first understand where they're spending money on technology. This involves detailed categorization of costs across various functions such as hardware, software, support services, and cloud subscriptions. TBM recommends breaking these down into discrete components to ensure accuracy and transparency.
 
 **Step 2: Budgeting Process Integration**
 
@@ -26,7 +26,7 @@ Beyond mere cost management and budgeting, TBM focuses on measuring the actual v
 
 **Step 4: Continuous Improvement**
 
-Continuous monitoring and adjustment of technology investments based on ongoing feedback loops is key to TBM. Organizations need mechanisms to track performance against KPIs and make informed adjustments to maintain alignment with evolving business needs.
+Continuous monitoring and adjustment of technology investments based on ongoing feedback loops is key to TBM. Organizations need mechanisms to track performance against Key Performance Indicators (KPIs) and make informed adjustments to maintain alignment with evolving business needs.
 
 #### Implementing TBM in Practice
 

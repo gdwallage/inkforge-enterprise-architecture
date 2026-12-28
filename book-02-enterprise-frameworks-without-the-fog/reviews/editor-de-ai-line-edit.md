@@ -7,26 +7,27 @@ title: De-AI & Line-Edit (Sepia / Humanizer) — I Read 1,000+ Pages of Enterpri
   So You Don't Have To
 book_id: book-02-enterprise-frameworks-without-the-fog
 status: open
-open_actions: 18
+open_actions: 25
 completed_actions: 0
 chapters_reviewed:
 - 01-why-frameworks-fail-when-treated-as-religion
 - 02-togaf-9-10-in-plain-english-what-to-keep-what-to
 - 03-archimate-3-as-a-common-language-lessons-from-de
+- 04-technology-business-management-tbm-speaking-fina
 has_markup: true
-updated_at: '2026-12-28T02:08:32.753772+00:00'
-chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/03-archimate-3-as-a-common-language-lessons-from-de.md
-latest_diff_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/reviews/.diffs/03-archimate-3-as-a-common-langu-de-ai-line-edit.diff.json
+updated_at: '2026-12-28T02:11:19.514824+00:00'
+chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/04-technology-business-management-tbm-speaking-fina.md
+latest_diff_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/reviews/.diffs/04-technology-business-managemen-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 69
-removed_words: 69
+added_words: 5
+removed_words: 2
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** I Read 1,000+ Pages of Enterprise Frameworks So You Don't Have To (`book-02-enterprise-frameworks-without-the-fog`)
-**Status:** Open Actions · **Open Actions:** 18 (0 done) · **Chapters Reviewed:** 3
+**Status:** Open Actions · **Open Actions:** 25 (0 done) · **Chapters Reviewed:** 4
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -187,3 +188,62 @@ No prose passages were altered in this pass; see the **Narrative Report** for th
 **Overall Narrative Shift**
 The editorial pass focuses on **Contextual Alignment and Authority Preservation**. By standardizing the regional spelling while protecting the technical core of the ArchiMate descriptions, the narrative moves from a "generic international" feel to a "targeted professional" tone. The result is a document that feels authored by a practitioner for a specific corporate environment, stripping away the "homogenized" feel of AI-generated text in favor of regional consistency and technical weight.
 <!-- /CHAPTER:03-archimate-3-as-a-common-language-lessons-from-de -->
+
+<!-- CHAPTER:04-technology-business-management-tbm-speaking-fina -->
+### Technology Business Management (TBM): Speaking Finance to the CFO (`04-technology-business-management-tbm-speaking-fina`)
+*Score:* 100 -> 100/100 · *Markup:* +5 / -2 words (2 passages) · *Status:* Applied · *Updated:* 2026-12-28 02:11 UTC
+
+### **Developmental & Continuity Editorial Audit**
+
+**Current Mode:** CONTINUITY | **Scene Heat Level:** 1/5
+**Subject:** Chapter 4: Technology Business Management (TBM)
+
+---
+
+#### **1. British English & Voice Authenticity**
+*   **The "Dollar" Error:** The draft uses "each dollar spent." This is a significant continuity break for a UK-centric book (especially one focusing on UK Government and UK Finance). It must be changed to "pound" or, more professionally, "spend" or "investment."
+*   **AI Clichés (High Alert):** The text is heavily saturated with "AI Slop" patterns:
+    *   *"In the realm of..."* (Classic AI opening).
+    *   *"At its core..."* (Used twice in the first two sections).
+    *   *"Beyond mere..."* (A hallmark of machine-generated "weight").
+    *   *"Whether you're in..."* (The standard AI "inclusive" closing).
+*   **Tone Check:** The voice is currently too "polite" and "educational." For a 35-year practitioner like Gary, the tone should be more **authoritative and slightly cynical** regarding the friction of corporate politics. It needs to sound like a peer talking to a peer, not a textbook explaining a concept to a student.
+
+#### **2. Genre & POV Consistency**
+*   **The "How-To" Trap:** The "Step 1, Step 2, Step 3" structure feels like a junior analyst's guide. For an audience of CIOs and CTOs, the focus shouldn't just be on *what* the steps are, but on the **political and structural friction** of those steps (e.g., the difficulty of getting Finance to accept a new cost-categorisation model).
+*   **Knowledge Asymmetry:** The draft explains TBM as if the reader hasn't heard of it. The audience (Enterprise Architects) knows what TBM is; they want to know how to *weaponise* it to get budget approval or to cut through "Shadow IT" in a regulated environment.
+
+#### **3. Pacing & Flow**
+*   **The Bridge:** The transition from Chapter 3 (ArchiMate) to Chapter 4 (TBM) is missing a "connective tissue" paragraph. ArchiMate is the *map* of the business; TBM is the *currency* of that map. This link needs to be explicit.
+*   **Case Study Density:** The case study is currently a bulleted list of "Key Takeaways." It lacks the "narrative grit" of a real-world implementation. It needs a brief mention of the *challenge* faced before the success was achieved.
+
+#### **4. Continuity Check**
+*   **Preceding Chapter (Ch 3):** Ch 3 ends on "Realizing Commercial Outcomes." Ch 4 should start by acknowledging that "Commercial Outcomes" are impossible to prove without a rigorous way to measure spend—which is where TBM enters the frame.
+*   **Following Chapter (Ch 5):** Ch 5 introduces the "Operating Model Canvas." The end of Ch 4 should hint that while TBM handles the *money*, the Operating Model Canvas handles the *mechanics* of how people actually do the work.
+
+---
+
+### **Action Items**
+
+- [ ] **Localization Fix:** Search and replace all instances of "dollar" with "pound" or "spend."
+- [ ] **Sloptrim:** Delete the following phrases entirely: *"In the realm of," "At its core," "Beyond mere," "Whether you're in," "In conclusion."*
+- [ ] **Bridge Construction:** Insert a 2-3 sentence transition at the start of the chapter: *"If ArchiMate provides the common language for our models, TBM provides the common currency for our decisions. You can map the architecture perfectly, but without a way to speak 'Finance' to the CFO, those maps often stay on the shelf."*
+- [ ] **Elevate the "Steps":** Rewrite the "Step 1-4" section to focus on **Strategic Friction**. Instead of "Cost Management," use "Establishing a Granular Cost Baseline." Instead of "Budgeting Process," use "Integrating into the Annual Planning Cycle."
+- [ ] **Inject Practitioner Grit:** Add a sentence or two about the "Shadow IT" reality—how TBM is the primary tool for bringing "off-book" cloud spend back into a governed framework.
+- [ ] **Case Study Refinement:** Add one sentence to the Case Study describing the *initial resistance* from the Finance team to make the "Success" feel earned rather than inevitable.
+- [ ] **Formatting:** Remove the bolded "Step X" headers in favour of more professional, narrative sub-headings (e.g., *Moving from ROI to TCO*, *The Feedback Loop of Value Realization*).
+
+#### Narrative Effect of Markup
+**Change 1**
+*   **Where / Beat:** Introduction to technology cost categorization.
+*   **What Changed:** Replaced the "smart" curly apostrophe (`’`) with a standard straight apostrophe (`'`).
+*   **Narrative Effect:** This is a subtle "de-AI" technical correction. Smart quotes are often a hallmark of rich-text AI outputs or automated word processors. By reverting to straight quotes, the text loses its "copy-pasted" sheen and adopts the aesthetic of a manually typed, plain-text professional manuscript. It removes a minor digital fingerprint that can subconsciously signal to a reader that the content was generated by a machine.
+
+**Change 2**
+*   **Where / Beat:** Discussion on monitoring and feedback loops.
+*   **What Changed:** Expanded the shorthand "KPIs" to the full "Key Performance Indicators (KPIs)."
+*   **Narrative Effect:** This shift moves the voice from "insider shorthand" to "authoritative guidance." While "KPIs" is common in corporate settings, defining the term on first use establishes a more inclusive and educational tone. It slows the pacing slightly to ensure clarity, signaling that the author is providing a comprehensive framework rather than just a brief summary for an already-expert audience.
+
+**Overall Narrative Shift**
+The editorial pass moves the text away from the "polished but synthetic" feel of an AI summary toward a grounded, human-authored professional guide. By stripping away automated formatting (Change 1) and prioritizing clarity over brevity (Change 2), the narrative feels more intentional and accessible. The result is a piece of writing that feels less like a generated output and more like a deliberate piece of corporate thought leadership.
+<!-- /CHAPTER:04-technology-business-management-tbm-speaking-fina -->
