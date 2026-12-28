@@ -8,24 +8,26 @@ title: UK West Midlands Authenticity Beta Reader — I Read 1,000+ Pages of Ente
   Frameworks So You Don't Have To
 book_id: book-02-enterprise-frameworks-without-the-fog
 status: open
-score: 6.7
+score: 6.9
 chapter_scores:
   01-why-frameworks-fail-when-treated-as-religion: 6.8
   02-togaf-9-10-in-plain-english-what-to-keep-what-to: 7.2
   03-archimate-3-as-a-common-language-lessons-from-de: 6.5
   04-technology-business-management-tbm-speaking-fina: 6.2
+  05-the-operating-model-canvas-meets-ea-vision: 7.8
 chapters_reviewed:
 - 01-why-frameworks-fail-when-treated-as-religion
 - 02-togaf-9-10-in-plain-english-what-to-keep-what-to
 - 03-archimate-3-as-a-common-language-lessons-from-de
 - 04-technology-business-management-tbm-speaking-fina
-updated_at: '2026-12-28T03:16:58.691586+00:00'
-chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/04-technology-business-management-tbm-speaking-fina.md
+- 05-the-operating-model-canvas-meets-ea-vision
+updated_at: '2026-12-28T03:20:47.777696+00:00'
+chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/05-the-operating-model-canvas-meets-ea-vision.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** I Read 1,000+ Pages of Enterprise Frameworks So You Don't Have To (`book-02-enterprise-frameworks-without-the-fog`)
-**Overall Book Score:** **6.7 / 10** (4 chapter(s) reviewed)
+**Overall Book Score:** **6.9 / 10** (5 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -167,3 +169,41 @@ It feels like a very competent "How-To" guide, but it doesn't yet feel like a "M
 
 **Score: 6.2/10**
 <!-- /CHAPTER:04-technology-business-management-tbm-speaking-fina -->
+
+<!-- CHAPTER:05-the-operating-model-canvas-meets-ea-vision -->
+### The Operating Model Canvas Meets EA Vision (`05-the-operating-model-canvas-meets-ea-vision`)
+*Score:* **7.8/10** · *Updated:* 2026-12-28 03:20 UTC
+
+Alright, let's have a look at this. I’m coming at this from a West Midlands perspective—which means I’ve got no time for "fluff," I want to know if the thing actually *works*, and I want to hear it straight. 
+
+Since this is a non-fiction professional piece, there isn't any "dialogue" in the traditional sense, so I’m judging the **Author’s Voice** as the "character" and the **Prose Flow** as the "pacing."
+
+### 1. What hooked you
+The strongest hook is the phrase: **"many enterprise architects and C-level executives treat it as just another piece of framework clutter."** 
+
+That’s the bit that landed. It identifies a real-world frustration. Every professional in that space has sat in a meeting where a "canvas" or a "framework" was just another slide deck that nobody actually used. By calling it "clutter," you’re showing you’re "in the trenches" with them. That builds immediate rapport.
+
+### 2. Where tension dipped or felt artificial/AI-written
+The middle sections—specifically **"Aligning Strategy with Execution"** and **"Leveraging EA Vision for Direction"**—start to feel a bit "safe." 
+
+When you move into the bullet points (Leadership Structure, Customer Relationships, etc.), the prose becomes very "textbook." It loses that bit of "practitioner grit" you have in the intro. It feels like it's ticking boxes rather than telling a compelling story of *how* a transformation actually feels when it's falling apart or finally clicking into place. It’s competent, but it’s "invisible" writing—it doesn't make me lean in; it just makes me nod.
+
+### 3. Character & UK Voice Authenticity
+As a West Midlands reader, I value **straight-talking**. Your prose is very "British Executive"—it’s polished, correct, and professional. 
+
+However, because it’s so polished, it risks feeling a bit "sanitised." To give it that Midlands "straight-talk" authenticity, you could lean a bit more into the *consequences* of getting it wrong. Instead of just saying "it’s an indispensable guidepost," you could be more blunt about the mess that happens when the Operating Model and the EA Vision aren't talking to each other (e.g., "The project stalls, the budget evaporates, and everyone ends up pointing fingers at the wrong department").
+
+### 4. Specific line/scene suggestions
+*   **The Intro:** You could sharpen the "clutter" point. 
+    *   *Current:* "...many enterprise architects and C-level executives treat it as just another piece of framework clutter."
+    *   *Suggested:* "...many enterprise architects and C-level executives treat it as just another piece of framework clutter—a 'nice to have' slide that gathers dust in a folder. But when you marry it to your EA vision, it stops being a drawing and starts being a roadmap."
+*   **The "For Instance" sections:** These feel a bit repetitive. Instead of "For instance, if your organization operates within...", try to vary the transition. Use a "Real-world scenario" header or a "Case in Point" call-out box to break up the wall of text.
+*   **The Conclusion:** It’s a bit "soft." You want to end on a punch. 
+    *   *Current:* "...driving sustainable growth and competitive advantage." (Very standard corporate speak).
+    *   *Suggested:* "...driving sustainable growth. Because at the end of the day, an architecture that doesn't move the needle on the ground is just a pretty map of a territory that's already changed."
+
+### 5. Summary of Friction
+The logic is flawless. There are no continuity errors. The transition from "Current State" to "Future State" to "Roadmap" is the standard, correct way to teach this. The only "friction" is the lack of **emotional stakes**—which is hard in non-fiction, but you can solve this by highlighting the *pain* of the status quo more vividly.
+
+**Score: 7.8/10**
+<!-- /CHAPTER:05-the-operating-model-canvas-meets-ea-vision -->
