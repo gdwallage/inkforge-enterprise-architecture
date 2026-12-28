@@ -1,6 +1,6 @@
 # Reviews & Editorial Scorecard — I Read 1,000+ Pages of Enterprise Frameworks So You Don't Have To
 
-- **Average Reader Score:** **6.6 / 10**
+- **Average Reader Score:** **6.4 / 10**
 - **Total Open Editor Actions:** **49**
 
 ## Reader Reviews & Scores
@@ -10,7 +10,7 @@
 | [Dark Comedy & Character-Driven Fiction Reader](./reader-dark-comedy-character-driven-fiction-reader.md) | open | 3 | **6.3/10** |
 | [Adult / Dark Romance & Erotica Critic](./reader-adult-dark-romance-erotica-critic.md) | open | 3 | **6.4/10** |
 | [UK West Midlands Authenticity Beta Reader](./reader-uk-west-midlands-authenticity-beta-reader.md) | open | 3 | **6.8/10** |
-| [Commercial Fiction Commissioning Editor](./reader-commercial-fiction-commissioning-editor.md) | open | 2 | **7.0/10** |
+| [Commercial Fiction Commissioning Editor](./reader-commercial-fiction-commissioning-editor.md) | open | 3 | **5.8/10** |
 
 ## Editor Reports & Action Items
 | Editor Style | Status | Chapters Reviewed | Actions |
