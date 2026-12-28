@@ -8,24 +8,26 @@ title: Commercial Fiction Commissioning Editor — I Read 1,000+ Pages of Enterp
   Frameworks So You Don't Have To
 book_id: book-02-enterprise-frameworks-without-the-fog
 status: open
-score: 5.9
+score: 6.2
 chapter_scores:
   01-why-frameworks-fail-when-treated-as-religion: 6.8
   02-togaf-9-10-in-plain-english-what-to-keep-what-to: 7.2
   03-archimate-3-as-a-common-language-lessons-from-de: 3.5
   04-technology-business-management-tbm-speaking-fina: 6.2
+  05-the-operating-model-canvas-meets-ea-vision: 7.2
 chapters_reviewed:
 - 01-why-frameworks-fail-when-treated-as-religion
 - 02-togaf-9-10-in-plain-english-what-to-keep-what-to
 - 03-archimate-3-as-a-common-language-lessons-from-de
 - 04-technology-business-management-tbm-speaking-fina
-updated_at: '2026-12-28T03:17:43.671718+00:00'
-chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/04-technology-business-management-tbm-speaking-fina.md
+- 05-the-operating-model-canvas-meets-ea-vision
+updated_at: '2026-12-28T03:21:31.744991+00:00'
+chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/05-the-operating-model-canvas-meets-ea-vision.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** I Read 1,000+ Pages of Enterprise Frameworks So You Don't Have To (`book-02-enterprise-frameworks-without-the-fog`)
-**Overall Book Score:** **5.9 / 10** (4 chapter(s) reviewed)
+**Overall Book Score:** **6.2 / 10** (5 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -178,3 +180,42 @@ The content is technically sound, but the *delivery* is currently too "safe." To
 
 **Score: 6.2/10**
 <!-- /CHAPTER:04-technology-business-management-tbm-speaking-fina -->
+
+<!-- CHAPTER:05-the-operating-model-canvas-meets-ea-vision -->
+### The Operating Model Canvas Meets EA Vision (`05-the-operating-model-canvas-meets-ea-vision`)
+*Score:* **7.2/10** · *Updated:* 2026-12-28 03:21 UTC
+
+As a Commercial Fiction Commissioning Editor, I usually look for "The Hook," "The Stakes," and "The Voice." Applying those lenses to a non-fiction business text creates an interesting challenge: I am treating your **Business Case** as the **Plot**, and your **Audience** as the **Protagonist**.
+
+Here is my candid assessment of the chapter.
+
+### 1. What hooked me
+The opening paragraph successfully identifies a "villain": **Framework Clutter.** Every C-suite executive has felt the exhaustion of "death by PowerPoint" and useless frameworks. By positioning the Operating Model Canvas as the "indispensable guidepost" rather than just another slide, you create an immediate value proposition. It’s a classic "Problem/Solution" hook that works well for the professional reader.
+
+### 2. Where tension dipped or felt "AI-written"
+There is a significant "sag" in the middle sections—specifically under **"Aligning Strategy with Execution"** and **"Leveraging EA Vision for Direction."** 
+
+The prose here feels "invisible"—it is competent, but it lacks the "spiky profile" mentioned in your series bible. It reads like a high-quality textbook. Because there are no "anecdotes of failure" or "war stories," the tension (the fear of a failed transformation) evaporates. It feels like a manual rather than a manifesto. The transition from "Current State" to "Future State" is very linear; in the real world, this transition is messy, political, and fraught with friction. The text doesn't acknowledge that friction, which makes the "plot" feel too easy.
+
+### 3. Character & UK Voice Authenticity
+**The Voice:** You have captured the "British Executive" tone well—it is restrained, authoritative, and avoids over-the-top Americanisms. It feels "proper."
+
+**The "West Midlands" Factor:** You asked for West Midlands authenticity. Currently, the text is *too* polished to reflect a specific regional identity. It sounds like "London Boardroom" or "Neutral Corporate." If you want to inject that West Midlands "straight-talking" grit, the prose needs to be slightly less "flowery" and more "matter-of-fact." 
+*   *Current:* "By marrying the simplicity of the Operating Model Canvas with the rigor of your EA vision..."
+*   *West Midlands/Straight-Talker:* "Stop over-complicating the vision. Use the Canvas to ground the strategy in reality."
+
+**Character Believability:** The "characters" in your examples (the startup, the regulated bank) are archetypes. To increase believability, these need to feel like *real* places. Instead of "a fast-moving tech startup," give us a "fintech outfit trying to scale without breaking the bank."
+
+### 4. Specific line/scene suggestions
+*   **Inject "Friction":** In the *Executing the Transformation Roadmap* section, add a sentence about the "Human Element." 
+    *   *Suggestion:* "A roadmap is a piece of paper; a transformation is a series of hard conversations with people who are afraid of change." (This adds "tension" to the narrative).
+*   **Punch up the Conclusion:** The final sentence is a bit of a "soft landing." 
+    *   *Revision:* "The goal isn't to check a box on an EA roadmap. It’s to weave the vision into the daily habits of your people until the 'new way' becomes the only way."
+*   **Dialogue/Anecdote:** Since there is no dialogue, consider inserting a "Brief Case Study" box or a "Voice of the Practitioner" callout. 
+    *   *Example:* "I once saw a project stall because the 'Leadership Structure' on the canvas didn't match the actual power dynamics in the office. The roadmap was perfect, but the people weren't on board."
+
+### Summary
+The structure is rock-solid, and the "logic" of the chapter is flawless. However, for a "Commercial" non-fiction read, it needs more **"blood on the floor."** Show me the mistakes people make, the friction of the "messy middle," and use a slightly more direct, "no-nonsense" British tone to cut through the corporate fog.
+
+**Score: 7.2/10**
+<!-- /CHAPTER:05-the-operating-model-canvas-meets-ea-vision -->
