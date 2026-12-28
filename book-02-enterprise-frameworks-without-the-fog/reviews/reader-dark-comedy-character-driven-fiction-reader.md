@@ -8,18 +8,20 @@ title: Dark Comedy & Character-Driven Fiction Reader — I Read 1,000+ Pages of 
   Frameworks So You Don't Have To
 book_id: book-02-enterprise-frameworks-without-the-fog
 status: open
-score: 6.2
+score: 6.7
 chapter_scores:
   01-why-frameworks-fail-when-treated-as-religion: 6.2
+  02-togaf-9-10-in-plain-english-what-to-keep-what-to: 7.2
 chapters_reviewed:
 - 01-why-frameworks-fail-when-treated-as-religion
-updated_at: '2026-12-28T03:01:42.892834+00:00'
-chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/01-why-frameworks-fail-when-treated-as-religion.md
+- 02-togaf-9-10-in-plain-english-what-to-keep-what-to
+updated_at: '2026-12-28T03:05:47.542621+00:00'
+chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/02-togaf-9-10-in-plain-english-what-to-keep-what-to.md
 ---
 
 # Reader Review: Dark Comedy & Character-Driven Fiction Reader
 **Book:** I Read 1,000+ Pages of Enterprise Frameworks So You Don't Have To (`book-02-enterprise-frameworks-without-the-fog`)
-**Overall Book Score:** **6.2 / 10** (1 chapter(s) reviewed)
+**Overall Book Score:** **6.7 / 10** (2 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -54,3 +56,36 @@ You have a fantastic "hook" (the religious metaphor), but the execution currentl
 
 **Score: 6.2/10**
 <!-- /CHAPTER:01-why-frameworks-fail-when-treated-as-religion -->
+
+<!-- CHAPTER:02-togaf-9-10-in-plain-english-what-to-keep-what-to -->
+### TOGAF 9 & 10 in Plain English (What to Keep, What to Bin) (`02-togaf-9-10-in-plain-english-what-to-keep-what-to`)
+*Score:* **7.2/10** · *Updated:* 2026-12-28 03:05 UTC
+
+*Persona Note: As a Dark Comedy & Character-Driven Fiction reader, I am approaching this non-fiction text by evaluating the **Author’s Persona**. In non-fiction, the "character" is your professional identity. I am looking for the "spiky profile" mentioned in your series bible—the grit, the cynicism toward corporate incompetence, and the authoritative "war veteran" voice.*
+
+### 1. What Hooked Me
+The **"What to Bin"** section is your strongest hook. In a sea of dry enterprise architecture manuals, the promise of "discarding the fluff" is the equivalent of a protagonist in a dark comedy finally snapping and throwing a chair at a bureaucratic wall. It immediately signals to the reader that you are an ally who hates the same "red tape" they do. It transforms the book from a "how-to" into a "survival guide."
+
+### 2. Where Tension Dipped (The "AI/Textbook" Feel)
+The **"Practical Applications"** section (Phases A through H) feels the most like "invisible" prose. It is competent, but it lacks the "scars" of a 35-year practitioner. 
+*   **The Issue:** It reads like a high-quality summary of the TOGAF manual. It doesn't feel like it was written by someone who has survived a botched implementation in a regulated bank.
+*   **The Fix:** Inject "Micro-Tensions." Instead of just saying "Phase A focuses on assessing the current situation," mention the *friction* of that assessment. (e.g., *"Phase A is where you find out that the 'current situation' is actually a tangled web of legacy systems held together by hope and a single person's knowledge."*)
+
+### 3. Character & UK Voice Authenticity
+*   **Voice:** The "British Executive" tone is well-maintained—it’s clean and authoritative. However, it’s currently a bit too "safe." 
+*   **West Midlands/Character:** Since there is no dialogue here, the "West Midlands" element isn't present. However, if you want to lean into your "spiky profile," the prose could benefit from a slightly more "no-nonsense" British directness. 
+*   **Authenticity:** You mention "discarding the fluff." To make this authentic, the prose itself must be the "anti-fluff." Avoid "In the vast landscape of..." (a very common AI-style opening). Start with the problem.
+
+### 4. Specific Line/Scene Suggestions
+*   **The Opening:** 
+    *   *Current:* "In the vast landscape of enterprise frameworks, TOGAF is one of the most widely adopted..." 
+    *   *Suggested:* "TOGAF is often treated like a religious text—revered by some, misunderstood by most, and used as a shield by those who want to avoid making actual decisions." (This leans into the "Dark Comedy" of corporate life).
+*   **The "Bin" Section:** 
+    *   *Suggestion:* Add a "Why" for the "Unnecessary Stakeholders." Give it a bit of your personality. *“Identify who genuinely contributes and exclude the 'professional observers'—those who attend every meeting to provide a signature but never a solution.”*
+*   **Pacing:** The transition from "The Basics" to "Practical Applications" is a bit slow. You could merge these or use a "Quick-Fire" format to keep the momentum of the "Plain English" promise.
+
+### Summary of Experience
+The "Character" of the book—the weary but expert architect—is visible but currently muffled by standard non-fiction conventions. To succeed as a "Character-Driven" non-fiction piece, the text needs more of your personal "spikes." I want to feel your frustration with the "red tape" and your triumph in cutting through it.
+
+**Score: 7.2/10**
+<!-- /CHAPTER:02-togaf-9-10-in-plain-english-what-to-keep-what-to -->
