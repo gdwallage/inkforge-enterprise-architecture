@@ -17,6 +17,7 @@ chapter_scores:
   05-the-operating-model-canvas-meets-ea-vision: 6.5
   06-safe-lean-portfolio-management-without-bureaucra: 7.2
   07-cobit-iso-iec-27001-governance-that-doesn-t-stal: 7.2
+  08-your-minimum-viable-architecture-practice-90-day: 6.5
 chapters_reviewed:
 - 01-why-frameworks-fail-when-treated-as-religion
 - 02-togaf-9-10-in-plain-english-what-to-keep-what-to
@@ -25,13 +26,14 @@ chapters_reviewed:
 - 05-the-operating-model-canvas-meets-ea-vision
 - 06-safe-lean-portfolio-management-without-bureaucra
 - 07-cobit-iso-iec-27001-governance-that-doesn-t-stal
-updated_at: '2026-12-28T03:26:24.726274+00:00'
-chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/07-cobit-iso-iec-27001-governance-that-doesn-t-stal.md
+- 08-your-minimum-viable-architecture-practice-90-day
+updated_at: '2026-12-28T03:30:10.737637+00:00'
+chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/08-your-minimum-viable-architecture-practice-90-day.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** I Read 1,000+ Pages of Enterprise Frameworks So You Don't Have To (`book-02-enterprise-frameworks-without-the-fog`)
-**Overall Book Score:** **6.8 / 10** (7 chapter(s) reviewed)
+**Overall Book Score:** **6.8 / 10** (8 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -289,3 +291,43 @@ The chapter is structurally sound and highly authoritative. However, from a "Noi
 
 **Score: 7.2/10**
 <!-- /CHAPTER:07-cobit-iso-iec-27001-governance-that-doesn-t-stal -->
+
+<!-- CHAPTER:08-your-minimum-viable-architecture-practice-90-day -->
+### Your Minimum Viable Architecture Practice (90-Day Playbook) (`08-your-minimum-viable-architecture-practice-90-day`)
+*Score:* **6.5/10** · *Updated:* 2026-12-28 03:30 UTC
+
+As a fan of Crime Thriller and Suburban Noir, I’m used to looking for the "grime" under the fingernails—the hidden motives, the tension of a ticking clock, and a voice that feels like it’s lived a life. Reading a business playbook is a different beast, but I’m applying that same "noir" lens: I’m looking for the **grit, the stakes, and the authenticity.**
+
+Here is my candid feedback on the *Minimum Viable Architecture (MVA) Practice* chapter.
+
+### 1. What Hooked Me
+The **"90-Day"** timeframe is your hook. In noir, the clock is everything. By putting a hard deadline on a process that usually feels like an endless, sprawling labyrinth of corporate bureaucracy, you create immediate stakes. It promises a "heist" of sorts—getting in, doing the job, and getting out before the complexity swallows the project. The "Minimum Viable" aspect also appeals to my preference for lean, efficient "street-smart" tactics over bloated, idealistic plans.
+
+### 2. Where Tension Dipped / Felt Artificial (AI-Written)
+The tension dips into "Corporate Beige" territory very quickly. Because this is a playbook, it’s naturally structured, but it feels **highly polished to the point of being sterile.** 
+
+*   **The "AI" Feel:** The "Step 1, Step 2... Action Item" structure is the bread and butter of LLMs. It lacks the "scars" of a 35-year practitioner. It feels like a perfect map of a city where no one has ever actually walked the streets. 
+*   **Frictionless Logic:** In a thriller, the protagonist faces obstacles. Here, the steps are so clean that they ignore the "villains" of the enterprise world: the stubborn legacy system that refuses to be audited, the stakeholder who refuses to move, or the "shadow IT" lurking in the corners. The lack of "friction" makes the 90-day goal feel slightly unbelievable.
+
+### 3. Character & UK Voice Authenticity
+**This is where the "West Midlands" request fell flat.** 
+Currently, the voice is "International Executive." It is perfectly neutral. If you want a West Midlands UK voice—especially one rooted in 35 years of experience—it needs more "weight" and specific linguistic markers. 
+
+*   **The Voice:** It’s currently very "Oxford/London Consulting." To ground it in the West Midlands, you don't necessarily need to use slang, but you need a more **direct, pragmatic, and slightly "no-nonsense"** tone. It should feel like a conversation over a pint or a firm handshake in a boardroom in Birmingham—less "Let's facilitate a synergy" and more "Let's get this sorted properly."
+
+### 4. Specific Line/Scene Suggestions
+To inject some "Noir" grit and regional authenticity into this non-fiction piece, I suggest the following:
+
+*   **The Intro:** Instead of *"strip away the noise,"* try something with more bite. 
+    *   *Suggestion:* "Most enterprise architecture is a graveyard of 'nice-to-haves' and 'someday' projects. To get anything done in 90 days, we have to stop decorating the corpse and start looking at what actually keeps the lights on."
+*   **Step 3 (Baseline Inventory):** This is where the "Noir" happens. This is the "crime scene" investigation.
+    *   *Suggestion:* Acknowledge the mess. "You’re going to find things you didn't know existed—shadow IT, 'temporary' fixes from 2014 that are now mission-critical. Don't ignore them; map them."
+*   **The "West Midlands" Polish:** Use more "straight-talking" verbs. Instead of *"Conduct a board-level stakeholder interview,"* try *"Get the Board to tell you the truth about what's keeping them up at night."* It feels more like a practitioner who has actually sat in those rooms.
+*   **Add "The Warning":** Every good noir has a warning. Add a small "Reality Check" box in each step. 
+    *   *Example (Step 7):* "Reality Check: You won't find a 'unicorn' team overnight. You're looking for people who can handle the heat of the transition, not just people who can draw a diagram."
+
+### Summary
+The structure is rock solid, but it's currently "too clean." To make this a page-turner for a busy executive, you need to inject the **practitioner's grit.** Show them the "blood" (the failed projects, the messy data, the political hurdles) so they trust your "cure" (the 90-day playbook).
+
+**Score: 6.5/10** (High on structure and clarity; low on "voice" and "grit.")
+<!-- /CHAPTER:08-your-minimum-viable-architecture-practice-90-day -->
