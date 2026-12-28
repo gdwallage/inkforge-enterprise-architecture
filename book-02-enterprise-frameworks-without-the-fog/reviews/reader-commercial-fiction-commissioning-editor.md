@@ -8,18 +8,20 @@ title: Commercial Fiction Commissioning Editor — I Read 1,000+ Pages of Enterp
   Frameworks So You Don't Have To
 book_id: book-02-enterprise-frameworks-without-the-fog
 status: open
-score: 6.8
+score: 7.0
 chapter_scores:
   01-why-frameworks-fail-when-treated-as-religion: 6.8
+  02-togaf-9-10-in-plain-english-what-to-keep-what-to: 7.2
 chapters_reviewed:
 - 01-why-frameworks-fail-when-treated-as-religion
-updated_at: '2026-12-28T03:04:06.441042+00:00'
-chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/01-why-frameworks-fail-when-treated-as-religion.md
+- 02-togaf-9-10-in-plain-english-what-to-keep-what-to
+updated_at: '2026-12-28T03:08:03.925617+00:00'
+chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/02-togaf-9-10-in-plain-english-what-to-keep-what-to.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** I Read 1,000+ Pages of Enterprise Frameworks So You Don't Have To (`book-02-enterprise-frameworks-without-the-fog`)
-**Overall Book Score:** **6.8 / 10** (1 chapter(s) reviewed)
+**Overall Book Score:** **7.0 / 10** (2 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -60,3 +62,40 @@ Move away from the "Balanced Comparison" (Universe A/B) and toward "Narrative Fr
 
 **Score: 6.8/10**
 <!-- /CHAPTER:01-why-frameworks-fail-when-treated-as-religion -->
+
+<!-- CHAPTER:02-togaf-9-10-in-plain-english-what-to-keep-what-to -->
+### TOGAF 9 & 10 in Plain English (What to Keep, What to Bin) (`02-togaf-9-10-in-plain-english-what-to-keep-what-to`)
+*Score:* **7.2/10** · *Updated:* 2026-12-28 03:08 UTC
+
+As a **Commercial Fiction Commissioning Editor**, I am looking for narrative drive, "voice," and the ability to hold a reader's attention through conflict and character. 
+
+Because this is a **non-fiction technical text**, my review will treat the "Authorial Voice" as the protagonist and the "Enterprise Architecture Process" as the setting/antagonist. I am evaluating this based on how well it translates the "spiky profile" and "practitioner perspective" promised in your Series Bible into a compelling, readable experience.
+
+### 1. What Hooked Me
+The "What to Bin" section is your strongest hook. In commercial writing, we look for the "villain." Here, the villain is **Bureaucratic Overhead** and **Excessive Documentation**. By explicitly telling the reader what to discard, you create an immediate "us vs. them" dynamic (the practitioner vs. the red tape). It provides an immediate sense of relief and utility, which is the primary "reward" for a non-fiction reader.
+
+### 2. Where Tension Dipped / Felt "AI-Written"
+The **"Practical Applications"** section (Phases A through H) feels the most "invisible." 
+*   **The Issue:** It reads like a standard manual. The prose is competent but lacks the "friction" of real-world experience. It describes *what* the phases are, but it doesn't capture the *struggle* of executing them. 
+*   **AI Signal:** The transition phrases ("During Phase B, the focus shifts...", "Phases C and D involve...") are classic structural markers that can feel repetitive. To break this, you need to inject "scars"—brief mentions of where these phases typically fail in a real UK government or banking environment.
+
+### 3. Character & UK Voice Authenticity
+*   **Voice:** The voice is "British Executive"—it is polished, restrained, and authoritative. It aligns well with your series bible.
+*   **West Midlands/Regionality:** There is currently **zero** regional dialogue or specific West Midlands "flavor" in this text. Since this is non-fiction, "voice" usually manifests in word choice. You use "bin," "red tape," and "bottom line," which are excellent.
+*   **The "Spiky Profile":** I am looking for more of the "openly autistic" perspective mentioned in your bible. This usually manifests as a hyper-focus on logic, a disdain for "fluff," and a very specific way of categorizing information. You have the "disdain for fluff," but you could lean harder into the "logical precision" of the architecture itself.
+
+### 4. Specific Line/Scene Suggestions
+*   **Injecting "Narrative" into the Basics:** Instead of just listing the ADM, try a "Case Study" micro-narrative. 
+    *   *Current:* "Phase A focuses on assessing the current situation..."
+    *   *Suggested Revision:* "In my experience, Phase A is where most projects go to die—not because the architecture is wrong, but because the stakeholder interviews were treated as a tick-box exercise rather than a forensic investigation." (This adds *character* and *authority*).
+*   **Punching up the "Bin" section:** Use more aggressive, evocative verbs. 
+    *   *Current:* "Minimize unnecessary administrative tasks."
+    *   *Suggested Revision:* "Slash the administrative bloat. If a task doesn't move a project toward a 'Live' state, it's a distraction, not a requirement."
+*   **Dialogue Opportunity:** Even in non-fiction, "Internal Dialogue" or "Mock Dialogue" helps. 
+    *   *Example:* "When a stakeholder asks for a 200-page requirements doc, the instinctive response is to comply. The practitioner’s response is to ask: *'Which three pages will actually change the design?'*"
+
+### Summary for the Author
+The structure is rock-solid, and the "Keep vs. Bin" framework is a brilliant commercial hook for a technical book. To move this from a "Manual" to a "Must-Read Authority Piece," you need to inject more of your personal "scars." Don't just tell us what the ADM is; tell us why the standard version of it fails in a high-pressure UK banking environment and how your "Plain English" version saves the day.
+
+**Score: 7.2/10**
+<!-- /CHAPTER:02-togaf-9-10-in-plain-english-what-to-keep-what-to -->
