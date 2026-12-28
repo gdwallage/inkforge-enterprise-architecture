@@ -8,18 +8,20 @@ title: UK West Midlands Authenticity Beta Reader — I Read 1,000+ Pages of Ente
   Frameworks So You Don't Have To
 book_id: book-02-enterprise-frameworks-without-the-fog
 status: open
-score: 6.8
+score: 7.0
 chapter_scores:
   01-why-frameworks-fail-when-treated-as-religion: 6.8
+  02-togaf-9-10-in-plain-english-what-to-keep-what-to: 7.2
 chapters_reviewed:
 - 01-why-frameworks-fail-when-treated-as-religion
-updated_at: '2026-12-28T03:03:20.168966+00:00'
-chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/01-why-frameworks-fail-when-treated-as-religion.md
+- 02-togaf-9-10-in-plain-english-what-to-keep-what-to
+updated_at: '2026-12-28T03:07:18.445332+00:00'
+chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/02-togaf-9-10-in-plain-english-what-to-keep-what-to.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** I Read 1,000+ Pages of Enterprise Frameworks So You Don't Have To (`book-02-enterprise-frameworks-without-the-fog`)
-**Overall Book Score:** **6.8 / 10** (1 chapter(s) reviewed)
+**Overall Book Score:** **7.0 / 10** (2 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -59,3 +61,33 @@ The content is solid and the "Religion" hook is excellent. However, it currently
 
 **Score: 6.8/10**
 <!-- /CHAPTER:01-why-frameworks-fail-when-treated-as-religion -->
+
+<!-- CHAPTER:02-togaf-9-10-in-plain-english-what-to-keep-what-to -->
+### TOGAF 9 & 10 in Plain English (What to Keep, What to Bin) (`02-togaf-9-10-in-plain-english-what-to-keep-what-to`)
+*Score:* **7.2/10** · *Updated:* 2026-12-28 03:07 UTC
+
+Alright, let’s have a look at this. I’m coming at this from the perspective of a professional who’s seen enough "corporate speak" to last three lifetimes. You want the West Midlands truth? Here it is.
+
+### 1. What hooked me
+The "What to Keep, What to Bin" framing is your strongest hook. In the world of Enterprise Architecture, everyone is terrified of being told they’re doing it wrong, but everyone *knows* that half the stuff they do is a waste of time. By explicitly promising to tell the reader what to "bin," you’re offering a shortcut. That’s a massive "lean in" moment for a busy CTO who doesn't have time for fluff.
+
+### 2. Where tension dipped or felt artificial/AI-written
+To be honest, the "Basics of TOGAF" and "Practical Applications" sections feel a bit like a Wikipedia summary. It’s very "safe." 
+
+The structure—*Definition -> List of Phases -> List of Keep/Bin*—is a classic AI layout. It’s competent, but it lacks the "spiky profile" and the 35 years of "blood, sweat, and tears" mentioned in your series bible. It feels like a textbook. The tension dips because it’s too easy to read; there’s no friction, no "aha!" moment where you challenge the reader's preconceived notions until we get to the "Bin" section.
+
+### 3. Character & UK Voice Authenticity
+Since this is non-fiction, the "character" is your authorial voice. 
+*   **The Good:** It’s professional and "British Executive" in the sense that it’s polite and structured.
+*   **The Critique:** It’s a bit *too* polished. A West Midlands practitioner with 35 years of experience usually has a bit more "grit" in their prose. It currently reads like a brochure. It needs a bit more of that "straight-talking" attitude. Instead of just saying "Minimize unnecessary administrative tasks," a more authentic voice might say something like, "Stop drowning your team in paperwork that nobody actually reads."
+
+### 4. Specific line/scene suggestions
+*   **The "Bin" Section (Point 3: Excessive Documentation):** This is where you need a "war story." Instead of just saying "Document only what is truly necessary," give us a 1-sentence example of a "documentation disaster." *Example: "Don't produce a 100-page architecture specification that gathers dust on a SharePoint drive; produce a three-page decision log that actually moves the needle."*
+*   **The "Bin" Section (Point 5: Unnecessary Stakeholders):** This is a spicy take. Be bolder here. Who are these people? The "committee of people who don't understand the tech but want to be in the room"? Calling out the *type* of stakeholder makes this much more relatable and authoritative.
+*   **The Intro:** You say TOGAF is "misunderstood." Give us one sentence on *how* it's misunderstood before you pivot to how it's useful. Give us the "villain" of the story (the "rigid, bureaucratic" version) so you can be the "hero" (the practical version).
+
+### Summary of Experience
+I felt like I was being taught by a very polite, very competent tutor who is trying very hard not to offend anyone. It’s clear, and the "Bin" section is the gold. To make this a "must-read," you need to inject more of your personal "practitioner" perspective—the stuff you learned the hard way in the trenches of UK government and banking.
+
+**Score: 7.2/10**
+<!-- /CHAPTER:02-togaf-9-10-in-plain-english-what-to-keep-what-to -->
