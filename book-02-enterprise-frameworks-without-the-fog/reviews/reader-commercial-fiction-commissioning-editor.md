@@ -8,7 +8,7 @@ title: Commercial Fiction Commissioning Editor — I Read 1,000+ Pages of Enterp
   Frameworks So You Don't Have To
 book_id: book-02-enterprise-frameworks-without-the-fog
 status: open
-score: 6.2
+score: 6.3
 chapter_scores:
   01-why-frameworks-fail-when-treated-as-religion: 6.8
   02-togaf-9-10-in-plain-english-what-to-keep-what-to: 7.2
@@ -16,6 +16,7 @@ chapter_scores:
   04-technology-business-management-tbm-speaking-fina: 6.2
   05-the-operating-model-canvas-meets-ea-vision: 7.2
   06-safe-lean-portfolio-management-without-bureaucra: 6.5
+  07-cobit-iso-iec-27001-governance-that-doesn-t-stal: 6.8
 chapters_reviewed:
 - 01-why-frameworks-fail-when-treated-as-religion
 - 02-togaf-9-10-in-plain-english-what-to-keep-what-to
@@ -23,13 +24,14 @@ chapters_reviewed:
 - 04-technology-business-management-tbm-speaking-fina
 - 05-the-operating-model-canvas-meets-ea-vision
 - 06-safe-lean-portfolio-management-without-bureaucra
-updated_at: '2026-12-28T03:25:41.685349+00:00'
-chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/06-safe-lean-portfolio-management-without-bureaucra.md
+- 07-cobit-iso-iec-27001-governance-that-doesn-t-stal
+updated_at: '2026-12-28T03:29:24.517008+00:00'
+chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/07-cobit-iso-iec-27001-governance-that-doesn-t-stal.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** I Read 1,000+ Pages of Enterprise Frameworks So You Don't Have To (`book-02-enterprise-frameworks-without-the-fog`)
-**Overall Book Score:** **6.2 / 10** (6 chapter(s) reviewed)
+**Overall Book Score:** **6.3 / 10** (7 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -259,3 +261,36 @@ You have a very solid, professional foundation. It is "safe" and "correct." To m
 **Score: 6.5/10**
 *(High marks for clarity and professional authority; lower marks for "narrative friction" and "AI-standard" structural tropes.)*
 <!-- /CHAPTER:06-safe-lean-portfolio-management-without-bureaucra -->
+
+<!-- CHAPTER:07-cobit-iso-iec-27001-governance-that-doesn-t-stal -->
+### COBIT & ISO/IEC 27001: Governance That Doesn't Stall Delivery (`07-cobit-iso-iec-27001-governance-that-doesn-t-stal`)
+*Score:* **6.8/10** · *Updated:* 2026-12-28 03:29 UTC
+
+As a **Commercial Fiction Commissioning Editor**, my role is usually to find the "story" within the substance. While this is a non-fiction technical piece, I am evaluating it through the lens of **narrative authority**: Does the author come across as a protagonist we can trust? Is there a "plot" (a logical progression of stakes)? And does the "voice" feel like a real person or a polished brochure?
+
+Here is my assessment:
+
+### 1. What hooked me
+The "hook" is the identification of **"implementation paralysis."** In any narrative—fiction or non-fiction—you need a villain. Here, the villain isn't a person; it’s the friction between high-level governance and the "boots on the ground" reality of daily workflows. That is a highly relatable tension for your target audience. It immediately establishes the "problem" that the rest of the chapter promises to solve.
+
+### 2. Where tension dipped or felt "AI-written"
+The middle sections (the bulleted lists for COBIT and ISO 27001) are where the "narrative" flatlines. While necessary for reference, they read like a manual rather than a masterclass. 
+*   **The "AI" feel:** The transition from "Understanding COBIT" to "ISO/IEC 27001" feels like a standard structural template. It lacks the "spiky profile" mentioned in your series bible. It’s "invisible" prose—competent, but it doesn't force the reader to slow down and think.
+*   **The Case Study:** This is the weakest point in terms of tension. "A notable example... is found within UK Central Government" is too vague. It feels like a placeholder. To maintain the "Commercial" feel, this needs a "scene." Who was the lead? What was the specific moment of crisis that forced the move to the cloud?
+
+### 3. Character & UK Voice Authenticity
+*   **Voice:** The prose is "British Executive" in the sense that it is polite and structured. However, it is currently leaning toward "Global Corporate," which can sometimes feel neutered. 
+*   **West Midlands/UK Nuance:** There is a lack of regional "grit." If you want to project the authority of a 35-year veteran, the prose could benefit from slightly more assertive, direct phrasing. Instead of "Integrating these frameworks requires a pragmatic approach," consider something with more "weight," like "Governance fails when it becomes a hurdle rather than a handrail."
+*   **Believability:** You sound like an expert, but you don't yet sound like a *practitioner* who has been in the trenches of a messy, late-night transformation project.
+
+### 4. Specific line/scene suggestions
+*   **Inject a "War Story":** In the "Balancing Rigour with Practicality" section, instead of just listing "Incremental Implementation," start with a one-sentence anecdote: *"I’ve seen projects stall because they tried to boil the ocean by implementing all 30 COBIT processes on Day One."* This grounds the advice in lived experience.
+*   **The Case Study Rewrite:** Move away from "A notable example..." and toward a specific narrative arc. 
+    *   *Drafting suggestion:* "In one UK Central Government pilot, the goal was simple: secure cloud migration. The friction was real—departments were guarded, and the 'compliance' overhead was seen as a blocker. By pivoting to a phased rollout, we turned the governance framework from a 'stop sign' into a 'roadmap'."
+*   **Active Verbs:** Replace "is structured around" or "is found within" with more active constructions. *“ISO 27001 anchors the ISMS through ten core pillars...”*
+
+### Summary
+The chapter is technically sound and logically organized, but it currently lacks the "narrative arc" of a practitioner's journey. To move it from "Technical Manual" to "Authoritative Guide," you need to inject more of your personal "spiky" perspective—the opinions, the frustrations, and the specific "scars" earned over 35 years.
+
+**Score: 6.8/10**
+<!-- /CHAPTER:07-cobit-iso-iec-27001-governance-that-doesn-t-stal -->
