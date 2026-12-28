@@ -17,6 +17,7 @@ chapter_scores:
   05-the-operating-model-canvas-meets-ea-vision: 7.2
   06-safe-lean-portfolio-management-without-bureaucra: 6.5
   07-cobit-iso-iec-27001-governance-that-doesn-t-stal: 6.8
+  08-your-minimum-viable-architecture-practice-90-day: 6.5
 chapters_reviewed:
 - 01-why-frameworks-fail-when-treated-as-religion
 - 02-togaf-9-10-in-plain-english-what-to-keep-what-to
@@ -25,13 +26,14 @@ chapters_reviewed:
 - 05-the-operating-model-canvas-meets-ea-vision
 - 06-safe-lean-portfolio-management-without-bureaucra
 - 07-cobit-iso-iec-27001-governance-that-doesn-t-stal
-updated_at: '2026-12-28T03:29:24.517008+00:00'
-chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/07-cobit-iso-iec-27001-governance-that-doesn-t-stal.md
+- 08-your-minimum-viable-architecture-practice-90-day
+updated_at: '2026-12-28T03:33:14.541757+00:00'
+chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/08-your-minimum-viable-architecture-practice-90-day.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** I Read 1,000+ Pages of Enterprise Frameworks So You Don't Have To (`book-02-enterprise-frameworks-without-the-fog`)
-**Overall Book Score:** **6.3 / 10** (7 chapter(s) reviewed)
+**Overall Book Score:** **6.3 / 10** (8 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -294,3 +296,40 @@ The chapter is technically sound and logically organized, but it currently lacks
 
 **Score: 6.8/10**
 <!-- /CHAPTER:07-cobit-iso-iec-27001-governance-that-doesn-t-stal -->
+
+<!-- CHAPTER:08-your-minimum-viable-architecture-practice-90-day -->
+### Your Minimum Viable Architecture Practice (90-Day Playbook) (`08-your-minimum-viable-architecture-practice-90-day`)
+*Score:* **6.5/10** · *Updated:* 2026-12-28 03:33 UTC
+
+As a **Commercial Fiction Commissioning Editor**, I usually look for narrative arcs, "the hook," and character stakes. Applying that lens to a **Commercial Non-Fiction** piece like this, I am looking for the "Narrative of Transformation"—how the reader moves from a state of chaos (complex, messy architecture) to a state of clarity (MVA).
+
+Here is my candid feedback on your 90-Day Playbook chapter.
+
+### 1. What hooked you?
+The **"90-Day"** timeframe is your strongest commercial hook. In the world of Enterprise Architecture, projects often drag on for years. By promising a "Minimum Viable" approach in a three-month window, you immediately lower the barrier to entry for a busy CTO or Head of Change. The concept of **MVA (Minimum Viable Architecture)** is a clever linguistic bridge—it speaks the language of Agile/Product development, which is where the modern "commercial" focus of IT is heading.
+
+### 2. Where tension dipped or felt artificial/AI-written?
+The tension in non-fiction comes from the **"Resistance."** Right now, this feels like a "perfect world" scenario. It feels slightly AI-generated because it lacks the "blood, sweat, and tears" of actual enterprise transformation.
+*   **The "Easy" Path:** Every step assumes the organization will cooperate. In reality, Step 3 (Baseline Inventory) is usually a nightmare of "Shadow IT" and people hiding their systems. 
+*   **The "Generic" Problem:** The "Action Items" are very standard. They are "correct," but they don't feel like they were written by a practitioner who has survived a 35-year career. They lack the "war stories" that give a book authority.
+
+### 3. Character & UK Voice Authenticity
+*   **Character:** Since there are no literal characters, the "character" here is the **Authoritative Voice**. Currently, the voice is "Neutral Corporate." It’s professional, but it doesn't yet feel like a *British Executive* voice. It lacks the specific gravitas or "no-nonsense" pragmatism that characterizes high-level UK consultancy.
+*   **UK Voice:** There is no regional dialect (West Midlands) here, but the "Britishness" should come through in the **precision of the prose**. It feels a bit "Americanized" in its optimism. A UK executive voice often benefits from a slightly more understated, "let's get down to brass tacks" tone.
+
+### 4. Specific line/scene suggestions
+To move this from a "list" to a "playbook," you need to inject **Friction** and **Opinion**.
+
+*   **Inject "The Gotcha":** For Step 3 (Baseline Inventory), add a "Reality Check" sub-point. 
+    *   *Suggestion:* "Reality Check: You will find systems that 'don't exist' on paper but are running the entire company. Don't fight the shadow IT—map it."
+*   **Strengthen the Action Items:** Make them more "tactical." 
+    *   *Instead of:* "Conduct a board-level stakeholder interview."
+    *   *Try:* "Identify the three most skeptical voices on the board and schedule a 30-minute 'pain-point' discovery session with each."
+*   **The "Spiky Profile" Integration:** Your series bible mentions your "spiky profile" (autism/specialized focus). Use that! Give the reader a "Deep Dive" or "Architect's Note" at the end of each step where you offer a highly specific, technical insight that a "generalist" would miss. This builds your unique brand.
+
+### Summary for the Author
+You have a very solid skeleton. It is logically sound and covers the necessary bases. However, to make this a "page-turner" for a busy executive, you need to move away from *describing* the process and start *navigating* the obstacles. Show the reader that you know where the landmines are buried.
+
+**Score: 6.5/10**
+*(Note: This is a high score for a first draft of a playbook, but it needs more "practitioner grit" to move into the 9.0+ range for a commercial release.)*
+<!-- /CHAPTER:08-your-minimum-viable-architecture-practice-90-day -->
