@@ -1,75 +1,75 @@
 ---
 chapter_number: 8
-title: "Your Minimum Viable Architecture Practice (90-Day Playbook)"
+title: Your Minimum Viable Architecture Practice (90-Day Playbook)
 published: false
 ---
 
 #### Introduction
 
-As we navigate through the labyrinth of enterprise frameworks, it is imperative to distil them into their essence—the practical elements that truly drive business value. In this chapter, you'll discover how to establish your Minimum Viable Architecture Practice within 90 days. The goal? To create an architecture practice that is lean, effective, and aligned with strategic objectives without getting bogged down by unnecessary complexity.
+To move forward in enterprise architecture, we must strip away the noise and focus on what actually drives business value. This chapter outlines how to establish a Minimum Viable Architecture (MVA) practice within 90 days—creating a lean, effective operation aligned with your strategy, without the usual overhead of unnecessary complexity.
 
 #### Step 1: Define Your Board-Level Objectives
 
-Start by understanding what matters most at the board level. Identify key business drivers such as cost reduction, innovation, regulatory compliance, and customer experience improvement. These objectives should form the cornerstone of your architecture strategy.
+Start by identifying what the Board actually cares about. Pinpoint the primary business drivers: cost reduction, innovation, regulatory compliance, and customer experience. These objectives must dictate your architectural strategy.
 
-**Action Item:** Conduct a board-level stakeholder interview focusing on short-term and long-term goals.
+**Action Item:** Conduct a board-level stakeholder interview to map out both immediate and long-term goals.
 
 #### Step 2: Establish Core Architecture Principles
 
-Develop a set of guiding principles that align with your organisation's culture and values. Ensure these principles are concise, actionable, and easy to communicate. For instance:
+Develop a set of guiding principles that reflect your organisation's culture and values. These need to be concise, actionable, and easy to communicate. For example:
 
-- **Customer-Centricity:** All architectures must enhance customer satisfaction.
-- **Scalability:** Systems designed to scale seamlessly as the company grows.
-- **Resilience:** High availability and disaster recovery plans are essential.
-- **Security:** Protect sensitive data and ensure regulatory compliance.
-- **Sustainability:** Consider environmental impact and long-term costs.
+- **Customer-Centricity:** Every architecture must improve the end-user experience.
+- **Scalability:** Systems must accommodate growth without friction.
+- **Resilience:** High availability and disaster recovery are non-negotiable.
+- **Security:** Protect data and ensure strict regulatory compliance.
+- **Sustainability:** Factor in environmental impact and long-term operational costs.
 
-**Action Item:** Draft a list of five core principles and obtain buy-in from key stakeholders.
+**Action Item:** Draft five core principles and secure buy-in from key stakeholders.
 
 #### Step 3: Set Up a Baseline Inventory
 
-Identify and document all current systems, applications, databases, networks, and infrastructure components. Create a comprehensive inventory that includes both operational and legacy assets.
+Document every system, application, database, network, and infrastructure component currently in use. This inventory must include both active operational assets and legacy systems.
 
-**Action Item:** Engage a cross-functional team to conduct a thorough asset inventory.
+**Action Item:** Task a cross-functional team with a comprehensive asset audit.
 
 #### Step 4: Develop Strategic Roadmaps
 
-Based on your business objectives and inventory analysis, develop strategic roadmaps for each major domain (e.g., technology, operations, security). Each roadmap should outline key initiatives, milestones, dependencies, and responsible parties.
+Using your business objectives and inventory analysis, develop strategic roadmaps for each major domain—technology, operations, and security. Each roadmap should detail key initiatives, milestones, dependencies, and clear ownership.
 
-**Action Item:** Prioritise roadmaps using a prioritisation matrix, ensuring alignment with organisational priorities.
+**Action Item:** Use a prioritisation matrix to ensure these roadmaps align with organisational goals.
 
 #### Step 5: Design a Reference Architecture
 
-Create a reference architecture that serves as a blueprint for future projects. This architecture should be modular, scalable, and adaptable to changing requirements. Key considerations include cloud adoption, microservices architecture, DevOps practices, and agile methodologies.
+Create a reference architecture to serve as a standard for future projects. It should be modular and adaptable, accounting for cloud adoption, microservices, DevOps, and agile methodologies.
 
-**Action Item:** Leverage existing best practices from industries similar to yours, and tailor them to fit your unique needs.
+**Action Item:** Adapt industry best practices to suit your specific organisational requirements.
 
 #### Step 6: Implement Governance Processes
 
-Establish robust governance processes to manage architectural changes and maintain consistency across teams. Define roles and responsibilities, approval workflows, and risk management strategies.
+Establish governance to manage changes and ensure consistency across teams. Define clear roles, approval workflows, and risk management strategies.
 
-**Action Item:** Develop a governance framework template and populate it with specific procedures and policies.
+**Action Item:** Create a governance framework template and populate it with specific procedures and policies.
 
 #### Step 7: Build an Architecture Team
 
-Assemble a dedicated architecture team comprising experts in various domains such as technology, operations, and business process design. Provide training on architecture principles, tools, and methods.
+Assemble a dedicated architecture team with experts across technology, operations, and business process design. Provide targeted training on your specific principles, tools, and methods.
 
-**Action Item:** Recruit skilled professionals and assign them to project teams based on expertise and workload demands.
+**Action Item:** Recruit skilled professionals and assign them to project teams based on expertise and capacity.
 
 #### Step 8: Integrate Tools and Platforms
 
-Select and implement appropriate tools and platforms to support architecture activities. This may include architecture modelling tools, portfolio management software, collaboration platforms, and version control systems.
+Select and implement the tools required to support your architecture activities. This includes architecture modelling, portfolio management, collaboration platforms, and version control systems.
 
-**Action Item:** Evaluate vendor offerings, considering factors like ease of use, integration capabilities, and total cost of ownership.
+**Action Item:** Evaluate vendor offerings based on usability, integration, and total cost of ownership.
 
 #### Step 9: Communicate and Train Stakeholders
 
-Ensure that all stakeholders understand the importance of architecture and its role in achieving strategic objectives. Provide ongoing training sessions and regular updates to keep everyone informed.
+Ensure all stakeholders understand the role of architecture in achieving strategic goals. Provide regular updates and training sessions to maintain alignment.
 
-**Action Item:** Develop a communication plan outlining channels, frequency, and content types for engaging different audience segments.
+**Action Item:** Develop a communication plan specifying channels, frequency, and content for different audience segments.
 
 #### Conclusion
 
-In just 90 days, you can transform your approach to enterprise architecture and lay the foundation for a more efficient and effective practice. By defining clear objectives, establishing strong principles, setting up a baseline inventory, developing strategic roadmaps, designing a reference architecture, implementing governance processes, building a competent team, integrating powerful tools, and communicating effectively, you’ll position your organisation for success.
+Within 90 days, you can shift your approach to enterprise architecture and establish a more efficient practice. By defining clear objectives, establishing principles, auditing your inventory, mapping roadmaps, designing a reference architecture, setting up governance, building a capable team, selecting the right tools, and communicating effectively, you position your organisation for success.
 
-Remember, the journey doesn’t end here; continuous refinement and adaptation are necessary to stay ahead of evolving technological landscapes and business challenges. But starting with a solid MVP ensures a stable base upon which further improvements can be built.
+This is not a one-off project; continuous refinement is required to stay ahead of technological shifts and business demands. However, starting with a solid MVP provides the stable base needed for further evolution.

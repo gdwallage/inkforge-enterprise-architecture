@@ -7,7 +7,7 @@ title: De-AI & Line-Edit (Sepia / Humanizer) — I Read 1,000+ Pages of Enterpri
   So You Don't Have To
 book_id: book-02-enterprise-frameworks-without-the-fog
 status: open
-open_actions: 43
+open_actions: 49
 completed_actions: 0
 chapters_reviewed:
 - 01-why-frameworks-fail-when-treated-as-religion
@@ -17,20 +17,21 @@ chapters_reviewed:
 - 05-the-operating-model-canvas-meets-ea-vision
 - 06-safe-lean-portfolio-management-without-bureaucra
 - 07-cobit-iso-iec-27001-governance-that-doesn-t-stal
+- 08-your-minimum-viable-architecture-practice-90-day
 has_markup: true
-updated_at: '2026-12-28T02:16:37.338798+00:00'
-chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/07-cobit-iso-iec-27001-governance-that-doesn-t-stal.md
-latest_diff_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/reviews/.diffs/07-cobit-iso-iec-27001-governanc-de-ai-line-edit.diff.json
+updated_at: '2026-12-28T02:17:41.920784+00:00'
+chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/08-your-minimum-viable-architecture-practice-90-day.md
+latest_diff_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/reviews/.diffs/08-your-minimum-viable-architect-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 333
-removed_words: 402
+added_words: 183
+removed_words: 260
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** I Read 1,000+ Pages of Enterprise Frameworks So You Don't Have To (`book-02-enterprise-frameworks-without-the-fog`)
-**Status:** Open Actions · **Open Actions:** 43 (0 done) · **Chapters Reviewed:** 7
+**Status:** Open Actions · **Open Actions:** 49 (0 done) · **Chapters Reviewed:** 8
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -512,3 +513,103 @@ The editorial pass successfully moves the text from a "Standard AI Output" (char
 **Overall Narrative Shift**
 The editorial pass successfully moves the text from a **passive, educational tone** (which often feels like an AI-generated summary) to an **authoritative, consultative voice.** By removing "filler" phrases and clichés, the markup heightens the professional stakes of the content. The narrative now functions less like a textbook and more like a strategic briefing, prioritizing "friction" and "paralysis" as the problems and "pragmatism" and "alignment" as the solutions.
 <!-- /CHAPTER:07-cobit-iso-iec-27001-governance-that-doesn-t-stal -->
+
+<!-- CHAPTER:08-your-minimum-viable-architecture-practice-90-day -->
+### Your Minimum Viable Architecture Practice (90-Day Playbook) (`08-your-minimum-viable-architecture-practice-90-day`)
+*Score:* 100 -> 100/100 · *Markup:* +183 / -260 words (22 passages) · *Status:* Applied · *Updated:* 2026-12-28 02:17 UTC
+
+### Editorial Audit: Chapter 8 – Your Minimum Viable Architecture Practice (90-Day Playbook)
+
+**Current Heat Level:** 1/5 (Low)
+**Status:** Developmental Audit
+
+---
+
+#### 1. British English & Voice Authenticity
+*   **The "AI Slop" Check:** The text is currently suffering from high "AI Inflation" (§3 & §4). Phrases like *"navigate through the labyrinth,"* *"it is imperative to distil,"* and *"form the cornerstone of your architecture strategy"* are classic markers of LLM-generated filler. They add weight without adding information.
+*   **Tone Consistency:** The voice feels "Corporate Generic" rather than "British Executive Practitioner." A 35-year veteran in UK Government/Finance doesn't use "labyrinth" metaphors; they talk about "cutting through the noise" or "getting the plumbing right."
+*   **Vocabulary:** The spelling is correct, but the cadence is too "smooth." It lacks the "razor-sharp tension" of a practitioner who knows that architecture is often a battle of competing priorities, not a linear 9-step checklist.
+
+#### 2. Genre & POV Consistency
+*   **The "Practitioner" Gap:** The content is currently too high-level. For a book titled *I Read 1,000+ Pages... So You Don't Have To*, the reader expects the "cheat codes."
+*   **Knowledge Asymmetry:** Step 3 (Baseline Inventory) is a "trap" for many. An AI will suggest "documenting everything." A master architect knows that in a 90-day MVP, you don't document *everything*—you identify the *critical path* assets. The current draft misses this nuance.
+*   **Actionability:** The "Action Items" are good, but the surrounding prose is too "textbook." They need to feel like a "Playbook" (as promised in the title).
+
+#### 3. Continuity & Bridge Analysis
+*   **The Bridge:** The transition from Chapter 7 (COBIT/ISO) is functional but weak. Chapter 7 ended on "balancing governance with performance." Chapter 8 should start by acknowledging that *this* is the practical application of that balance.
+*   **Timeline:** The "90-day" promise is the hook. The current text treats the 90 days as a magic wand. It needs to emphasize that these 90 days are about *establishing the foundation*, not completing the entire enterprise transformation.
+
+#### 4. Specific "Slop" Identifications
+*   **§1 (Staging):** *"In just 90 days, you can transform your approach..."* (The "one-line closer" that repeats the point).
+*   **§3 (Inflation):** *"Ensure these principles are concise, actionable, and easy to communicate."* (This is a truism; it doesn't tell the reader *how* to do it).
+*   **§5 (Wrong Reader):** The text explains *what* a reference architecture is (modular, scalable, etc.) rather than *how* to build one in an MVP context.
+
+---
+
+### Action Items
+
+- [ ] **Rewrite the Introduction:** Remove "labyrinth," "imperative," and "distil." Replace with a direct, practitioner-led opening. *Example: "We’ve stripped away the framework fluff. Now, it’s time to build the machine. This is how you stand up a lean Architecture Practice without the three-year roadmap of bureaucracy."*
+- [ ] **Inject "Practitioner Reality" into Step 3:** Acknowledge the "Shadow IT" and "Spreadsheet of Doom" reality. Instead of "document all systems," frame it as "Identifying the Critical Estate."
+- [ ] **Refine Step 5 (Reference Architecture):** Move away from the "modular/scalable" buzzwords. Define it as the "North Star" for the 90-day window—the "Standard" that stops the "Wild West" of project-specific architecture.
+- [ ] **Strengthen the Bridge:** Add a transitional paragraph linking the COBIT/ISO governance from Chapter 7 to the "Minimum Viable" execution of Chapter 8.
+- [ ] **Tone Adjustment:** Replace "Conduct a board-level stakeholder interview" with something more specific to the UK context, such as "Securing the mandate" or "Aligning with the Steering Committee."
+- [ ] **Formatting:** Ensure the "Action Items" stand out visually as a "Playbook" element, perhaps using a distinct "Practitioner's Tip" callout to add Gary's "spiky profile" insights (e.g., a note on why most people fail at Step 7).
+
+#### Narrative Effect of Markup
+### Editorial Markup: Narrative Effect Analysis
+
+**Change 1**
+*   **Where / Beat:** Introduction / Thesis Statement
+*   **What Changed:** Removed flowery metaphors ("labyrinth," "distil them into their essence") in favor of direct, punchy verbs ("strip away the noise").
+*   **Narrative Effect:** Shifts the voice from a "detached academic" to a "practitioner-mentor." By removing the "labyrinth" imagery, the text feels less like a theoretical lecture and more like a high-stakes business briefing. It establishes immediate authority by cutting the fluff.
+
+**Change 2**
+*   **Where / Beat:** Stakeholder Alignment
+*   **What Changed:** Replaced "understanding what matters most" with "what the Board *actually* cares about" and "dictate" instead of "form the cornerstone."
+*   **Narrative Effect:** Introduces a "real-world" subtext. The word "actually" creates a conspiratorial, insider tone that builds trust with the reader—it acknowledges the political reality of corporate life rather than just the theory of it.
+
+**Change 3**
+*   **Where / Beat:** Guiding Principles
+*   **What Changed:** Swapped "align with" for "reflect," and introduced the high-impact phrase "non-negotiable" for resilience.
+*   **Narrative Effect:** Increases the "weight" of the instructions. "Non-negotiable" creates a sense of urgency and firm conviction, moving the text from a list of suggestions to a set of mandatory standards.
+
+**Change 4**
+*   **Where / Beat:** Asset Inventory
+*   **What Changed:** Converted a passive "Identify and document" into a direct imperative "Document every system." Changed "thorough asset inventory" to "comprehensive asset audit."
+*   **Narrative Effect:** Accelerates the pacing. The shift to "audit" implies a higher level of rigor and professional scrutiny, making the task feel more significant and structured.
+
+**Change 5**
+*   **Where / Beat:** Strategic Roadmapping
+*   **What Changed:** Streamlined the opening clause and replaced "responsible parties" with "clear ownership."
+*   **Narrative Effect:** Enhances clarity and accountability. "Clear ownership" is a stronger, more modern corporate term that removes the ambiguity of "responsible parties," making the instructions feel more actionable.
+
+**Change 6**
+*   **Where / Beat:** Reference Architecture
+*   **What Changed:** Replaced "blueprint" with "standard" and condensed the list of considerations.
+*   **Narrative Effect:** Modernizes the terminology. In a tech context, "standard" carries more weight than "blueprint." The tighter phrasing keeps the reader moving quickly through the technical requirements without stalling on adjectives.
+
+**Change 7**
+*   **Where / Beat:** Governance Framework
+*   **What Changed:** Removed the adjective "robust" and tightened the sentence structure.
+*   **Narrative Effect:** Removes "AI-filler." AI often overuses "robust" to describe processes. By removing it, the text sounds more human and confident—assuming the governance will be robust because the instructions are clear, not because the text says so.
+
+**Change 8**
+*   **Where / Beat:** Team Assembly
+*   **What Changed:** Simplified "comprising experts" to "with experts" and replaced "workload demands" with "capacity."
+*   **Narrative Effect:** Professionalizes the vocabulary. "Capacity" is the standard industry term for resource management. This change aligns the text with the actual language used by project managers and department heads.
+
+**Change 9**
+*   **Where / Beat:** Tool Selection
+*   **What Changed:** Removed "appropriate" and "considering factors like," replacing them with "required" and "based on."
+*   **Narrative Effect:** Eliminates "hedging" language. The edit makes the author sound more decisive. It removes the "permission-seeking" tone often found in AI drafts and replaces it with a direct directive.
+
+**Change 10**
+*   **Where / Beat:** Conclusion / Stakeholder Communication
+*   **What Changed:** Cut the redundant "importance of architecture and its role" to just "the role of architecture."
+*   **Narrative Effect:** Tightens the closing. It assumes the reader already knows it’s important; the focus is now strictly on the functional role. This provides a cleaner, more professional exit to the chapter.
+
+***
+
+**Overall Narrative Shift**
+The editorial pass successfully moves the text from **"AI-Generated Instructional"** to **"Human-Led Executive Briefing."** The original text suffered from "adjective bloat" and a slightly passive, academic tone that can feel disconnected from the fast-paced reality of enterprise architecture. The markup strips away the decorative language (the "noise") and replaces it with high-agency verbs and industry-standard terminology. This creates a narrative of **authority and efficiency**, positioning the author as a seasoned expert who values the reader's time and understands the practical pressures of the corporate environment.
+<!-- /CHAPTER:08-your-minimum-viable-architecture-practice-90-day -->
