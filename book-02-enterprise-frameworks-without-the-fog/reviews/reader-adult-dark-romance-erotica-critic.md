@@ -17,6 +17,7 @@ chapter_scores:
   05-the-operating-model-canvas-meets-ea-vision: 6.2
   06-safe-lean-portfolio-management-without-bureaucra: 7.2
   07-cobit-iso-iec-27001-governance-that-doesn-t-stal: 5.0
+  08-your-minimum-viable-architecture-practice-90-day: 6.2
 chapters_reviewed:
 - 01-why-frameworks-fail-when-treated-as-religion
 - 02-togaf-9-10-in-plain-english-what-to-keep-what-to
@@ -25,13 +26,14 @@ chapters_reviewed:
 - 05-the-operating-model-canvas-meets-ea-vision
 - 06-safe-lean-portfolio-management-without-bureaucra
 - 07-cobit-iso-iec-27001-governance-that-doesn-t-stal
-updated_at: '2026-12-28T03:27:55.666564+00:00'
-chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/07-cobit-iso-iec-27001-governance-that-doesn-t-stal.md
+- 08-your-minimum-viable-architecture-practice-90-day
+updated_at: '2026-12-28T03:31:42.793542+00:00'
+chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/08-your-minimum-viable-architecture-practice-90-day.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** I Read 1,000+ Pages of Enterprise Frameworks So You Don't Have To (`book-02-enterprise-frameworks-without-the-fog`)
-**Overall Book Score:** **6.0 / 10** (7 chapter(s) reviewed)
+**Overall Book Score:** **6.0 / 10** (8 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -279,3 +281,40 @@ The tension is "flat" because the prose is purely functional. It feels "artifici
 **Score: 5.0/10**
 *(Note: This score reflects the "Romance/Erotica" persona's reaction to a non-fiction technical manual. For a technical manual, it is a solid 8.5/10 for clarity, but for a "narrative" experience, it lacks the 'heat' of human conflict.)*
 <!-- /CHAPTER:07-cobit-iso-iec-27001-governance-that-doesn-t-stal -->
+
+<!-- CHAPTER:08-your-minimum-viable-architecture-practice-90-day -->
+### Your Minimum Viable Architecture Practice (90-Day Playbook) (`08-your-minimum-viable-architecture-practice-90-day`)
+*Score:* **6.2/10** · *Updated:* 2026-12-28 03:31 UTC
+
+*Persona Note: I am approaching this text as a Dark Romance & Erotica Critic. While the subject matter is "Enterprise Architecture" rather than "Forbidden Desires," I am evaluating the prose for its narrative tension, the "heat" of the stakes, the visceral flow of the "plot" (the 90-day plan), and the authenticity of the "voice."*
+
+***
+
+### 1. What Hooked Me
+The "villain" of this story is clearly defined: **"Unnecessary complexity."** In a dark romance, we look for a compelling antagonist; here, the antagonist is the "noise" that stifles business value. The opening sentence has a decent "slow burn" feel—it promises a stripping away of the old to make room for the new. It appeals to the reader’s desire for a "lean" and "effective" transformation, which is the professional equivalent of a high-stakes makeover.
+
+### 2. Where Tension Dipped / Felt Artificial
+The tension drops significantly during the transition from **Step 3 (Baseline Inventory)** to **Step 5 (Reference Architecture)**. It feels like the "middle of the book" where the pacing becomes repetitive. 
+
+Because the structure is a list of nine steps, it risks feeling like an AI-generated "to-do list" rather than a cohesive narrative of transformation. The "Action Items" feel a bit like "filler" scenes—they are competent, but they don't carry the emotional weight of a practitioner who has actually bled over a legacy system. There is a lack of "friction" in the descriptions; it feels too easy. To keep a reader engaged, you need to show the *resistance*—the stakeholders who will fight you, the messy reality of a "comprehensive asset audit" that usually turns into a nightmare.
+
+### 3. Character & UK Voice Authenticity
+**This is where the "voice" feels most disconnected from your specific requirements.** 
+
+You asked for **West Midlands UK** authenticity. Currently, the prose is "Global Corporate Neutral." It reads like a polished LinkedIn post from a consultant in London or New York. It lacks the pragmatic, "get-it-done" grit that defines the West Midlands professional identity. 
+
+*   **The "Spiky Profile" is missing:** As an author with an autistic "spiky profile," your writing should reflect that unique lens—perhaps a more intense focus on the *logic* of the architecture or a sharper, more uncompromising critique of "corporate buzzword filler."
+*   **Regionality:** There is no "West Midlands" flavor here. It’s too "Proper." To ground this in the region, the prose needs a bit more "boots on the ground" directness. It should feel like a conversation over a pint in Birmingham—straight-talking, no-nonsense, and slightly weary of the "fluff" from the "suits."
+
+### 4. Specific Line/Scene Suggestions
+*   **The Hook:** Instead of *"To move forward... we must strip away the noise,"* try something with more "teeth": *"Enterprise architecture is currently suffocating under its own weight. To find the pulse of the business again, we have to perform a surgical extraction of the noise."* (More visceral).
+*   **Step 3 (The "Conflict" Scene):** Add a sentence about the reality of the audit. *“Be prepared: the inventory won't be a tidy list; it will be a graveyard of forgotten servers and 'temporary' fixes that have lasted five years.”*
+*   **The "Voice" Adjustment:** To inject that West Midlands/Practitioner grit, swap some of the "Standard" phrasing for "Direct" phrasing. 
+    *   *Instead of:* "Factor in environmental impact and long-term operational costs."
+    *   *Try:* "Don't let the 'shiny' tech distract you from the bill. If it doesn't work for the bottom line over the long haul, it's a vanity project."
+
+### 5. Final Critique
+The structure is solid, but the "prose" is currently too polite. It lacks the "dark" element of the reality of IT—the frustration, the urgency, and the raw authority of a 35-year veteran who has seen these "90-day plans" fail because they weren't grounded in the "blood and guts" of actual operations. Give it more "grit" and less "gloss."
+
+**Score: 6.2/10**
+<!-- /CHAPTER:08-your-minimum-viable-architecture-practice-90-day -->
