@@ -7,7 +7,7 @@ title: De-AI & Line-Edit (Sepia / Humanizer) — I Read 1,000+ Pages of Enterpri
   So You Don't Have To
 book_id: book-02-enterprise-frameworks-without-the-fog
 status: open
-open_actions: 31
+open_actions: 37
 completed_actions: 0
 chapters_reviewed:
 - 01-why-frameworks-fail-when-treated-as-religion
@@ -15,20 +15,21 @@ chapters_reviewed:
 - 03-archimate-3-as-a-common-language-lessons-from-de
 - 04-technology-business-management-tbm-speaking-fina
 - 05-the-operating-model-canvas-meets-ea-vision
+- 06-safe-lean-portfolio-management-without-bureaucra
 has_markup: true
-updated_at: '2026-12-28T02:13:51.537090+00:00'
-chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/05-the-operating-model-canvas-meets-ea-vision.md
-latest_diff_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/reviews/.diffs/05-the-operating-model-canvas-me-de-ai-line-edit.diff.json
+updated_at: '2026-12-28T02:15:22.087406+00:00'
+chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/06-safe-lean-portfolio-management-without-bureaucra.md
+latest_diff_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/reviews/.diffs/06-safe-lean-portfolio-managemen-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 8
-removed_words: 8
+added_words: 515
+removed_words: 534
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** I Read 1,000+ Pages of Enterprise Frameworks So You Don't Have To (`book-02-enterprise-frameworks-without-the-fog`)
-**Status:** Open Actions · **Open Actions:** 31 (0 done) · **Chapters Reviewed:** 5
+**Status:** Open Actions · **Open Actions:** 37 (0 done) · **Chapters Reviewed:** 6
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -337,3 +338,95 @@ The text describes *what* the canvas is, but Gary’s audience (CIOs/CTOs) alrea
 **Overall Narrative Shift**
 The editorial pass moves the text from a "translated" or "assembled" feel toward a unified, authoritative professional voice. By eliminating inconsistent regional spellings and refining clunky demonstrative pronouns, the edits remove the "friction" of AI-generated prose. The result is a more cohesive narrative where the terminology (e.g., "segment") feels intentional and the pacing feels like a single expert speaking directly to the reader.
 <!-- /CHAPTER:05-the-operating-model-canvas-meets-ea-vision -->
+
+<!-- CHAPTER:06-safe-lean-portfolio-management-without-bureaucra -->
+### SAFe Lean Portfolio Management Without Bureaucracy (`06-safe-lean-portfolio-management-without-bureaucra`)
+*Score:* 100 -> 100/100 · *Markup:* +515 / -534 words (34 passages) · *Status:* Applied · *Updated:* 2026-12-28 02:15 UTC
+
+### **Developmental & Continuity Editorial Audit**
+
+**Author:** Gary Wallage  
+**Chapter:** 6 — SAFe Lean Portfolio Management Without Bureaucracy  
+**Current Heat Level:** 1/5 (Instructional/Educational)
+
+---
+
+### **1. Voice & Tone Audit**
+*   **British English Authenticity:** The draft is currently "neutral-international." To align with the **uk-midlands-realism** and **british_executive_nonfiction** profiles, it needs to move away from "Global Corporate" and toward "UK Executive." 
+    *   *Issue:* The prose is currently a bit too "smooth." It lacks the "spiky" directness of a 35-year practitioner.
+    *   *Correction:* Replace "In today’s fast-paced digital environment" (a high-frequency AI cliché) with more grounded, assertive openings. Use "programme" (UK) where it refers to a project, but retain "Program Increment" as a specific SAFe term.
+*   **AI Cliché Detection:** 
+    *   **High Alert:** "In summary," "By following these steps," "Not just... but also," "In today’s fast-paced..." 
+    *   **Action:** These must be excised. A practitioner doesn't need to tell the reader they are summarizing; the structure should make it obvious.
+
+### **2. Continuity & Flow**
+*   **Bridge from Ch 5 (Operating Model):** The jump is currently jarring. Chapter 5 ends on "embedding [the vision] deeply into the culture." Chapter 6 should begin by acknowledging that **Lean Portfolio Management (LPM) is the engine** that powers that operating model. It is how you actually *fund* and *prioritise* the vision discussed in the previous chapter.
+*   **Bridge to Ch 7 (Governance):** The current conclusion of Ch 6 is a bit of a "soft landing." To set up Ch 7 (COBIT/ISO), the conclusion should hint that while LPM manages the *flow* of work, it still requires a rigorous *governance* framework to ensure safety and compliance in regulated environments.
+
+### **3. Knowledge-Asymmetry & Content Depth**
+*   **The "So What?" Factor:** For an audience of CIOs and Enterprise Architects, the definition of a "Value Stream" is often known. The value Gary provides is the **distillation of the 1,000 pages.** 
+    *   *Refinement:* Instead of just defining "Value Stream," focus on the *friction points*—e.g., how to stop "Value Streams" from becoming "Departmental Silos" (a common UK Gov/Finance pitfall).
+*   **Case Study Texture:** The "Ministry of Digital Transformation" is a placeholder. To increase authority, use more specific "practitioner" language. Instead of "tangible benefits," mention "reducing technical debt," "shortening lead times for citizen services," or "aligning with Treasury funding cycles."
+
+---
+
+### **4. Action Items**
+
+- [ ] **Remove AI "Signposting":** Delete "In summary," "In today's...", and "By following these steps." Let the headers and the logic of the prose do the heavy lifting.
+- [ ] **Strengthen the Bridge:** Rewrite the opening paragraph of Ch 6 to explicitly link back to the **Operating Model Canvas**. *Example: "If the Operating Model Canvas is the blueprint for how your organisation functions, Lean Portfolio Management is the mechanism that ensures the right work actually gets built."*
+- [ ] **Inject "Spiky" Authority:** Edit the "Implementing LPM" section to be more opinionated. Instead of "Many organisations struggle...", use "The most common failure point in SAFe is treating it as a rigid rulebook rather than a prioritisation tool."
+- [ ] **Refine the Case Study:** Update the "Context" to feel less like a brochure and more like a "Lessons Learned" brief. Mention the specific tension between *Agile delivery* and *Fixed-Price/Fixed-Scope* government constraints.
+- [ ] **Terminology Check:** Ensure "Programme" is used for general UK contexts, but "Program Increment" is preserved as the SAFe-specific term.
+- [ ] **Transition to Ch 7:** Add a closing sentence to Ch 6 that mentions the need for "guardrails." This creates a "hook" for the COBIT/ISO 27001 chapter.
+
+---
+
+### **5. Sample Rewrite (Opening Segment)**
+
+**Original:** *When it comes to enterprise frameworks, few are as influential—and as prone to bureaucratic overkill—as Scaled Agile Framework (SAFe). Yet within its sprawling documentation lies an effective way to manage portfolios at scale without losing sight of agility.*
+
+**InkForge Revision (British Executive Voice):** *SAFe is often dismissed as the ultimate exercise in bureaucratic bloat. However, for those of us tasked with delivering at scale in complex environments—be it a regulated bank or a central government department—the 'Lean' in Lean Portfolio Management (LPM) is the only part of the framework that truly matters. This chapter strips away the noise to focus on how to align strategic investment with operational reality.*
+
+#### Narrative Effect of Markup
+### Narrative Effect of the Markup
+
+**Change 1**
+*   **Where / Beat:** Introduction to SAFe and LPM.
+*   **What Changed:** Removed the introductory filler "When it comes to" and swapped "bureaucratic overkill" for "bureaucratic bloat."
+*   **Narrative Effect:** This edit creates a more authoritative, "front-loaded" opening. By removing the conversational preamble, the text establishes a more professional and decisive tone. "Bloat" is a more precise industry term than "overkill," which sharpens the critique of the framework.
+
+**Change 2**
+*   **Where / Beat:** Definition of LPM core components.
+*   **What Changed:** Removed the cliché "At its heart" and replaced "Here are the key components" with "The framework rests on five key components."
+*   **Narrative Effect:** This eliminates "AI-speak"—a common trope where LLMs use metaphorical fillers to transition. The new phrasing feels more structural and grounded, shifting the voice from a "narrator" to a "subject matter expert."
+
+**Change 3**
+*   **Where / Beat:** Transition to implementation steps.
+*   **What Changed:** Replaced "Here’s how you can implement" with "To implement LPM efficiently, consider the following steps."
+*   **Narrative Effect:** This softens the "instructional" tone into a "consultative" tone. It feels less like a manual and more like a strategic recommendation, improving the flow between the problem (struggling with rules) and the solution (the steps).
+
+**Change 4**
+*   **Where / Beat:** Case study introduction (UK Government).
+*   **What Changed:** Removed "Let’s take a look at how" and replaced "not just technical but also political" with "not merely technical but also political."
+*   **Narrative Effect:** The removal of "Let's take a look" removes a conversational "hand-holding" element that can feel patronizing in professional white papers. The use of "merely" elevates the vocabulary, adding a layer of sophistication to the description of the political challenges.
+
+**Change 5**
+*   **Where / Beat:** Case study bullet points.
+*   **What Changed:** Added active subjects ("The agency defined," "They established") to the bulleted list.
+*   **Narrative Effect:** This corrects a "fragmented" narrative. The original version read like a rough outline; the edit transforms these into a cohesive story of action. It maintains continuity by reminding the reader *who* is performing the actions, making the case study feel like a lived experience rather than a list of notes.
+
+**Change 6**
+*   **Where / Beat:** KPI list.
+*   **What Changed:** Removed the intensifier "truly" and swapped "versus" for "against."
+*   **Narrative Effect:** This is a "de-fluffing" edit. "Truly" is a low-value adverb that adds no meaning. Changing "versus" to "against" is a subtle but important shift in financial/analytical prose, making the comparison of costs feel more integrated and less like a sports score.
+
+**Change 7**
+*   **Where / Beat:** Conclusion.
+*   **What Changed:** Swapped "offers a powerful framework" for "provides a robust framework" and replaced "In summary, the key to success lies in" with "Success hinges on."
+*   **Narrative Effect:** The edit creates a much stronger "closing" punch. "Hinges on" is a more evocative, high-stakes verb than the generic "lies in." It moves the conclusion from a passive summary to a definitive takeaway, leaving the reader with a sense of urgency and clarity.
+
+***
+
+**Overall Narrative Shift**
+The editorial pass successfully moves the text from a "Standard AI Output" (characterized by conversational fillers, repetitive sentence structures, and "teacher-to-student" phrasing) to a "Professional Consultant" voice. The narrative now feels more authoritative and streamlined; it prioritizes high-impact verbs and precise industry terminology over descriptive fluff. By adding subjects to the case study and removing "hand-holding" transitions, the text flows with a more natural, human-led logic that builds credibility with a sophisticated professional audience.
+<!-- /CHAPTER:06-safe-lean-portfolio-management-without-bureaucra -->
