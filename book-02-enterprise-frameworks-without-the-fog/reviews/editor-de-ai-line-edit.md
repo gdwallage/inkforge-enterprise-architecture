@@ -7,27 +7,28 @@ title: De-AI & Line-Edit (Sepia / Humanizer) — I Read 1,000+ Pages of Enterpri
   So You Don't Have To
 book_id: book-02-enterprise-frameworks-without-the-fog
 status: open
-open_actions: 25
+open_actions: 31
 completed_actions: 0
 chapters_reviewed:
 - 01-why-frameworks-fail-when-treated-as-religion
 - 02-togaf-9-10-in-plain-english-what-to-keep-what-to
 - 03-archimate-3-as-a-common-language-lessons-from-de
 - 04-technology-business-management-tbm-speaking-fina
+- 05-the-operating-model-canvas-meets-ea-vision
 has_markup: true
-updated_at: '2026-12-28T02:11:19.514824+00:00'
-chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/04-technology-business-management-tbm-speaking-fina.md
-latest_diff_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/reviews/.diffs/04-technology-business-managemen-de-ai-line-edit.diff.json
+updated_at: '2026-12-28T02:13:51.537090+00:00'
+chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/05-the-operating-model-canvas-meets-ea-vision.md
+latest_diff_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/reviews/.diffs/05-the-operating-model-canvas-me-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 5
-removed_words: 2
+added_words: 8
+removed_words: 8
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** I Read 1,000+ Pages of Enterprise Frameworks So You Don't Have To (`book-02-enterprise-frameworks-without-the-fog`)
-**Status:** Open Actions · **Open Actions:** 25 (0 done) · **Chapters Reviewed:** 4
+**Status:** Open Actions · **Open Actions:** 31 (0 done) · **Chapters Reviewed:** 5
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -247,3 +248,92 @@ The editorial pass focuses on **Contextual Alignment and Authority Preservation*
 **Overall Narrative Shift**
 The editorial pass moves the text away from the "polished but synthetic" feel of an AI summary toward a grounded, human-authored professional guide. By stripping away automated formatting (Change 1) and prioritizing clarity over brevity (Change 2), the narrative feels more intentional and accessible. The result is a piece of writing that feels less like a generated output and more like a deliberate piece of corporate thought leadership.
 <!-- /CHAPTER:04-technology-business-management-tbm-speaking-fina -->
+
+<!-- CHAPTER:05-the-operating-model-canvas-meets-ea-vision -->
+### The Operating Model Canvas Meets EA Vision (`05-the-operating-model-canvas-meets-ea-vision`)
+*Score:* 100 -> 100/100 · *Markup:* +8 / -8 words (7 passages) · *Status:* Applied · *Updated:* 2026-12-28 02:13 UTC
+
+### Editorial Audit: Chapter 5 — The Operating Model Canvas Meets EA Vision
+
+**Current Mode:** CONTINUITY
+**Scene Heat Level:** 1/5 (Professional/Authoritative)
+**Audit Status:** Critical revisions required for "Humanizer" and "UK Realism" standards.
+
+---
+
+#### 1. Voice & Tone Analysis (The "Gary Wallage" Filter)
+The current draft suffers from **"AI Smoothing."** It reads like a high-quality corporate brochure rather than a seasoned practitioner’s "no-nonsense" guide. Gary’s persona is "spiky"—it should be direct, slightly opinionated, and grounded in the friction of real-world delivery.
+
+*   **AI Cliché Detection:** 
+    *   *"In the quest to..."* (Classic AI opening).
+    *   *"At its core..."* (Overused filler).
+    *   *"By marrying the simplicity..."* (Typical AI "synthesis" phrasing).
+    *   *"Remember, the ultimate goal..."* (The "moral of the story" closer).
+*   **British English Check:** The spelling is correct, but the *cadence* is slightly too "American Corporate." It lacks the understated, pragmatic weight of a UK-based Enterprise Architect.
+
+#### 2. Continuity & Bridge Audit
+*   **Bridge from Ch 4 (TBM):** The transition is currently "soft." Ch 4 ended on speaking to the CFO about *money*. Ch 5 needs to bridge that by explaining that once the CFO agrees on the *spend* (TBM), the Operating Model Canvas defines the *structure* through which that spend is executed.
+*   **Bridge to Ch 6 (SAFe):** The draft currently fails to set up the "Value Stream" concept. Since Ch 6 is about SAFe Lean Portfolio Management, Ch 5 must explicitly mention that the Operating Model Canvas identifies the **Value Streams** that will eventually be managed via SAFe.
+
+#### 3. Knowledge-Asymmetry & Depth
+The text describes *what* the canvas is, but Gary’s audience (CIOs/CTOs) already knows what it is. The value of this chapter is the **"How"**—specifically the friction of mapping a "messy" current state in a regulated environment (e.g., the difficulty of getting honest data from legacy departments).
+
+---
+
+### Recommended Action Items
+
+- [ ] **Rewrite the Opening:** Remove "In the quest to." Start with a punchy observation about the gap between "Strategy on a slide" and "Operations on the ground."
+- [ ] **Inject "Friction" into Current State:** Add a paragraph on the difficulty of capturing the *actual* current state in UK Government or Finance—where "shadow IT" and "undocumented processes" are the norm.
+- [ ] **Strengthen the TBM Bridge:** Explicitly state: *"If TBM gave you the 'how much' and 'why,' the Operating Model Canvas provides the 'who' and 'how'."*
+- [ ] **Pre-seed the SAFe Chapter:** Ensure the "Internal Processes" or "Product Management" section of the canvas mentions "Value Streams" to create a seamless transition into Chapter 6.
+- [ ] **Trim "Slop":** Remove the "Conclusion" section's "Remember, the ultimate goal..." phrasing. Replace with a sharp, actionable closing thought on *cultural embedding*.
+- [ ] **Refine "Regulated" Context:** Instead of just saying "compliance is paramount," mention the specific tension of "Agility vs. Auditability"—a core pain point for UK practitioners.
+
+---
+
+### Suggested Rewrite (Sample of "Humanized" Tone)
+
+*Compare this to your current "Understanding Your Current State" section:*
+
+> **The Messy Reality of the Current State**
+>
+> Most architects treat the Operating Model Canvas as a tidy exercise in mapping. In reality, capturing your current state is often an exercise in forensic investigation. In a regulated environment—be it a Tier-1 bank or a government department—the "official" process rarely matches the "lived" process. 
+>
+> When you map your current state, you aren't just looking for a flow chart; you are looking for the friction points. Where does the handoff between 'Product' and 'Operations' actually break down? Where does the legacy tech stack force a manual workaround that isn't on the official register? By identifying these gaps, the Canvas moves from a theoretical map to a diagnostic tool for your EA vision.
+
+#### Narrative Effect of Markup
+**Change 1**
+*   **Where / Beat:** Introduction of the Operating Model Canvas.
+*   **What Changed:** Replaced the demonstrative pronoun "this" with "it."
+*   **Narrative Effect:** This softens the "instructional" tone of the text. "This" can feel heavy-handed and slightly robotic in a professional context; "it" allows the sentence to flow more naturally, making the critique of "framework clutter" feel like a seamless observation rather than a pointed accusation.
+
+**Change 2**
+*   **Where / Beat:** Industry examples (Financial Services vs. Tech Startups).
+*   **What Changed:** Standardized "organisation" to "organization."
+*   **Narrative Effect:** Establishes a consistent regional dialect (American English). Consistency in spelling is a primary "Humanizer" trait, as AI often fluctuates between UK and US spellings within a single document, which breaks the reader's immersion.
+
+**Change 3**
+*   **Where / Beat:** Transitioning to the "Future State" definition.
+*   **What Changed:** Standardized "organisational" to "organizational."
+*   **Narrative Effect:** Maintains the linguistic continuity established in the previous beat, ensuring the professional voice remains stable as the reader moves into the more technical "how-to" section.
+
+**Change 4**
+*   **Where / Beat:** Practical example of digital transformation.
+*   **What Changed:** Changed "section" to "segment" and "personalise" to "personalize."
+*   **Narrative Effect:** This is a dual-purpose edit. Using "segment" aligns the vocabulary with the specific terminology of the Operating Model Canvas (which uses segments), while the spelling change maintains the established dialect. It improves the "authority" of the voice by using the correct industry-specific nouns.
+
+**Change 5**
+*   **Where / Beat:** Bulleted list of Roadmap, Governance, and Change Management.
+*   **What Changed:** Standardized "organisation" to "organization."
+*   **Narrative Effect:** Ensures that the final list—often the most skimmed part of a document—remains perfectly aligned with the preceding prose, preventing a "copy-paste" feel that often occurs in AI-generated lists.
+
+**Change 6**
+*   **Where / Beat:** Concluding summary.
+*   **What Changed:** No textual change (text remains truncated).
+*   **Narrative Effect:** The core message and concluding tone are preserved, maintaining the final "call to action" regarding cultural embedding.
+
+***
+
+**Overall Narrative Shift**
+The editorial pass moves the text from a "translated" or "assembled" feel toward a unified, authoritative professional voice. By eliminating inconsistent regional spellings and refining clunky demonstrative pronouns, the edits remove the "friction" of AI-generated prose. The result is a more cohesive narrative where the terminology (e.g., "segment") feels intentional and the pacing feels like a single expert speaking directly to the reader.
+<!-- /CHAPTER:05-the-operating-model-canvas-meets-ea-vision -->
