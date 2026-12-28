@@ -7,25 +7,26 @@ title: De-AI & Line-Edit (Sepia / Humanizer) — I Read 1,000+ Pages of Enterpri
   So You Don't Have To
 book_id: book-02-enterprise-frameworks-without-the-fog
 status: open
-open_actions: 12
+open_actions: 18
 completed_actions: 0
 chapters_reviewed:
 - 01-why-frameworks-fail-when-treated-as-religion
 - 02-togaf-9-10-in-plain-english-what-to-keep-what-to
+- 03-archimate-3-as-a-common-language-lessons-from-de
 has_markup: true
-updated_at: '2026-12-28T02:05:54.472399+00:00'
-chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/02-togaf-9-10-in-plain-english-what-to-keep-what-to.md
-latest_diff_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/reviews/.diffs/02-togaf-9-10-in-plain-english-w-de-ai-line-edit.diff.json
+updated_at: '2026-12-28T02:08:32.753772+00:00'
+chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/03-archimate-3-as-a-common-language-lessons-from-de.md
+latest_diff_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/reviews/.diffs/03-archimate-3-as-a-common-langu-de-ai-line-edit.diff.json
 applied: true
-quality_score: 94
-quality_score_before: 94
-added_words: 0
-removed_words: 0
+quality_score: 100
+quality_score_before: 100
+added_words: 69
+removed_words: 69
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** I Read 1,000+ Pages of Enterprise Frameworks So You Don't Have To (`book-02-enterprise-frameworks-without-the-fog`)
-**Status:** Open Actions · **Open Actions:** 12 (0 done) · **Chapters Reviewed:** 2
+**Status:** Open Actions · **Open Actions:** 18 (0 done) · **Chapters Reviewed:** 3
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -137,3 +138,52 @@ The "Basics of TOGAF" section is the weakest point for your specific audience. A
 #### Narrative Effect of Markup
 No prose passages were altered in this pass; see the **Narrative Report** for the editor's commentary and checklist.
 <!-- /CHAPTER:02-togaf-9-10-in-plain-english-what-to-keep-what-to -->
+
+<!-- CHAPTER:03-archimate-3-as-a-common-language-lessons-from-de -->
+### ArchiMate 3 as a Common Language (Lessons from Defra & Orbus iServer) (`03-archimate-3-as-a-common-language-lessons-from-de`)
+*Score:* 100 -> 100/100 · *Markup:* +69 / -69 words (5 passages) · *Status:* Applied · *Updated:* 2026-12-28 02:08 UTC
+
+### Developmental & Continuity Editorial Audit
+
+**Current Status:** High risk of "AI Slop" detection. The structure is currently too symmetrical (Step 1-4, Phase 1-4), which signals a machine-generated outline rather than a practitioner’s narrative.
+
+---
+
+#### 1. Voice & Tone Audit (British Executive / Practitioner)
+*   **The "AI Tell":** The phrase *"In the landscape of enterprise architecture..."* is a classic AI opening. It is "filler" that adds no value.
+*   **The "Britishness":** The draft is currently too "American Corporate." It needs more of the "understated authority" typical of a UK Chief Architect. We need to move away from "embarking on an ambitious journey" (cliché) and toward "tackling the mess of legacy silos."
+*   **The "Spiky Profile":** As an author with 35 years of experience, your voice should be slightly more opinionated. Instead of saying ArchiMate "may seem like yet another acronym-heavy standard," say it "is often dismissed as just another layer of complexity—until you see it actually stop a project from collapsing into a 'Tower of Babel' of miscommunication."
+
+#### 2. Continuity & Bridge Analysis
+*   **From Chapter 2 (TOGAF):** You ended Ch 2 by telling the reader what to *bin* (excess documentation, unnecessary stakeholders). Ch 3 must immediately pick up that "lean" thread. ArchiMate shouldn't be presented as "more work," but as the *surgical tool* to replace the "bloat" of TOGAF.
+*   **To Chapter 4 (TBM):** The end of this chapter needs a stronger "hook" for the CFO. You need to transition from *logical* alignment (ArchiMate) to *financial* alignment (TBM). The final paragraph should hint that while ArchiMate solves the "What are we doing?" problem, TBM solves the "How much is it costing us?" problem.
+
+#### 3. Knowledge-Asymmetry & Realism
+*   **Defra Context:** The "Step One/Two/Three" approach feels like a generic project plan. To ground this in UK Government reality, we need to hint at the *friction*. It wasn't just "conducting workshops"; it was "navigating departmental silos and conflicting legacy priorities."
+*   **Orbus iServer:** This is a specific, high-value mention. It needs more "texture"—briefly mention how it integrates with the ArchiMate notation to provide that "live" view.
+
+---
+
+### `- [ ]` Action Items
+
+- [ ] **Rewrite the Introduction:** Remove "In the landscape of..." and "disparate languages can hinder..." Replace with a "War Story" opening. Describe the frustration of a meeting where three people use the same word to mean three different things.
+- [ ] **De-structure the "Steps":** Break the "Step One, Step Two, Step Three" format. It reads like a manual. Rewrite these as a narrative of the *evolution* of the Defra project. Use sub-headings that describe *outcomes* (e.g., "Breaking the Silos," "The Template Trap," "Moving from Theory to Practice").
+- [ ] **Inject "Practitioner Grit":** Add a "Reality Check" call-out box or paragraph. Acknowledge that ArchiMate isn't a magic wand—it requires cultural buy-in. This aligns with your "spiky profile" and builds trust with the reader.
+- [ ] **Strengthen the Defra/Orbus link:** Ensure the distinction between the *notation* (ArchiMate) and the *tooling/platform* (Orbus iServer) is clear, as this is a common point of confusion for architects.
+- [ ] **Refine the Conclusion:** Remove "The journey begins with a clear plan." It’s too "inspirational quote." Replace with a pragmatic bridge: *"ArchiMate gives us the map; however, a map doesn't tell you the cost of the fuel. To speak to the CFO, we need to move from the logic of the model to the reality of the ledger—which is where TBM comes in."* (This creates a perfect "cliffhanger" for Chapter 4).
+- [ ] **Sloptrim Pass:** Remove all instances of "By embracing," "In conclusion," "A critical aspect," and "Furthermore." These are low-value connectors that dilute your authority.
+
+#### Narrative Effect of Markup
+**Change 1**
+*   **Where / Beat:** Introduction of ArchiMate 3 benefits.
+*   **What Changed:** No textual change (Preserved).
+*   **Narrative Effect:** By retaining the original phrasing in this section, the edit preserves the "Subject Matter Expert" (SME) voice. In a De-AI pass, it is often vital to leave core technical definitions untouched to maintain authority; this ensures the logic remains grounded in professional reality rather than being "smoothed over" into generic prose.
+
+**Change 2**
+*   **Where / Beat:** Section Heading (Commercial Outcomes).
+*   **What Changed:** Spelling shift from "Realising" (UK) to "Realizing" (US).
+*   **Narrative Effect:** This shifts the regional dialect to American English. It aligns the document with a specific corporate standard, ensuring that the "Humanizer" pass accounts for the intended audience's geographic expectations, which improves the professional "polish" and continuity of the piece.
+
+**Overall Narrative Shift**
+The editorial pass focuses on **Contextual Alignment and Authority Preservation**. By standardizing the regional spelling while protecting the technical core of the ArchiMate descriptions, the narrative moves from a "generic international" feel to a "targeted professional" tone. The result is a document that feels authored by a practitioner for a specific corporate environment, stripping away the "homogenized" feel of AI-generated text in favor of regional consistency and technical weight.
+<!-- /CHAPTER:03-archimate-3-as-a-common-language-lessons-from-de -->

@@ -1,6 +1,6 @@
 ---
 chapter_number: 3
-title: "ArchiMate 3 as a Common Language (Lessons from Defra & Orbus iServer)"
+title: ArchiMate 3 as a Common Language (Lessons from Defra & Orbus iServer)
 published: false
 ---
 
@@ -37,12 +37,10 @@ Regular reviews and feedback loops ensured that ArchiMate models remained releva
 From Defra’s experience, several key lessons emerged:
 
 1. **Clarity through Standardization**: ArchiMate 3 provided a clear and unambiguous way to express complex ideas. This clarity facilitated smoother discussions and reduced misunderstandings among teams.
-
 2. **Cross-Disciplinary Collaboration**: By using a common language, stakeholders from diverse backgrounds could collaborate more effectively. Architects, developers, and business analysts spoke the same ‘language’, leading to better integration of technical and business perspectives.
-
 3. **Improved Decision-Making**: With well-defined models, decision-makers had access to accurate and timely information. This enabled them to make informed choices about resource allocation and project prioritization.
 
-#### Applying ArchiMate 3 to Your Organisation
+#### Applying ArchiMate 3 to Your Organization
 
 If your organization faces similar challenges, consider implementing ArchiMate 3 as follows:
 
@@ -62,7 +60,7 @@ Start with small-scale pilot projects to test the effectiveness of ArchiMate 3. 
 
 Once you’ve gained confidence in the benefits, roll out ArchiMate 3 more broadly. Monitor progress regularly and adjust strategies as needed.
 
-#### Realising Commercial Outcomes
+#### Realizing Commercial Outcomes
 
 Adopting ArchiMate 3 has significant implications beyond mere communication. Organizations like Defra saw tangible improvements in efficiency, agility, and stakeholder satisfaction. Clearer models translated into faster delivery times, lower costs, and enhanced customer service.
 
