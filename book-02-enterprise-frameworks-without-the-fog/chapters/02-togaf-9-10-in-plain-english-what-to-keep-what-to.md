@@ -1,6 +1,6 @@
 ---
 chapter_number: 2
-title: "TOGAF 9 & 10 in Plain English (What to Keep, What to Bin)"
+title: TOGAF 9 & 10 in Plain English (What to Keep, What to Bin)
 published: false
 ---
 
