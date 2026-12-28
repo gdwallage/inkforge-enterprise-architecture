@@ -8,7 +8,7 @@ title: Crime Thriller & Suburban Noir Fan — I Read 1,000+ Pages of Enterprise 
   So You Don't Have To
 book_id: book-02-enterprise-frameworks-without-the-fog
 status: open
-score: 6.7
+score: 6.8
 chapter_scores:
   01-why-frameworks-fail-when-treated-as-religion: 7.4
   02-togaf-9-10-in-plain-english-what-to-keep-what-to: 7.2
@@ -16,6 +16,7 @@ chapter_scores:
   04-technology-business-management-tbm-speaking-fina: 6.5
   05-the-operating-model-canvas-meets-ea-vision: 6.5
   06-safe-lean-portfolio-management-without-bureaucra: 7.2
+  07-cobit-iso-iec-27001-governance-that-doesn-t-stal: 7.2
 chapters_reviewed:
 - 01-why-frameworks-fail-when-treated-as-religion
 - 02-togaf-9-10-in-plain-english-what-to-keep-what-to
@@ -23,13 +24,14 @@ chapters_reviewed:
 - 04-technology-business-management-tbm-speaking-fina
 - 05-the-operating-model-canvas-meets-ea-vision
 - 06-safe-lean-portfolio-management-without-bureaucra
-updated_at: '2026-12-28T03:22:18.582891+00:00'
-chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/06-safe-lean-portfolio-management-without-bureaucra.md
+- 07-cobit-iso-iec-27001-governance-that-doesn-t-stal
+updated_at: '2026-12-28T03:26:24.726274+00:00'
+chapter_path: enterprise-architecture/book-02-enterprise-frameworks-without-the-fog/chapters/07-cobit-iso-iec-27001-governance-that-doesn-t-stal.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** I Read 1,000+ Pages of Enterprise Frameworks So You Don't Have To (`book-02-enterprise-frameworks-without-the-fog`)
-**Overall Book Score:** **6.7 / 10** (6 chapter(s) reviewed)
+**Overall Book Score:** **6.8 / 10** (7 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -254,3 +256,36 @@ You have a very solid, professional "skeleton" here. However, to satisfy a reade
 **Score: 7.2/10** 
 *(High marks for clarity and professional authority; lower marks for the lack of the "narrative tension" and "West Midlands voice" requested in the prompt.)*
 <!-- /CHAPTER:06-safe-lean-portfolio-management-without-bureaucra -->
+
+<!-- CHAPTER:07-cobit-iso-iec-27001-governance-that-doesn-t-stal -->
+### COBIT & ISO/IEC 27001: Governance That Doesn't Stall Delivery (`07-cobit-iso-iec-27001-governance-that-doesn-t-stal`)
+*Score:* **7.2/10** · *Updated:* 2026-12-28 03:26 UTC
+
+As a fan of **Crime Thriller & Suburban Noir**, I’m looking for the "shadows" in the prose. In a technical manual, the "shadows" are the points of friction, the bureaucratic "villains," and the high-stakes consequences of failure. I’m looking for the grit beneath the polished corporate surface.
+
+Here is my critique of the chapter:
+
+### 1. What hooked you
+The hook is the phrase **"Implementation Paralysis."** In a noir context, this is the "crime" we are investigating. You’ve identified the antagonist: the friction between high-level frameworks and the "boots on the ground" reality. That is the most compelling part of the opening—the idea that governance can actually *stall* delivery rather than facilitate it. That’s a high-stakes conflict that keeps a reader interested.
+
+### 2. Where tension dipped or felt artificial/AI-written
+The tension "flatlines" during the numbered lists. 
+*   **The "Data Dump" Effect:** The sections for COBIT (1-6) and ISO 27001 (1-10) feel like a standard technical manual. In a narrative sense, this is where the reader "drifts." It feels like a textbook.
+*   **AI Signatures:** The "Balancing Rigour with Practicality" section uses very balanced, "safe" triplets (e.g., "Incremental Implementation," "Strategic Alignment," "Bespoke Adaptation"). It’s very competent, but it lacks the "scars" of a practitioner who has actually seen a project go off the rails. It feels like the *ideal* version of the truth, not the *messy* version.
+
+### 3. Character & UK Voice Authenticity
+*   **The "Voice":** The prose is "British Executive," but it’s missing the "West Midlands" grit/authenticity you requested. It’s very "London Boardroom" (or perhaps "Neutral Corporate"). 
+*   **The "Character":** The "Character" of the author—the 35-year practitioner with a "spiky profile"—is currently hidden behind a veil of perfect grammar. To make it feel authentic to your persona, I need to hear more of your specific perspective. Where is the "opinion"? Where is the "this is how it actually works when the pressure is on" moment?
+
+### 4. Specific line/scene suggestions
+*   **Inject the "Noir" into the Case Study:** Instead of "A notable example... is found within UK Central Government," try to frame it as a "Rescue Mission." 
+    *   *Suggestion:* "In one instance within UK Central Government, the project was at a standstill—a classic case of framework friction. By pivoting to a phased rollout of COBIT and ISO 27001, the team broke the deadlock..."
+*   **The "Bridge" Prose:** Between the COBIT and ISO sections, add a "connective tissue" paragraph that addresses the *human* element. 
+    *   *Example:* "On paper, these frameworks are a perfect marriage. In the trenches, however, they often feel like two different languages being spoken at the same time. The goal isn't to choose one; it's to build a translator."
+*   **Break the List Symmetry:** To avoid the "AI-written" feel, vary the length of your points. Some should be short and punchy; others can be more descriptive.
+
+### Summary of Experience
+The chapter is structurally sound and highly authoritative. However, from a "Noir" perspective, it’s currently a bit too "clean." It tells me what the rules are, but it doesn't yet make me feel the *weight* of the responsibility or the *danger* of the failure. To elevate this, lean into the "friction" you mentioned in the intro—make that friction the protagonist of the chapter.
+
+**Score: 7.2/10**
+<!-- /CHAPTER:07-cobit-iso-iec-27001-governance-that-doesn-t-stal -->

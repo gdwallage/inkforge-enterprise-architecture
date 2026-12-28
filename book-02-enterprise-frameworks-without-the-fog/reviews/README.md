@@ -6,7 +6,7 @@
 ## Reader Reviews & Scores
 | Reader Style | Status | Chapters Reviewed | Score |
 | :--- | :--- | :---: | :---: |
-| [Crime Thriller & Suburban Noir Fan](./reader-crime-thriller-suburban-noir-fan.md) | open | 6 | **6.7/10** |
+| [Crime Thriller & Suburban Noir Fan](./reader-crime-thriller-suburban-noir-fan.md) | open | 7 | **6.8/10** |
 | [Dark Comedy & Character-Driven Fiction Reader](./reader-dark-comedy-character-driven-fiction-reader.md) | open | 6 | **6.1/10** |
 | [Adult / Dark Romance & Erotica Critic](./reader-adult-dark-romance-erotica-critic.md) | open | 6 | **6.2/10** |
 | [UK West Midlands Authenticity Beta Reader](./reader-uk-west-midlands-authenticity-beta-reader.md) | open | 6 | **7.1/10** |
