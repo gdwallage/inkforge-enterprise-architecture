@@ -7,26 +7,28 @@ persona: Crime Thriller & Suburban Noir Fan
 title: Crime Thriller & Suburban Noir Fan — Agentic AI Inside Regulated Enterprises
 book_id: book-03-agentic-ai-in-regulated-enterprises
 status: open
-score: 7.8
+score: 7.9
 chapter_scores:
   01-inside-the-late-2026-ai-security-crisis: 8.2
   02-why-slideware-fails-bank-security-reviews-the-90: 8.2
   03-the-frontier-deployment-engine-air-gapped-custod: 6.5
   04-mapping-agentic-architectures-to-iso-iec-42001-2: 8.5
   05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu: 7.5
+  06-ai-work-measuring-real-adoption-spend-and-readin: 8.5
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
 - 02-why-slideware-fails-bank-security-reviews-the-90
 - 03-the-frontier-deployment-engine-air-gapped-custod
 - 04-mapping-agentic-architectures-to-iso-iec-42001-2
 - 05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu
-updated_at: '2026-12-29T03:13:25.303467+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu.md
+- 06-ai-work-measuring-real-adoption-spend-and-readin
+updated_at: '2026-12-29T03:16:11.366089+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/06-ai-work-measuring-real-adoption-spend-and-readin.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Overall Book Score:** **7.8 / 10** (5 chapter(s) reviewed)
+**Overall Book Score:** **7.9 / 10** (6 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -155,3 +157,24 @@ The chapter’s clear structure and practical focus on compliance in regulated s
 ### (5) Final thoughts:  
 While the chapter delivers essential technical content, it leans heavily on exposition without sufficient hooks to maintain reader engagement. Strengthening pacing, adding rhetorical questions, and strategically placing case studies could elevate the chapter from a "must-read" to a "can’t-put-down" resource for its target audience.
 <!-- /CHAPTER:05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu -->
+
+<!-- CHAPTER:06-ai-work-measuring-real-adoption-spend-and-readin -->
+### AI@Work: Measuring Real Adoption, Spend, and Readiness (`06-ai-work-measuring-real-adoption-spend-and-readin`)
+*Score:* **8.5/10** · *Updated:* 2026-12-29 03:16 UTC
+
+**What hooked you:**  
+The chapter opens with a clear, urgent framing of AI adoption challenges in regulated sectors ("fraught with challenges," "strict regulatory boundaries"), immediately establishing stakes for professionals. The case studies (HSBC, HMRC) act as compelling hooks, offering concrete examples of AI's real-world impact on efficiency, compliance, and ROI. The technical depth (e.g., NIST frameworks, agentic AI specifics) appeals to the target audience of enterprise architects and C-suite leaders.  
+
+**Where tension dipped or felt artificial:**  
+The prose is dense and occasionally repetitive (e.g., "rigorous measurement mechanisms" is repeated verbatim in multiple sections). The lack of narrative tension or conflict is expected in non-fiction, but the absence of a "problem-solution" arc (beyond the case studies) risks feeling like a list of best practices rather than a transformative guide. The conclusion is slightly generic, reiterating the need for "sound governance" without tying back to the case studies' unique lessons.  
+
+**Character & UK voice authenticity:**  
+Irrelevant to non-fiction, but the chapter’s tone aligns with the UK-centric focus (references to HMRC, HSBC, and NIST frameworks). The language is professional and precise, fitting the "British executive nonfiction" profile. No dialogue or characters to assess.  
+
+**Specific line/scene suggestions:**  
+- **Pacing:** Consider breaking the "Defining Key Metrics" section into shorter paragraphs or bullet points to avoid cognitive overload.  
+- **Case Studies:** Add a brief "takeaway" box after each case study (e.g., "Key Insight: HSBC’s success hinged on aligning AI tools with frontline staff training").  
+- **Conclusion:** Tie the final paragraph more explicitly to the case studies (e.g., "As HMRC’s experience shows, even the most stringent regulations can yield ROI when paired with agile measurement frameworks").  
+
+**Score: 8.5/10**
+<!-- /CHAPTER:06-ai-work-measuring-real-adoption-spend-and-readin -->
