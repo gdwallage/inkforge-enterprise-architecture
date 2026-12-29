@@ -10,15 +10,17 @@ status: open
 score: 8.2
 chapter_scores:
   01-inside-the-late-2026-ai-security-crisis: 8.2
+  02-why-slideware-fails-bank-security-reviews-the-90: 8.2
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
-updated_at: '2026-12-29T03:02:19.970065+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/01-inside-the-late-2026-ai-security-crisis.md
+- 02-why-slideware-fails-bank-security-reviews-the-90
+updated_at: '2026-12-29T03:05:32.783499+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/02-why-slideware-fails-bank-security-reviews-the-90.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Overall Book Score:** **8.2 / 10** (1 chapter(s) reviewed)
+**Overall Book Score:** **8.2 / 10** (2 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -47,3 +49,27 @@ The opening line ("autumn of 2026 dawned grey over London") immediately establis
 
 **Score: 8.2/10**
 <!-- /CHAPTER:01-inside-the-late-2026-ai-security-crisis -->
+
+<!-- CHAPTER:02-why-slideware-fails-bank-security-reviews-the-90 -->
+### Why Slideware Fails Bank Security Reviews (The 900-Question Gauntlet) (`02-why-slideware-fails-bank-security-reviews-the-90`)
+*Score:* **8.2/10** · *Updated:* 2026-12-29 03:05 UTC
+
+**What hooked you:**  
+The opening metaphor of the "900-question gauntlet" as a "firing squad" immediately establishes high stakes and a relatable challenge for the target audience (CIOs, architects). The chapter’s focus on the tension between flashy slideware and the rigorous demands of UK banks/central government feels urgent and practical, aligning with the series’ "governance patterns" thesis. The use of terms like "quicksand" and "seasoned interrogators" adds visceral weight to the problem.
+
+**Where tension dipped or felt artificial/AI-written:**  
+- The prose occasionally leans into generic corporate jargon ("subtleties of user interaction protocols," "sophisticated controls") that feels detached from the West Midlands’ practical, gritty tone.  
+- The section on "transparent decision-making processes" uses abstract terms like "flowcharts or heat maps" without grounding them in a concrete example (e.g., a bank’s fraud detection system). This creates a gap between theory and real-world application.  
+- The conclusion’s "shift in mindset" feels slightly perfunctory, lacking the punch of a hard-earned lesson.  
+
+**Character & UK voice authenticity:**  
+- No characters are present, but the chapter’s tone mirrors the dry, no-nonsense voice of UK central government professionals. Phrases like "stern-faced professionals who have seen it all" and "regulated entities require continuous oversight" resonate with the West Midlands’ bureaucratic pragmatism.  
+- However, the absence of human voices (e.g., a vendor’s panic during a review) makes the stakes feel less personal.  
+
+**Specific line/scene suggestions:**  
+1. **Improve metaphor grounding:** Replace "build a house on quicksand" with a West Midlands-specific analogy, e.g., "trying to build a bridge over the River Severn with no blueprints—just hope."  
+2. **Add a case study vignette:** Insert a brief, anonymized example of a vendor failing a review (e.g., "In 2022, a fintech startup collapsed during a review after being unable to explain how their AI handled GDPR-compliant data retention").  
+3. **Clarify "real-time monitoring":** Use a concrete example: "Imagine a bank’s AI flagging a £100,000 transfer as fraudulent—but without real-time logging, the team can’t trace why the system fired the alert."  
+
+**Score: 8.2/10**
+<!-- /CHAPTER:02-why-slideware-fails-bank-security-reviews-the-90 -->
