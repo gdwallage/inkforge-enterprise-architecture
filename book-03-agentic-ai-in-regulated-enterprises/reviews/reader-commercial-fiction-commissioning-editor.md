@@ -15,6 +15,7 @@ chapter_scores:
   04-mapping-agentic-architectures-to-iso-iec-42001-2: 7.5
   05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu: 7.5
   06-ai-work-measuring-real-adoption-spend-and-readin: 6.5
+  07-building-an-ai-champions-network-pre-sales-accel: 7.5
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
 - 02-why-slideware-fails-bank-security-reviews-the-90
@@ -22,13 +23,14 @@ chapters_reviewed:
 - 04-mapping-agentic-architectures-to-iso-iec-42001-2
 - 05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu
 - 06-ai-work-measuring-real-adoption-spend-and-readin
-updated_at: '2026-12-29T03:18:44.061724+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/06-ai-work-measuring-real-adoption-spend-and-readin.md
+- 07-building-an-ai-champions-network-pre-sales-accel
+updated_at: '2026-12-29T03:22:15.764927+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/07-building-an-ai-champions-network-pre-sales-accel.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Overall Book Score:** **7.5 / 10** (6 chapter(s) reviewed)
+**Overall Book Score:** **7.5 / 10** (7 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -202,3 +204,29 @@ The chapter’s practical focus on real-world AI implementation in regulated sec
 **Notes for the author:**  
 The chapter’s strength lies in its practicality and alignment with the series’ professional audience. However, it risks alienating readers with its formal tone and lack of narrative engagement. To elevate the score, inject more human-centric storytelling, simplify jargon, and ground examples in UK-specific contexts (e.g., West Midlands case studies). The current version reads like a compliance checklist rather than a visionary guide—adjusting this will make the content more compelling for enterprise leaders.
 <!-- /CHAPTER:06-ai-work-measuring-real-adoption-spend-and-readin -->
+
+<!-- CHAPTER:07-building-an-ai-champions-network-pre-sales-accel -->
+### Building an AI Champions Network & Pre-Sales Accelerator Lab (`07-building-an-ai-champions-network-pre-sales-accel`)
+*Score:* **7.5/10** · *Updated:* 2026-12-29 03:22 UTC
+
+**What hooked you:**  
+The chapter opens with a vivid, high-stakes meeting in a central government department, immediately establishing urgency and purpose. Dr. Eliza Thompson’s authoritative tone and the structured outline of the AI Champions Network and Pre-Sales Accelerator Lab create a clear vision of the initiative’s goals. The technical authenticity (e.g., references to model interpretability, regulatory compliance) resonates with the target audience of enterprise architects and IT leaders. The energy in the room and the sense of collective purpose are compelling hooks.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Pacing issues:** The chapter leans heavily on exposition (e.g., bullet points listing goals, criteria for champions) without weaving in narrative tension or conflict. The absence of obstacles (e.g., resistance from stakeholders, technical hurdles) makes the initiative feel too smooth, reducing stakes.  
+- **Dialogue flatness:** Conversations are functional but lack the organic push-and-pull of real collaboration. For example, Dr. Thompson’s speech (“We need buy-in from key stakeholders”) reads like a lecture rather than a dynamic discussion.  
+- **Plot friction:** The chapter is a setup with no immediate challenges or risks to the initiative. The “success” feels inevitable, which diminishes the reader’s investment in the outcome.  
+
+**Character & UK voice authenticity:**  
+- **Dr. Thompson:** Her professional competence is clear, but her character lacks personal depth. Adding subtle quirks (e.g., a habit of pacing when stressed, a dry wit) would humanize her.  
+- **Other characters:** The champions from IT, finance, HR are mentioned but not developed. A brief vignette (e.g., a finance rep’s skepticism about AI’s ROI) would add authenticity and UK workplace realism.  
+- **Voice:** The UK-specific jargon (“agentic AI,” “regulatory compliance”) is accurate, but the tone is overly formal. A touch of colloquialism (e.g., “We’re not just ticking boxes here—this is about *real* change”) would align with the West Midlands’ pragmatic, no-nonsense culture.  
+
+**Specific line/scene suggestions:**  
+1. **Opening scene:** Replace “The air is charged with energy” with “The air crackled with anticipation as teams huddled around whiteboards, laptops glowing under the dim overhead lights.” Adds sensory detail.  
+2. **Dialogue:** When Dr. Thompson speaks, inject a moment of doubt: “We need buy-in, yes—but let’s be honest, some in this room will resist. That’s why we’re here.” Creates tension.  
+3. **Character vignette:** Insert a brief scene where a finance rep grumbles, “AI’s a buzzword. How does this help me cut costs?” to ground the initiative in real-world skepticism.  
+4. **Lab description:** Add a specific example: “The lab’s first hackathon produced a prototype that cut loan approval times by 40%—proof of concept, not just theory.” Makes the lab’s impact tangible.  
+
+**Score: 7.5/10**
+<!-- /CHAPTER:07-building-an-ai-champions-network-pre-sales-accel -->
