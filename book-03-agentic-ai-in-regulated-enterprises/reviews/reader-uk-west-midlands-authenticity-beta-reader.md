@@ -7,20 +7,22 @@ persona: UK West Midlands Authenticity Beta Reader
 title: UK West Midlands Authenticity Beta Reader — Agentic AI Inside Regulated Enterprises
 book_id: book-03-agentic-ai-in-regulated-enterprises
 status: open
-score: 8.0
+score: 7.5
 chapter_scores:
   01-inside-the-late-2026-ai-security-crisis: 7.5
   02-why-slideware-fails-bank-security-reviews-the-90: 8.5
+  03-the-frontier-deployment-engine-air-gapped-custod: 6.5
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
 - 02-why-slideware-fails-bank-security-reviews-the-90
-updated_at: '2026-12-29T03:07:14.567753+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/02-why-slideware-fails-bank-security-reviews-the-90.md
+- 03-the-frontier-deployment-engine-air-gapped-custod
+updated_at: '2026-12-29T03:09:43.366136+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/03-the-frontier-deployment-engine-air-gapped-custod.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Overall Book Score:** **8.0 / 10** (2 chapter(s) reviewed)
+**Overall Book Score:** **7.5 / 10** (3 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -71,3 +73,25 @@ The chapter opens with a vivid, relatable metaphor ("staring down a firing squad
 
 **Score: 8.5/10**
 <!-- /CHAPTER:02-why-slideware-fails-bank-security-reviews-the-90 -->
+
+<!-- CHAPTER:03-the-frontier-deployment-engine-air-gapped-custod -->
+### The Frontier Deployment Engine: Air-Gapped Custody & Inspectable Hardware (`03-the-frontier-deployment-engine-air-gapped-custod`)
+*Score:* **6.5/10** · *Updated:* 2026-12-29 03:09 UTC
+
+**What hooked you:**  
+The case study of the UK bank deployment provided a tangible example of the Frontier Deployment Engine’s real-world application, grounding the technical content in a relatable scenario. The problem statement (air-gapped systems in regulated sectors) is compelling for the target audience (CIOs, architects), as it directly addresses their pain points. The section on "Inspectable Hardware" also stood out for its clear explanation of a unique feature that solves a specific compliance challenge.
+
+**Where tension dipped or felt artificial/AI-written:**  
+The chapter’s pacing is dense and technical, leaning heavily on jargon (e.g., "cryptographic anchors," "tamper-evident logs") without sufficient contextualization for readers unfamiliar with enterprise architecture. While this is appropriate for the target audience, it risks alienating those new to the field. The absence of narrative tension (no conflict, no stakes beyond compliance) makes the content feel more like a white paper than an engaging read. The transition between sections (e.g., from "Design Principles" to "Implementation Details") is abrupt, lacking a clear throughline.
+
+**Character & UK voice authenticity:**  
+There are no characters in this non-fiction chapter, but the case study’s reference to a "leading UK bank" could benefit from more regional specificity (e.g., naming a real West Midlands institution or referencing local regulatory challenges). The tone is authoritative but lacks the conversational "British executive" edge the series bible mandates—phrases like "cut academic jargon" are aspirational but not realized here. The language feels overly formal, missing the crisp, actionable tone that would resonate with CIOs and architects in the UK’s regulated sectors.
+
+**Specific line/scene suggestions:**  
+- **Clarify jargon:** Replace terms like "cryptographic anchors" with a brief, accessible analogy (e.g., "digital locks that verify every action").  
+- **Enhance the case study:** Add a sentence about the bank’s location (e.g., "a major UK bank headquartered in Birmingham") to anchor it in the West Midlands.  
+- **Smooth transitions:** Use bridging sentences between sections (e.g., "Having established the need for air-gapped systems, we now turn to how the Frontier Deployment Engine ensures data remains under exclusive control").  
+- **Add a hook early:** Open with a rhetorical question: "How can a bank process millions of transactions daily without risking data breaches—or regulatory fines?" to immediately engage readers.  
+
+**Score: 6.5/10**
+<!-- /CHAPTER:03-the-frontier-deployment-engine-air-gapped-custod -->
