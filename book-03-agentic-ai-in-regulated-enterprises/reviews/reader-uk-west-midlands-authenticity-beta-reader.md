@@ -7,7 +7,7 @@ persona: UK West Midlands Authenticity Beta Reader
 title: UK West Midlands Authenticity Beta Reader — Agentic AI Inside Regulated Enterprises
 book_id: book-03-agentic-ai-in-regulated-enterprises
 status: open
-score: 7.6
+score: 7.5
 chapter_scores:
   01-inside-the-late-2026-ai-security-crisis: 7.5
   02-why-slideware-fails-bank-security-reviews-the-90: 8.5
@@ -15,6 +15,7 @@ chapter_scores:
   04-mapping-agentic-architectures-to-iso-iec-42001-2: 7.5
   05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu: 7.5
   06-ai-work-measuring-real-adoption-spend-and-readin: 8.2
+  07-building-an-ai-champions-network-pre-sales-accel: 6.5
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
 - 02-why-slideware-fails-bank-security-reviews-the-90
@@ -22,13 +23,14 @@ chapters_reviewed:
 - 04-mapping-agentic-architectures-to-iso-iec-42001-2
 - 05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu
 - 06-ai-work-measuring-real-adoption-spend-and-readin
-updated_at: '2026-12-29T03:18:06.727048+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/06-ai-work-measuring-real-adoption-spend-and-readin.md
+- 07-building-an-ai-champions-network-pre-sales-accel
+updated_at: '2026-12-29T03:21:39.203051+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/07-building-an-ai-champions-network-pre-sales-accel.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Overall Book Score:** **7.6 / 10** (6 chapter(s) reviewed)
+**Overall Book Score:** **7.5 / 10** (7 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -170,3 +172,25 @@ This is a non-fiction chapter, so character believability isn’t applicable. Ho
 
 **Score: 8.2/10**
 <!-- /CHAPTER:06-ai-work-measuring-real-adoption-spend-and-readin -->
+
+<!-- CHAPTER:07-building-an-ai-champions-network-pre-sales-accel -->
+### Building an AI Champions Network & Pre-Sales Accelerator Lab (`07-building-an-ai-champions-network-pre-sales-accel`)
+*Score:* **6.5/10** · *Updated:* 2026-12-29 03:21 UTC
+
+**What hooked you:**  
+The chapter opens with a strong, purposeful setup—establishing the urgency of the AI initiative and the strategic importance of the Pre-Sales Accelerator Lab. The technical detail (e.g., "sandbox environment," "real-time feedback loop") feels authentic to the non-fiction genre, and the structure (goals, training, lab setup) mirrors real-world enterprise architecture projects. The collaborative tone and focus on cross-functional teamwork resonate with the target audience (CIOs, architects).  
+
+**Where tension dipped or felt artificial/AI-written:**  
+The prose is overly polished and lacks the "messy energy" of a real meeting. Dialogue is flat (e.g., Dr. Thompson’s speech is a list of bullet points without emotional nuance or conflict). The chapter reads like a corporate playbook, which suits non-fiction but feels lifeless as a narrative. No character stakes or obstacles are introduced—just a smooth, uninterrupted process.  
+
+**Character & UK voice authenticity:**  
+Characters are generic and faceless (e.g., "senior officials," "emerging technology champions"). No regional UK West Midlands dialect or cultural quirks are present, which is expected for non-fiction but would feel hollow in a fictional context. If this were fiction, the dialogue would benefit from more colloquial phrasing (e.g., "We’re not just ticking boxes here, lads—we’re building something that’ll make the whole department sit up and take notice").  
+
+**Specific line/scene suggestions:**  
+- **Dialogue:** Replace Dr. Thompson’s bullet-point speech with a more dynamic exchange. Example:  
+  *Dr. Thompson leaned forward, her voice low but charged. "This isn’t just about ticking boxes. We’ve got a window—six months before the next compliance audit. If we don’t get this right, we’re handing the keys to the next lot of consultants."*  
+- **Scene:** Add a moment of friction (e.g., a junior champion hesitating during a prototype demo, or a legal officer challenging the lab’s ethical frameworks). This would humanise the process and create tension.  
+- **Detail:** Mention specific West Midlands cultural touchpoints (e.g., a reference to Birmingham’s tech scene or a local university partnership) to ground the setting.  
+
+**Score: 6.5/10**
+<!-- /CHAPTER:07-building-an-ai-champions-network-pre-sales-accel -->
