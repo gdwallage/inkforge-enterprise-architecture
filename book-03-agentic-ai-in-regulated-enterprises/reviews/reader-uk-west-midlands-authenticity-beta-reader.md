@@ -7,26 +7,28 @@ persona: UK West Midlands Authenticity Beta Reader
 title: UK West Midlands Authenticity Beta Reader — Agentic AI Inside Regulated Enterprises
 book_id: book-03-agentic-ai-in-regulated-enterprises
 status: open
-score: 7.5
+score: 7.6
 chapter_scores:
   01-inside-the-late-2026-ai-security-crisis: 7.5
   02-why-slideware-fails-bank-security-reviews-the-90: 8.5
   03-the-frontier-deployment-engine-air-gapped-custod: 6.5
   04-mapping-agentic-architectures-to-iso-iec-42001-2: 7.5
   05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu: 7.5
+  06-ai-work-measuring-real-adoption-spend-and-readin: 8.2
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
 - 02-why-slideware-fails-bank-security-reviews-the-90
 - 03-the-frontier-deployment-engine-air-gapped-custod
 - 04-mapping-agentic-architectures-to-iso-iec-42001-2
 - 05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu
-updated_at: '2026-12-29T03:15:04.357765+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu.md
+- 06-ai-work-measuring-real-adoption-spend-and-readin
+updated_at: '2026-12-29T03:18:06.727048+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/06-ai-work-measuring-real-adoption-spend-and-readin.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Overall Book Score:** **7.5 / 10** (5 chapter(s) reviewed)
+**Overall Book Score:** **7.6 / 10** (6 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -147,3 +149,24 @@ The chapter’s opening effectively establishes the stakes of multi-jurisdiction
 
 **Score: 7.5/10**
 <!-- /CHAPTER:05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu -->
+
+<!-- CHAPTER:06-ai-work-measuring-real-adoption-spend-and-readin -->
+### AI@Work: Measuring Real Adoption, Spend, and Readiness (`06-ai-work-measuring-real-adoption-spend-and-readin`)
+*Score:* **8.2/10** · *Updated:* 2026-12-29 03:18 UTC
+
+**What hooked you:**  
+The chapter’s structure is clear and methodical, with well-defined sections (e.g., "Defining Key Metrics," "Case Studies") that logically guide the reader through the topic. The inclusion of real-world examples (HSBC, HMRC) adds credibility and relevance, particularly for professionals in regulated industries. The metrics proposed (adoption rate, operational efficiency gains) are practical and actionable, which aligns with the series’ focus on "measurable commercial outcomes."
+
+**Where tension dipped or felt artificial/AI-written:**  
+As a non-fiction chapter, tension isn’t a primary concern, but the prose occasionally feels overly formulaic. For example, the sentence *"By adopting a systematic approach to measuring AI adoption, spend, and readiness, HMRC ensured that its investment yielded tangible returns..."* is repetitive in structure and lacks the punchier, more engaging phrasing expected in a professional non-fiction context. The case studies, while informative, could benefit from more vivid storytelling to avoid sounding like a corporate report.
+
+**Character & UK voice authenticity:**  
+This is a non-fiction chapter, so character believability isn’t applicable. However, the mention of UK-specific organizations (HMRC) and the use of terms like "agentic AI" (aligned with UK government digital transformation language) add regional authenticity. The tone is professional and avoids jargon, which fits the target audience of CIOs and enterprise architects.
+
+**Specific line/scene suggestions:**  
+- **Avoid formulaic phrasing:** Replace phrases like *"This helps in understanding cost-benefit ratios..."* with more dynamic language, e.g., *"This data enables leaders to pinpoint where investments are driving value or where adjustments are needed."*  
+- **Enhance case study storytelling:** In the HMRC example, add a sentence about the team’s challenges, e.g., *"Despite initial resistance from compliance officers, the air-gapped system proved its worth by catching fraud patterns invisible to traditional methods."* This adds human interest without sacrificing professionalism.  
+- **Clarify acronyms early:** Define "NIST" and "GDPR" on first mention, as the audience may include non-UK professionals.
+
+**Score: 8.2/10**
+<!-- /CHAPTER:06-ai-work-measuring-real-adoption-spend-and-readin -->
