@@ -1,12 +1,12 @@
 # Reviews & Editorial Scorecard — Agentic AI Inside Regulated Enterprises
 
-- **Average Reader Score:** **7.5 / 10**
+- **Average Reader Score:** **7.3 / 10**
 - **Total Open Editor Actions:** **0**
 
 ## Reader Reviews & Scores
 | Reader Style | Status | Chapters Reviewed | Score |
 | :--- | :--- | :---: | :---: |
-| [Crime Thriller & Suburban Noir Fan](./reader-crime-thriller-suburban-noir-fan.md) | open | 7 | **7.7/10** |
+| [Crime Thriller & Suburban Noir Fan](./reader-crime-thriller-suburban-noir-fan.md) | open | 8 | **7.0/10** |
 | [Dark Comedy & Character-Driven Fiction Reader](./reader-dark-comedy-character-driven-fiction-reader.md) | open | 7 | **7.2/10** |
 | [Adult / Dark Romance & Erotica Critic](./reader-adult-dark-romance-erotica-critic.md) | open | 7 | **7.4/10** |
 | [UK West Midlands Authenticity Beta Reader](./reader-uk-west-midlands-authenticity-beta-reader.md) | open | 7 | **7.5/10** |
