@@ -7,18 +7,20 @@ persona: Commercial Fiction Commissioning Editor
 title: Commercial Fiction Commissioning Editor — Agentic AI Inside Regulated Enterprises
 book_id: book-03-agentic-ai-in-regulated-enterprises
 status: open
-score: 8.2
+score: 8.0
 chapter_scores:
   01-inside-the-late-2026-ai-security-crisis: 8.2
+  02-why-slideware-fails-bank-security-reviews-the-90: 7.8
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
-updated_at: '2026-12-29T03:05:07.211469+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/01-inside-the-late-2026-ai-security-crisis.md
+- 02-why-slideware-fails-bank-security-reviews-the-90
+updated_at: '2026-12-29T03:07:54.259144+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/02-why-slideware-fails-bank-security-reviews-the-90.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Overall Book Score:** **8.2 / 10** (1 chapter(s) reviewed)
+**Overall Book Score:** **8.0 / 10** (2 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -50,3 +52,27 @@ The opening line ("autumn of 2026 dawned grey over London") immediately sets a t
 
 **Score: 8.2/10**
 <!-- /CHAPTER:01-inside-the-late-2026-ai-security-crisis -->
+
+<!-- CHAPTER:02-why-slideware-fails-bank-security-reviews-the-90 -->
+### Why Slideware Fails Bank Security Reviews (The 900-Question Gauntlet) (`02-why-slideware-fails-bank-security-reviews-the-90`)
+*Score:* **7.8/10** · *Updated:* 2026-12-29 03:07 UTC
+
+**What hooked you:**  
+The opening hook—“the dreaded 900-question gauntlet”—immediately establishes high stakes and relevance for enterprise architects and compliance officers. The metaphor of “staring down a firing squad” is visceral and relatable, effectively framing the chapter’s core tension: the brutal scrutiny of AI systems in regulated sectors. The chapter’s focus on practical, actionable advice (e.g., “detailed data management strategies”) aligns well with the series’ goal of providing actionable playbooks for professionals.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- The chapter’s tone is consistently informative but lacks narrative momentum. The absence of a central “character” (e.g., a vendor or auditor) to anchor the reader’s emotional investment makes the stakes feel abstract.  
+- The section on “transparent decision-making processes” reads like a checklist rather than a compelling argument. Phrases like “use visual aids like flowcharts or heat maps” feel generic and could be more vividly illustrated with a hypothetical scenario (e.g., a vendor struggling to explain an AI’s loan approval logic).  
+- The transition from problem areas (e.g., “lack of documentation”) to solutions feels abrupt. A smoother bridge (e.g., “To avoid this, vendors must…”) would improve flow.  
+
+**Character & UK voice authenticity:**  
+- The chapter avoids direct dialogue, which is appropriate for non-fiction, but the voice occasionally veers into overly academic phrasing (“operational reality,” “governance patterns”). A more conversational tone (e.g., “Banks don’t just want promises—they want proof”) might resonate better with the West Midlands professional audience.  
+- The use of “slideware” as a pejorative term for PowerPoint is spot-on for the target readership, but the term could be briefly defined for clarity (e.g., “slideware: over-reliance on static slides in pitches”).  
+
+**Specific line/scene suggestions:**  
+1. **Replace the metaphor:** “Building a house on quicksand” is clichéd. Consider: “Without clear data documentation, vendors are like architects designing a skyscraper without blueprints—ready to collapse at the first gust of wind.”  
+2. **Add a vignette:** Introduce a brief, anonymized example of a vendor failing the gauntlet (e.g., “In 2022, a fintech firm’s pitch collapsed when auditors asked, ‘How does your AI handle a DDoS attack?’—a question they’d never considered”).  
+3. **Revise the solutions section:** Replace the bullet-point list with a narrative structure. For example: “To survive the gauntlet, vendors must start with a ‘data map’ that shows how every byte of customer info flows from ingestion to reporting. This isn’t just paperwork—it’s the skeleton of trust banks demand.”  
+
+**Score: 7.8/10**
+<!-- /CHAPTER:02-why-slideware-fails-bank-security-reviews-the-90 -->
