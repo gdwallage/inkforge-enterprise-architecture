@@ -14,19 +14,21 @@ chapter_scores:
   03-the-frontier-deployment-engine-air-gapped-custod: 7.5
   04-mapping-agentic-architectures-to-iso-iec-42001-2: 6.8
   05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu: 7.5
+  06-ai-work-measuring-real-adoption-spend-and-readin: 7.5
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
 - 02-why-slideware-fails-bank-security-reviews-the-90
 - 03-the-frontier-deployment-engine-air-gapped-custod
 - 04-mapping-agentic-architectures-to-iso-iec-42001-2
 - 05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu
-updated_at: '2026-12-29T03:14:35.119582+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu.md
+- 06-ai-work-measuring-real-adoption-spend-and-readin
+updated_at: '2026-12-29T03:17:34.379928+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/06-ai-work-measuring-real-adoption-spend-and-readin.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Overall Book Score:** **7.4 / 10** (5 chapter(s) reviewed)
+**Overall Book Score:** **7.4 / 10** (6 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -156,3 +158,27 @@ The chapter’s **practical relevance** to enterprise architects and compliance 
 ### (5) End with an explicit numeric rating on its own line  
 **Score: 7.5/10**
 <!-- /CHAPTER:05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu -->
+
+<!-- CHAPTER:06-ai-work-measuring-real-adoption-spend-and-readin -->
+### AI@Work: Measuring Real Adoption, Spend, and Readiness (`06-ai-work-measuring-real-adoption-spend-and-readin`)
+*Score:* **7.5/10** · *Updated:* 2026-12-29 03:17 UTC
+
+**What hooked you:**  
+The chapter’s opening effectively sets up the stakes of AI implementation in regulated sectors, framing the challenge as both technical and strategic. The case studies (HSBC and HMRC) are compelling, offering concrete examples of AI’s impact on operational efficiency and risk management. The focus on *measurable outcomes* (e.g., 45% reduction in call center wait times) aligns well with the target audience’s desire for actionable insights.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Pacing:** The chapter’s technical depth occasionally slows momentum, especially in the “Defining Key Metrics” section, which lists metrics without immediately tying them to real-world consequences. This risks feeling like a checklist rather than a narrative.  
+- **Dialogue authenticity (West Midlands UK):** There is no dialogue, but the absence of regional examples (e.g., a West Midlands-based organization) weakens the local relevance. The HSBC and HMRC case studies are national, not tied to the West Midlands, which may disengage readers seeking geographically specific insights.  
+- **Character believability:** While the audience is professional (CIOs, CTOs), the text assumes prior knowledge of terms like “agentic AI” and “NIST Cybersecurity Framework” without contextualizing them for newcomers. This could alienate readers unfamiliar with the jargon.  
+
+**Character & UK voice authenticity:**  
+- The tone is authoritative and professional, fitting the non-fiction genre. However, the UK voice could be more distinct—e.g., using regional idioms or referencing West Midlands-specific challenges (e.g., legacy systems in local government). The current language is clean but lacks the “British executive nonfiction” warmth described in the series bible.  
+
+**Specific line/scene suggestions:**  
+1. **Integrate West Midlands examples:** Add a brief case study or reference to a West Midlands-based organization (e.g., a local council or financial institution) to ground the content regionally.  
+2. **Link metrics to case study outcomes:** In the HSBC example, explicitly name which metrics (e.g., “Adoption Rate” or “Operational Efficiency Gains”) directly contributed to the 45% reduction in wait times.  
+3. **Clarify jargon:** Define terms like “agentic AI” or “air-gapped environment” with a sentence or two to avoid alienating readers unfamiliar with the terminology.  
+4. **Add a “practitioner tip” box:** Insert a short, bolded tip (e.g., “*Tip: Start with a pilot program in a low-risk department to test AI metrics before full-scale deployment.*”) to break up dense text and add actionable value.  
+
+**Score: 7.5/10**
+<!-- /CHAPTER:06-ai-work-measuring-real-adoption-spend-and-readin -->
