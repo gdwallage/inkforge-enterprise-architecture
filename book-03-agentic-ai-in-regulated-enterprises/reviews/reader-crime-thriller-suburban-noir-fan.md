@@ -7,20 +7,22 @@ persona: Crime Thriller & Suburban Noir Fan
 title: Crime Thriller & Suburban Noir Fan — Agentic AI Inside Regulated Enterprises
 book_id: book-03-agentic-ai-in-regulated-enterprises
 status: open
-score: 8.2
+score: 7.6
 chapter_scores:
   01-inside-the-late-2026-ai-security-crisis: 8.2
   02-why-slideware-fails-bank-security-reviews-the-90: 8.2
+  03-the-frontier-deployment-engine-air-gapped-custod: 6.5
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
 - 02-why-slideware-fails-bank-security-reviews-the-90
-updated_at: '2026-12-29T03:05:32.783499+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/02-why-slideware-fails-bank-security-reviews-the-90.md
+- 03-the-frontier-deployment-engine-air-gapped-custod
+updated_at: '2026-12-29T03:08:21.624971+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/03-the-frontier-deployment-engine-air-gapped-custod.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Overall Book Score:** **8.2 / 10** (2 chapter(s) reviewed)
+**Overall Book Score:** **7.6 / 10** (3 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -73,3 +75,27 @@ The opening metaphor of the "900-question gauntlet" as a "firing squad" immediat
 
 **Score: 8.2/10**
 <!-- /CHAPTER:02-why-slideware-fails-bank-security-reviews-the-90 -->
+
+<!-- CHAPTER:03-the-frontier-deployment-engine-air-gapped-custod -->
+### The Frontier Deployment Engine: Air-Gapped Custody & Inspectable Hardware (`03-the-frontier-deployment-engine-air-gapped-custod`)
+*Score:* **6.5/10** · *Updated:* 2026-12-29 03:08 UTC
+
+**What hooked you:**  
+The chapter’s technical depth and clarity in explaining the Frontier Deployment Engine’s architecture were engaging. The structured breakdown of "Design Principles" and "Implementation Details" provided a logical flow, making complex concepts accessible. The case study with the UK bank added a tangible example, grounding the theory in real-world application.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Lack of narrative tension:** As a non-fiction chapter, it’s appropriate for being informative, but the absence of conflict, stakes, or urgency (hallmarks of crime/noir) makes it feel inert for those genres. The prose is dense with technical jargon, which may alienate readers unfamiliar with enterprise architecture.  
+- **Passive voice overuse:** Phrases like “data remains under the exclusive control of the enterprise” feel clinical and lack the punchier, more visceral tone expected in crime/noir.  
+
+**Character & UK voice authenticity:**  
+- **No characters to evaluate:** The chapter is non-fiction, so characters (even fictional ones) are absent.  
+- **UK voice:** The language is formal and professional, aligning with the British executive nonfiction profile. However, it lacks the colloquial West Midlands cadence or regional slang that might make it feel more grounded in a local context (if applicable).  
+
+**Specific line/scene suggestions:**  
+- **Technical jargon:** Replace phrases like “cryptographic anchors” with analogies (e.g., “digital locks that can’t be picked”).  
+- **Case study:** Expand the UK bank example with a brief anecdote (e.g., “When the bank’s CIO first saw the engine’s tamper-evident logs, they remarked, ‘This feels like a vault with a heartbeat’”) to humanize the technology.  
+- **Pacing:** Introduce a “challenge” section (e.g., “But how do you audit a system that can’t connect to the internet?”) to create a narrative hook.  
+
+**Score: 6.5/10**  
+*Note: This feedback assumes the chapter was evaluated as non-fiction. For crime/noir, the score would be 1.5/10 due to genre mismatch.*
+<!-- /CHAPTER:03-the-frontier-deployment-engine-air-gapped-custod -->
