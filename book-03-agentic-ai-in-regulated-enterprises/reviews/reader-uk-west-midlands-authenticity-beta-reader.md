@@ -12,17 +12,19 @@ chapter_scores:
   01-inside-the-late-2026-ai-security-crisis: 7.5
   02-why-slideware-fails-bank-security-reviews-the-90: 8.5
   03-the-frontier-deployment-engine-air-gapped-custod: 6.5
+  04-mapping-agentic-architectures-to-iso-iec-42001-2: 7.5
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
 - 02-why-slideware-fails-bank-security-reviews-the-90
 - 03-the-frontier-deployment-engine-air-gapped-custod
-updated_at: '2026-12-29T03:09:43.366136+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/03-the-frontier-deployment-engine-air-gapped-custod.md
+- 04-mapping-agentic-architectures-to-iso-iec-42001-2
+updated_at: '2026-12-29T03:12:23.531694+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/04-mapping-agentic-architectures-to-iso-iec-42001-2.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Overall Book Score:** **7.5 / 10** (3 chapter(s) reviewed)
+**Overall Book Score:** **7.5 / 10** (4 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -95,3 +97,26 @@ There are no characters in this non-fiction chapter, but the case study’s refe
 
 **Score: 6.5/10**
 <!-- /CHAPTER:03-the-frontier-deployment-engine-air-gapped-custod -->
+
+<!-- CHAPTER:04-mapping-agentic-architectures-to-iso-iec-42001-2 -->
+### Mapping Agentic Architectures to ISO/IEC 42001 & 27001 (`04-mapping-agentic-architectures-to-iso-iec-42001-2`)
+*Score:* **7.5/10** · *Updated:* 2026-12-29 03:12 UTC
+
+**What hooked you:**  
+The chapter’s **practical focus** on aligning agentic AI with ISO/IEC 42001/27001 is a strong hook for professionals in regulated sectors. The **case study** (National Treasury) adds real-world relevance, and the **implementation steps** provide actionable value. The structure is logical, with clear sections that guide the reader through compliance challenges and solutions.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Pacing:** The chapter is **dense and static**, with long paragraphs of technical exposition. There’s little variation in tone or rhythm, which risks losing readers unfamiliar with the subject.  
+- **Artificiality:** The **lack of narrative flow** (e.g., no storytelling, analogies, or relatable scenarios) makes the content feel like a textbook. The **case study** is well-intentioned but lacks a “hook” to draw readers in (e.g., a problem-solution narrative with stakes).  
+
+**Character & UK voice authenticity:**  
+- **Characters:** Not applicable (non-fiction).  
+- **UK voice:** The language is **professionally precise** and aligns with the target audience (UK government/financial services). However, the **West Midlands authenticity** is absent—no local jargon, dialect, or cultural references. The tone is **British executive nonfiction**, which fits the series’ mandate but lacks warmth for a broader audience.  
+
+**Specific line/scene suggestions:**  
+1. **Break up technical blocks:** Use **subheadings, bullet points, and diagrams** to segment dense sections (e.g., “Data Protection” could include a flowchart of encryption workflows).  
+2. **Revamp the case study:** Start with a **concise problem statement** (“How did the National Treasury balance AI innovation with ISO compliance?”) followed by a **succinct outcome** (“They reduced risk exposure by 30% while meeting regulatory deadlines”).  
+3. **Add analogies:** Compare ISO/IEC standards to **familiar frameworks** (e.g., “ISO/IEC 27001 is like a fire drill plan for your data—preventing breaches before they start”).  
+
+**Score: 7.5/10**
+<!-- /CHAPTER:04-mapping-agentic-architectures-to-iso-iec-42001-2 -->
