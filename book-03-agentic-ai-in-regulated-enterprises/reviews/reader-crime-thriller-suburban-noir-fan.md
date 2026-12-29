@@ -7,7 +7,7 @@ persona: Crime Thriller & Suburban Noir Fan
 title: Crime Thriller & Suburban Noir Fan — Agentic AI Inside Regulated Enterprises
 book_id: book-03-agentic-ai-in-regulated-enterprises
 status: open
-score: 7.9
+score: 7.7
 chapter_scores:
   01-inside-the-late-2026-ai-security-crisis: 8.2
   02-why-slideware-fails-bank-security-reviews-the-90: 8.2
@@ -15,6 +15,7 @@ chapter_scores:
   04-mapping-agentic-architectures-to-iso-iec-42001-2: 8.5
   05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu: 7.5
   06-ai-work-measuring-real-adoption-spend-and-readin: 8.5
+  07-building-an-ai-champions-network-pre-sales-accel: 6.5
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
 - 02-why-slideware-fails-bank-security-reviews-the-90
@@ -22,13 +23,14 @@ chapters_reviewed:
 - 04-mapping-agentic-architectures-to-iso-iec-42001-2
 - 05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu
 - 06-ai-work-measuring-real-adoption-spend-and-readin
-updated_at: '2026-12-29T03:16:11.366089+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/06-ai-work-measuring-real-adoption-spend-and-readin.md
+- 07-building-an-ai-champions-network-pre-sales-accel
+updated_at: '2026-12-29T03:19:21.661847+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/07-building-an-ai-champions-network-pre-sales-accel.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Overall Book Score:** **7.9 / 10** (6 chapter(s) reviewed)
+**Overall Book Score:** **7.7 / 10** (7 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -178,3 +180,34 @@ Irrelevant to non-fiction, but the chapter’s tone aligns with the UK-centric f
 
 **Score: 8.5/10**
 <!-- /CHAPTER:06-ai-work-measuring-real-adoption-spend-and-readin -->
+
+<!-- CHAPTER:07-building-an-ai-champions-network-pre-sales-accel -->
+### Building an AI Champions Network & Pre-Sales Accelerator Lab (`07-building-an-ai-champions-network-pre-sales-accel`)
+*Score:* **6.5/10** · *Updated:* 2026-12-29 03:19 UTC
+
+**What hooked you:**  
+The chapter’s structured approach to explaining the AI Champions Network and Pre-Sales Accelerator Lab is clear and logically paced. The technical details (e.g., sandbox environments, real-time feedback loops) feel grounded in practical enterprise architecture, which aligns with the series’ non-fiction focus. The sense of collaborative energy during workshops and hackathons creates a subtle "team momentum" hook, even if it’s not thriller-style tension.
+
+---
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Tension**: There’s no narrative tension here—this is a procedural explanation of a government initiative. While this is appropriate for non-fiction, the absence of conflict or stakes (e.g., resistance from stakeholders, technical failures) makes it feel like a dry report rather than a story.  
+- **AI-written feel**: The dialogue is overly polished and lacks the conversational quirks or idiosyncrasies that make characters feel human. For example, Dr. Thompson’s lines are all exposition: “We need buy-in from key stakeholders” feels like a lecture, not a dynamic exchange.  
+
+---
+
+**Character & UK voice authenticity:**  
+- **Characters**: Dr. Eliza Thompson is competently sketched as a leader, but she lacks personal stakes or flaws. Her motivations are purely professional, which fits the non-fiction tone but feels flat in a narrative context.  
+- **UK voice**: The language is formal and technical, which matches a UK central government setting. However, the absence of regional dialects or colloquialisms (e.g., “lads,” “cheers,” or West Midlands-specific phrases) makes the voice feel generic rather than authentically West Midlands.  
+
+---
+
+**Specific line/scene suggestions:**  
+1. **Dialogue**: Replace Dr. Thompson’s exposition-heavy lines with more interactive dialogue. Example: Instead of “We need buy-in from key stakeholders,” try: “We’ve got a problem—without buy-in, this network’s just a paper tiger. Who here’s seen that happen before?” This adds tension and relatability.  
+2. **Scene**: Add a brief conflict, such as a junior champion hesitating to speak up during a workshop, forcing Dr. Thompson to gently encourage them. This humanizes the process and adds narrative texture.  
+3. **UK voice**: Introduce a minor character (e.g., a tech lead from Birmingham) with a West Midlands accent to ground the setting. Example: “Blimey, this sandbox setup’s a bit of a faff, innit?”  
+
+---
+
+**Score: 6.5/10**
+<!-- /CHAPTER:07-building-an-ai-champions-network-pre-sales-accel -->
