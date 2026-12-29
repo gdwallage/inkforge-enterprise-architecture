@@ -16,6 +16,7 @@ chapter_scores:
   04-mapping-agentic-architectures-to-iso-iec-42001-2: 7.5
   05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu: 6.5
   06-ai-work-measuring-real-adoption-spend-and-readin: 7.5
+  07-building-an-ai-champions-network-pre-sales-accel: 7.5
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
 - 02-why-slideware-fails-bank-security-reviews-the-90
@@ -23,13 +24,14 @@ chapters_reviewed:
 - 04-mapping-agentic-architectures-to-iso-iec-42001-2
 - 05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu
 - 06-ai-work-measuring-real-adoption-spend-and-readin
-updated_at: '2026-12-29T03:16:55.902336+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/06-ai-work-measuring-real-adoption-spend-and-readin.md
+- 07-building-an-ai-champions-network-pre-sales-accel
+updated_at: '2026-12-29T03:20:19.332054+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/07-building-an-ai-champions-network-pre-sales-accel.md
 ---
 
 # Reader Review: Dark Comedy & Character-Driven Fiction Reader
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Overall Book Score:** **7.2 / 10** (6 chapter(s) reviewed)
+**Overall Book Score:** **7.2 / 10** (7 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -198,3 +200,25 @@ The chapter is technically sound but lacks the narrative hooks and tension that 
 ### (5) **Final Notes**  
 This chapter is a solid technical resource but lacks the *emotional and practical hooks* needed to engage non-experts or West Midlands readers. Strengthening the human angle, simplifying jargon, and grounding examples in UK-specific contexts would elevate it from a "must-read" to a "can’t-put-down" guide.
 <!-- /CHAPTER:06-ai-work-measuring-real-adoption-spend-and-readin -->
+
+<!-- CHAPTER:07-building-an-ai-champions-network-pre-sales-accel -->
+### Building an AI Champions Network & Pre-Sales Accelerator Lab (`07-building-an-ai-champions-network-pre-sales-accel`)
+*Score:* **7.5/10** · *Updated:* 2026-12-29 03:20 UTC
+
+**What hooked you:**  
+The opening scene’s vivid setup—whiteboards, laptops, and the charged atmosphere—immediately grounded the reader in a tangible, high-stakes environment. Dr. Thompson’s authoritative tone and the initiative’s clear objectives (education, advocacy, acceleration) provided a strong conceptual hook, aligning with the series’ focus on actionable governance patterns. The mention of "agentic AI" in regulated domains felt timely and relevant to the target audience.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+The chapter leans heavily on exposition, with minimal narrative tension or conflict. The AI Champions Network and Pre-Sales Accelerator Lab are presented as smoothly implemented solutions without obstacles, risks, or human friction. This feels like a "how-to" manual rather than a story, which may alienate readers expecting a narrative arc. For example, the absence of challenges in establishing the network (e.g., resistance from stakeholders, technical hurdles) makes the process feel overly idealistic. The dialogue is functional but lacks the natural cadence of real conversations; Dr. Thompson’s speech is polished and corporate, with little room for spontaneity or regional flavor.  
+
+**Character & UK voice authenticity:**  
+Dr. Thompson is a credible, authoritative figure, but her character lacks depth or personal stakes. The other participants (champions, developers) are mentioned in roles rather than as individuals, reducing their believability. The West Midlands UK voice is absent; the dialogue is formal and devoid of regional slang or dialect markers (e.g., "lads," "innit," or contractions like "we’re" instead of "we are"). While the tone suits a professional non-fiction audience, it misses the opportunity to inject local flavor that could make the setting more relatable.  
+
+**Specific line/scene suggestions:**  
+- **Dialogue authenticity:** Replace Dr. Thompson’s line, “We need buy-in from key stakeholders,” with a more colloquial variation: “We need buy-in from the key stakeholders—this isn’t just about ticking boxes, lads.” This adds West Midlands informality while retaining professionalism.  
+- **Character depth:** Introduce a brief anecdote about a champion’s struggle (e.g., a legal officer grappling with regulatory compliance) to humanize the network’s purpose.  
+- **Tension:** Insert a minor obstacle, such as a technical glitch during the lab’s setup or a debate over data privacy in the hackathons, to add narrative momentum.  
+- **Sensory details:** Enhance the opening scene with tactile elements: “The hum of servers mingled with the scent of burnt coffee from the all-nighters,” to make the setting more immersive.  
+
+**Score: 7.5/10**
+<!-- /CHAPTER:07-building-an-ai-champions-network-pre-sales-accel -->
