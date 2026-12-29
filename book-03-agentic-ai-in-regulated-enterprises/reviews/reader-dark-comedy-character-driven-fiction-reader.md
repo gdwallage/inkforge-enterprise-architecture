@@ -11,15 +11,17 @@ status: open
 score: 7.5
 chapter_scores:
   01-inside-the-late-2026-ai-security-crisis: 7.5
+  02-why-slideware-fails-bank-security-reviews-the-90: 7.5
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
-updated_at: '2026-12-29T03:03:02.775498+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/01-inside-the-late-2026-ai-security-crisis.md
+- 02-why-slideware-fails-bank-security-reviews-the-90
+updated_at: '2026-12-29T03:06:03.212052+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/02-why-slideware-fails-bank-security-reviews-the-90.md
 ---
 
 # Reader Review: Dark Comedy & Character-Driven Fiction Reader
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Overall Book Score:** **7.5 / 10** (1 chapter(s) reviewed)
+**Overall Book Score:** **7.5 / 10** (2 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -47,3 +49,24 @@ The opening paragraph effectively sets a tense, urgent tone with vivid imagery (
 
 **Score: 7.5/10**
 <!-- /CHAPTER:01-inside-the-late-2026-ai-security-crisis -->
+
+<!-- CHAPTER:02-why-slideware-fails-bank-security-reviews-the-90 -->
+### Why Slideware Fails Bank Security Reviews (The 900-Question Gauntlet) (`02-why-slideware-fails-bank-security-reviews-the-90`)
+*Score:* **7.5/10** · *Updated:* 2026-12-29 03:06 UTC
+
+**What hooked you:**  
+The chapter’s opening hook—introducing the “900-question gauntlet” as a high-stakes, almost comically brutal process for AI vendors—is sharp and immediately relatable to the target audience (CIOs, architects, compliance officers). The metaphor of “staring down a firing squad” and the vivid imagery of a boardroom “packed with stern-faced professionals” immediately establish tension and stakes. The structure of listing specific pitfalls (e.g., data documentation, real-time monitoring) is logical and practical, aligning with the non-fiction genre’s goal of actionable insights.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+The chapter’s tone is consistently dry and expository, which suits non-fiction but risks losing reader engagement. The absence of narrative tension or character-driven examples (e.g., a vendor’s personal struggle during a review) makes the stakes feel abstract. Phrases like “build a house on quicksand” are clichéd and lack the specificity that would make the critique feel urgent. The section on “transparent decision-making processes” feels like a checklist rather than a compelling argument, with no emotional or human stakes tied to the technical points.  
+
+**Character & UK voice authenticity:**  
+There are no characters in the traditional sense (this is non-fiction), but the chapter’s voice aligns with the UK Central Government’s professional, no-nonsense tone. However, the regional authenticity of the West Midlands is absent. References to “stern-faced professionals” or “regulated financial services” are generic; adding a specific UK regional context (e.g., a case study from Birmingham or Manchester, or a reference to a local bank’s compliance team) would ground the content more authentically.  
+
+**Specific line/scene suggestions:**  
+1. **Replace clichés with concrete examples:** Instead of “build a house on quicksand,” use a metaphor tied to UK infrastructure (e.g., “trying to build a bridge without blueprints, risking collapse over the Thames”).  
+2. **Add a hypothetical scenario:** Insert a brief, fictionalized vignette of a vendor failing the gauntlet (e.g., “Sarah, a junior architect, froze when asked about data encryption, her slides crumbling under the weight of 200 questions”). This would humanize the process and add narrative tension.  
+3. **Regional specificity:** Mention a real UK bank or government body (e.g., “as seen in HSBC’s 2022 AI audit”) to anchor the content in the West Midlands or broader UK context.  
+
+**Score: 7.5/10**
+<!-- /CHAPTER:02-why-slideware-fails-bank-security-reviews-the-90 -->
