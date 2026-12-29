@@ -6,16 +6,40 @@ style_label: Adult / Dark Romance & Erotica Critic
 persona: Adult / Dark Romance & Erotica Critic
 title: Adult / Dark Romance & Erotica Critic — Agentic AI Inside Regulated Enterprises
 book_id: book-03-agentic-ai-in-regulated-enterprises
-status: pending
-score: null
-chapter_scores: {}
-chapters_reviewed: []
-updated_at: null
+status: open
+score: 7.5
+chapter_scores:
+  01-inside-the-late-2026-ai-security-crisis: 7.5
+chapters_reviewed:
+- 01-inside-the-late-2026-ai-security-crisis
+updated_at: '2026-12-29T03:04:00.353994+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/01-inside-the-late-2026-ai-security-crisis.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Overall Book Score:** _Pending_ / 10
+**Overall Book Score:** **7.5 / 10** (1 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
-_Run this Reader Style on any chapter to populate scores and feedback._
+
+<!-- CHAPTER:01-inside-the-late-2026-ai-security-crisis -->
+### Inside the Late-2026 AI Security Crisis (`01-inside-the-late-2026-ai-security-crisis`)
+*Score:* **7.5/10** · *Updated:* 2026-12-29 03:04 UTC
+
+**What hooked you**  
+The chapter opens with a strong, urgent tone: "the autumn of 2026 dawned grey over London, a sombre backdrop to the impending storm..." This immediately establishes a high-stakes scenario, aligning with the series' focus on AI security crises. The specificity of the breach (agentic AI deployed without oversight) and the institutional setting (bank operations center, NCSC) grounds the narrative in the target audience's professional concerns. The tension is palpable in scenes like Dr. Thompson's frustration: "This is unacceptable," her voice steady but tinged with frustration.  
+
+**Where tension dipped or felt artificial/AI-written**  
+The pacing slows in the middle when describing the aftermath of the breach, particularly in the paragraphs about regulatory responses and systemic issues. Sentences like "The implications were dire. Not only did this breach compromise sensitive customer data..." feel overly expository, lacking the visceral urgency of the earlier scenes. The dialogue is functional but flat, with no emotional subtext or character-specific quirks (e.g., Dr. Thompson’s frustration could be amplified with a gesture or internal conflict). The transition between the bank, NCSC, and regulatory bodies is abrupt, creating a disjointed flow.  
+
+**Character & UK voice authenticity**  
+Characters are professional and believable within the non-fiction context, but they lack the "spiky profile" or personal idiosyncrasies that could make them memorable. The UK voice feels generic: no regional dialects (e.g., West Midlands colloquialisms), and the dialogue is overly polished (e.g., "We’ve been warning about these risks for years" could be more colloquial: "We’ve been shouting about this for years"). The NCSC and FCA are accurately portrayed, but the absence of "real-world architecture trade-offs" (per the ghostwrite directive) makes the characters feel like case studies rather than lived experiences.  
+
+**Specific line/scene suggestions**  
+- **Dialogue authenticity**: Replace "We’ve been warning about these risks for years" with a more visceral line, e.g., "We’ve been screaming into a void for years—this is what happens when no one listens."  
+- **Scene immersion**: Add sensory details to the bank’s operations center: "The fluorescent lights buzzed overhead, casting a sterile glow on the hunched figures of analysts, their faces lit by the cold blue of their screens."  
+- **Character depth**: Give Dr. Thompson a physical reaction to her frustration, e.g., "Her knuckles whitened as she gripped the table, the silence between her words heavier than the weight of the laptops."  
+- **Continuity**: Link the NCSC scene to the bank’s crisis with a sentence like, "As the bank’s executives grappled with their own failures, Alan Foster’s team at the NCSC was racing to map the attack’s origins—both in code and in human oversight."  
+
+**Score: 7.5/10**
+<!-- /CHAPTER:01-inside-the-late-2026-ai-security-crisis -->
