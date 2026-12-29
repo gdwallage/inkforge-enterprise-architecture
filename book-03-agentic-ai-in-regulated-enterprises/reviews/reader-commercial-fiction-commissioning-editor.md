@@ -12,17 +12,19 @@ chapter_scores:
   01-inside-the-late-2026-ai-security-crisis: 8.2
   02-why-slideware-fails-bank-security-reviews-the-90: 7.8
   03-the-frontier-deployment-engine-air-gapped-custod: 7.5
+  04-mapping-agentic-architectures-to-iso-iec-42001-2: 7.5
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
 - 02-why-slideware-fails-bank-security-reviews-the-90
 - 03-the-frontier-deployment-engine-air-gapped-custod
-updated_at: '2026-12-29T03:10:10.816843+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/03-the-frontier-deployment-engine-air-gapped-custod.md
+- 04-mapping-agentic-architectures-to-iso-iec-42001-2
+updated_at: '2026-12-29T03:12:56.692726+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/04-mapping-agentic-architectures-to-iso-iec-42001-2.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Overall Book Score:** **7.8 / 10** (3 chapter(s) reviewed)
+**Overall Book Score:** **7.8 / 10** (4 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -101,3 +103,32 @@ The chapter’s clear problem-solution structure (air-gapped AI deployment in re
 
 **Score: 7.5/10**
 <!-- /CHAPTER:03-the-frontier-deployment-engine-air-gapped-custod -->
+
+<!-- CHAPTER:04-mapping-agentic-architectures-to-iso-iec-42001-2 -->
+### Mapping Agentic Architectures to ISO/IEC 42001 & 27001 (`04-mapping-agentic-architectures-to-iso-iec-42001-2`)
+*Score:* **7.5/10** · *Updated:* 2026-12-29 03:12 UTC
+
+**What hooked you:**  
+The chapter’s **practical focus on compliance** in regulated sectors (UK government/financial services) immediately resonates with the target audience (CIOs, CTOs). The **case study** (National Treasury’s AI initiative) offers a concrete example of standards in action, which is a rare and valuable hook in non-fiction. The **structured approach** to mapping ISO/IEC 42001/27001 aligns with the series’ “actionable playbooks” directive, making it feel useful rather than abstract.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Pacing:** The chapter is **dense with technical detail** but lacks narrative flow. The transition from “Understanding ISO/IEC Standards” to “Implementation Steps” feels abrupt—no bridge between theory and practice.  
+- **Tension:** As non-fiction, tension is not expected, but the **monotony of bullet points** (e.g., “Key Components” list) risks alienating readers. The case study is underdeveloped: it mentions “rigorous data protection measures” but **fails to explain *how* they were implemented** or *what challenges* arose.  
+- **AI-like phrasing:** Phrases like “ensuring that all data used by the agentic AI remains protected according to the organization’s policies” feel overly formal and lack the **concise, punchy tone** the series’ ghostwrite directive mandates.  
+
+**Character & UK voice authenticity:**  
+- **Characters:** None—this is non-fiction, so not applicable.  
+- **UK voice:** The language is **formal, professional, and UK-centric** (e.g., “regulated financial services sectors,” “UK central government”), which aligns with the target audience. However, the **absence of regional dialects or colloquialisms** (e.g., West Midlands terms) is expected given the audience, though a brief nod to UK-specific challenges (e.g., “post-Brexit regulatory shifts”) might deepen authenticity.  
+
+**Specific line/scene suggestions:**  
+1. **Case study expansion:** Replace the vague “rigorous data protection measures” with a **specific example** (e.g., “The Treasury used AES-256 encryption to secure data during the 2023 tax reform, reducing breach risks by 40%”).  
+2. **Transition smoothing:** Add a sentence linking “Data Protection” to “Transparency and Explainability” (e.g., “Once data is secured, the next challenge is ensuring stakeholders understand how AI decisions are made”).  
+3. **Tone adjustment:** Replace “Implementing stringent security controls is essential” with a more punchy line like “Lock down your systems—ISO/IEC 27001 isn’t just a checkbox; it’s your first line of defense.”  
+
+**Score: 7.5/10**  
+
+---  
+**Additional notes (outside the five channels):**  
+- The chapter **excellently meets the series’ ghostwrite directive** to avoid jargon, but could benefit from more **active verbs** (e.g., “organizations *must* implement” → “organizations *should* *start* by implementing”).  
+- The **lack of questions or prompts** for the reader (e.g., “What’s your biggest compliance hurdle?”) misses an opportunity to engage the audience.
+<!-- /CHAPTER:04-mapping-agentic-architectures-to-iso-iec-42001-2 -->
