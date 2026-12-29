@@ -11,16 +11,18 @@ score: 7.5
 chapter_scores:
   01-inside-the-late-2026-ai-security-crisis: 7.5
   02-why-slideware-fails-bank-security-reviews-the-90: 7.5
+  03-the-frontier-deployment-engine-air-gapped-custod: 7.5
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
 - 02-why-slideware-fails-bank-security-reviews-the-90
-updated_at: '2026-12-29T03:06:36.578808+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/02-why-slideware-fails-bank-security-reviews-the-90.md
+- 03-the-frontier-deployment-engine-air-gapped-custod
+updated_at: '2026-12-29T03:09:17.611907+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/03-the-frontier-deployment-engine-air-gapped-custod.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Overall Book Score:** **7.5 / 10** (2 chapter(s) reviewed)
+**Overall Book Score:** **7.5 / 10** (3 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -66,3 +68,27 @@ While there are no traditional characters, the portrayal of “stern-faced profe
 
 **Score: 7.5/10**
 <!-- /CHAPTER:02-why-slideware-fails-bank-security-reviews-the-90 -->
+
+<!-- CHAPTER:03-the-frontier-deployment-engine-air-gapped-custod -->
+### The Frontier Deployment Engine: Air-Gapped Custody & Inspectable Hardware (`03-the-frontier-deployment-engine-air-gapped-custod`)
+*Score:* **7.5/10** · *Updated:* 2026-12-29 03:09 UTC
+
+**What hooked you:**  
+The chapter opens with a clear, relevant problem (air-gapped AI in regulated industries) and positions the Frontier Deployment Engine as a compelling solution. The case study with the UK bank adds practical grounding, and the technical depth (e.g., cryptographic anchors, tamper-evident logs) feels authoritative. The structure is logical, making complex concepts digestible.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Pacing lags in dense sections**: Paragraphs on "Implementation Details" and "Design Principles" are overly technical and repetitive. For example, the list of design principles could be tightened (e.g., "Modular Components" and "Hardware Independence" overlap in intent).  
+- **Lack of narrative momentum**: The absence of a story arc or rhetorical questions (e.g., "What happens if a bank fails to comply?") makes the prose feel like a dry report rather than an engaging argument.  
+- **AI-like phrasing**: Phrases like "This transparency addresses concerns around trust and accountability" lack the punch of a human writer’s voice.  
+
+**Character & UK voice authenticity:**  
+- **No characters**: As non-fiction, this is irrelevant, but the "West Midlands UK" focus is underutilized. The case study could name-drop a specific bank (e.g., "Lloyds Banking Group" or "Barclays") to ground the example in regional context.  
+- **Voice**: The tone is professional but could adopt a more conversational edge for the target audience (e.g., "Let’s break down how this works" instead of "The implementation involves several stages").  
+
+**Specific line/scene suggestions:**  
+1. **Case Study**: Add a hypothetical quote from a UK bank CTO: *"With the Frontier Engine, we’ve slashed audit time by 40%—and kept our regulators happy."* This humanizes the solution.  
+2. **Implementation Details**: Merge "Preparation Phase" and "Installation" into a single section, emphasizing urgency (e.g., *"Time is of the essence: delays here could cost millions in compliance fines"*).  
+3. **Tension**: Highlight risks explicitly: *"Failure to air-gap could expose a bank’s entire customer base to cyberattacks—yet another reason why the Frontier Engine is non-negotiable."*  
+
+**Score: 7.5/10**
+<!-- /CHAPTER:03-the-frontier-deployment-engine-air-gapped-custod -->
