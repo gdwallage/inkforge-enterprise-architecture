@@ -7,18 +7,20 @@ persona: UK West Midlands Authenticity Beta Reader
 title: UK West Midlands Authenticity Beta Reader — Agentic AI Inside Regulated Enterprises
 book_id: book-03-agentic-ai-in-regulated-enterprises
 status: open
-score: 7.5
+score: 8.0
 chapter_scores:
   01-inside-the-late-2026-ai-security-crisis: 7.5
+  02-why-slideware-fails-bank-security-reviews-the-90: 8.5
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
-updated_at: '2026-12-29T03:04:28.339682+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/01-inside-the-late-2026-ai-security-crisis.md
+- 02-why-slideware-fails-bank-security-reviews-the-90
+updated_at: '2026-12-29T03:07:14.567753+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/02-why-slideware-fails-bank-security-reviews-the-90.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Overall Book Score:** **7.5 / 10** (1 chapter(s) reviewed)
+**Overall Book Score:** **8.0 / 10** (2 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -45,3 +47,27 @@ The opening’s atmospheric tension ("autumn of 2026 dawned grey over London") a
 
 **Score: 7.5/10**
 <!-- /CHAPTER:01-inside-the-late-2026-ai-security-crisis -->
+
+<!-- CHAPTER:02-why-slideware-fails-bank-security-reviews-the-90 -->
+### Why Slideware Fails Bank Security Reviews (The 900-Question Gauntlet) (`02-why-slideware-fails-bank-security-reviews-the-90`)
+*Score:* **8.5/10** · *Updated:* 2026-12-29 03:07 UTC
+
+**What hooked you:**  
+The chapter opens with a vivid, relatable metaphor ("staring down a firing squad") that immediately establishes the high-stakes environment of bank security reviews. The term "900-question gauntlet" is compelling and sets up a clear narrative of challenge and consequence. The structure is logical, breaking down pitfalls into digestible sections with actionable solutions, which aligns well with the target audience’s need for practical guidance. The use of terms like "quicksand" and "house on quicksand" effectively conveys the fragility of poorly prepared pitches.
+
+**Where tension dipped or felt artificial/AI-written:**  
+- The tone occasionally veers into overly academic or corporate jargon (e.g., "agentic AI security ISO 42001 ISO 27001 regulated banking"), which feels less engaging than the earlier, more visceral metaphors.  
+- The lack of concrete examples from real-world scenarios (e.g., no named institutions or anonymized case studies) reduces the urgency. While the chapter mentions "successful implementations," these are abstract and could benefit from more specificity.  
+- The transition from problem to solution is abrupt. The section on "Detailed Data Management Strategies" feels like a checklist rather than a narrative progression, which might disengage readers looking for deeper insight.
+
+**Character & UK voice authenticity:**  
+- There are no characters in this non-fiction chapter, but the voice is authoritative and professional, fitting the target audience (CIOs, CTOs, etc.).  
+- The UK-centric context is clear (references to UK Central Government, regulated financial services), but the West Midlands regional dialect or cultural specificity is absent. Since the content is about national-level processes, this is not a flaw, but the user’s focus on West Midlands authenticity may not be directly applicable here.  
+
+**Specific line/scene suggestions:**  
+- **Line:** "It’s like being grilled by a team of seasoned interrogators" → Consider replacing "interrogators" with "cross-examiners" or "investigators" to avoid a slightly adversarial tone that might alienate vendors.  
+- **Scene:** The section on "Transparent Decision-Making Processes" could include a brief analogy (e.g., "like a courtroom where every step of the verdict is visible to the jury") to make abstract concepts more tangible.  
+- **Example:** Add a fictionalized, anonymized case study (e.g., "A major UK bank rejected a vendor’s proposal after failing to demonstrate real-time logging, leading to a 6-month delay in deployment") to ground the advice in relatable stakes.  
+
+**Score: 8.5/10**
+<!-- /CHAPTER:02-why-slideware-fails-bank-security-reviews-the-90 -->
