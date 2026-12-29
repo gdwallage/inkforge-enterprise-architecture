@@ -7,26 +7,28 @@ persona: Commercial Fiction Commissioning Editor
 title: Commercial Fiction Commissioning Editor — Agentic AI Inside Regulated Enterprises
 book_id: book-03-agentic-ai-in-regulated-enterprises
 status: open
-score: 7.7
+score: 7.5
 chapter_scores:
   01-inside-the-late-2026-ai-security-crisis: 8.2
   02-why-slideware-fails-bank-security-reviews-the-90: 7.8
   03-the-frontier-deployment-engine-air-gapped-custod: 7.5
   04-mapping-agentic-architectures-to-iso-iec-42001-2: 7.5
   05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu: 7.5
+  06-ai-work-measuring-real-adoption-spend-and-readin: 6.5
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
 - 02-why-slideware-fails-bank-security-reviews-the-90
 - 03-the-frontier-deployment-engine-air-gapped-custod
 - 04-mapping-agentic-architectures-to-iso-iec-42001-2
 - 05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu
-updated_at: '2026-12-29T03:15:39.876406+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu.md
+- 06-ai-work-measuring-real-adoption-spend-and-readin
+updated_at: '2026-12-29T03:18:44.061724+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/06-ai-work-measuring-real-adoption-spend-and-readin.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Overall Book Score:** **7.7 / 10** (5 chapter(s) reviewed)
+**Overall Book Score:** **7.5 / 10** (6 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -171,3 +173,32 @@ The chapter's **technical depth** and **practical focus** on compliance challeng
 
 **Score: 7.5/10**
 <!-- /CHAPTER:05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu -->
+
+<!-- CHAPTER:06-ai-work-measuring-real-adoption-spend-and-readin -->
+### AI@Work: Measuring Real Adoption, Spend, and Readiness (`06-ai-work-measuring-real-adoption-spend-and-readin`)
+*Score:* **6.5/10** · *Updated:* 2026-12-29 03:18 UTC
+
+**What hooked you:**  
+The chapter’s practical focus on real-world AI implementation in regulated sectors (e.g., HMRC’s fraud detection, HSBC’s customer service) provides immediate relevance for professionals in enterprise architecture and governance. The case studies are compelling, offering concrete examples of ROI and risk management in action. The structure—moving from abstract metrics to actionable frameworks—is logical and engaging for a target audience of CIOs and transformation leaders.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Pacing:** The chapter is dense with technical jargon (e.g., “agentic AI,” “NIST Cybersecurity Framework”) and lacks narrative flow. The absence of storytelling or human-centric examples makes the content feel like a dry compliance report rather than a strategic guide.  
+- **Artificiality:** Phrases like “rigorous measurement mechanisms” and “continuous improvement loops” are repetitive and sound like boilerplate AI-generated text. The tone is overly formal, missing the conversational authority expected of a seasoned practitioner like Gary Wallage.  
+
+**Character & UK voice authenticity:**  
+- **Character believability:** Not applicable (non-fiction). However, the voice leans toward academic rigidity, which clashes with the “British executive nonfiction” language profile. A more assertive, anecdote-driven tone (e.g., referencing specific challenges faced by UK government teams) would align better with the target audience.  
+- **UK authenticity:** The case studies (HSBC, HMRC) are geographically relevant, but the chapter lacks regional specificity (e.g., West Midlands UK context) that could ground the content in local challenges or success stories.  
+
+**Specific line/scene suggestions:**  
+1. **Dense paragraphs:** Break up the section on “Defining Key Metrics” into bullet points or subheadings (e.g., “Adoption Rate: Why It Matters”). Example:  
+   > *“Adoption Rate: Measure the percentage of employees using AI tools. A high rate signals integration into daily workflows. Example: HSBC saw 90% staff adoption within six months.”*  
+2. **Tone adjustment:** Replace phrases like “rigorous measurement mechanisms” with more actionable language:  
+   > *“Track AI usage with tools that show real-time data—no more guesswork.”*  
+3. **Add UK-specific context:** Insert a brief anecdote about a West Midlands-based enterprise facing AI adoption hurdles, e.g., “A local council in Birmingham struggled with legacy systems until…”  
+
+**Score: 6.5/10**  
+
+---  
+**Notes for the author:**  
+The chapter’s strength lies in its practicality and alignment with the series’ professional audience. However, it risks alienating readers with its formal tone and lack of narrative engagement. To elevate the score, inject more human-centric storytelling, simplify jargon, and ground examples in UK-specific contexts (e.g., West Midlands case studies). The current version reads like a compliance checklist rather than a visionary guide—adjusting this will make the content more compelling for enterprise leaders.
+<!-- /CHAPTER:06-ai-work-measuring-real-adoption-spend-and-readin -->
