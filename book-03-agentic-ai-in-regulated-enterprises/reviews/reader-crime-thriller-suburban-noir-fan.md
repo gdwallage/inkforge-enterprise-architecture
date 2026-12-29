@@ -7,22 +7,24 @@ persona: Crime Thriller & Suburban Noir Fan
 title: Crime Thriller & Suburban Noir Fan — Agentic AI Inside Regulated Enterprises
 book_id: book-03-agentic-ai-in-regulated-enterprises
 status: open
-score: 7.6
+score: 7.8
 chapter_scores:
   01-inside-the-late-2026-ai-security-crisis: 8.2
   02-why-slideware-fails-bank-security-reviews-the-90: 8.2
   03-the-frontier-deployment-engine-air-gapped-custod: 6.5
+  04-mapping-agentic-architectures-to-iso-iec-42001-2: 8.5
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
 - 02-why-slideware-fails-bank-security-reviews-the-90
 - 03-the-frontier-deployment-engine-air-gapped-custod
-updated_at: '2026-12-29T03:08:21.624971+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/03-the-frontier-deployment-engine-air-gapped-custod.md
+- 04-mapping-agentic-architectures-to-iso-iec-42001-2
+updated_at: '2026-12-29T03:10:38.690495+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/04-mapping-agentic-architectures-to-iso-iec-42001-2.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Overall Book Score:** **7.6 / 10** (3 chapter(s) reviewed)
+**Overall Book Score:** **7.8 / 10** (4 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -99,3 +101,25 @@ The chapter’s technical depth and clarity in explaining the Frontier Deploymen
 **Score: 6.5/10**  
 *Note: This feedback assumes the chapter was evaluated as non-fiction. For crime/noir, the score would be 1.5/10 due to genre mismatch.*
 <!-- /CHAPTER:03-the-frontier-deployment-engine-air-gapped-custod -->
+
+<!-- CHAPTER:04-mapping-agentic-architectures-to-iso-iec-42001-2 -->
+### Mapping Agentic Architectures to ISO/IEC 42001 & 27001 (`04-mapping-agentic-architectures-to-iso-iec-42001-2`)
+*Score:* **8.5/10** · *Updated:* 2026-12-29 03:10 UTC
+
+**What hooked you:**  
+The chapter’s clear structure and practical focus on compliance in regulated sectors (e.g., UK central government, financial services) immediately resonated with the target audience of enterprise architects and CIOs. The case study on the National Treasury’s AI initiative provided a concrete example of how standards like ISO/IEC 42001 and 27001 can be applied, which is both informative and actionable. The use of bullet points and numbered lists (e.g., "Implementation Steps") made the content digestible, even for dense technical material.
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Pacing:** The chapter is dense with technical detail, which is appropriate for its non-fiction purpose, but the lack of narrative flow or real-world anecdotes (beyond the case study) risks alienating readers unfamiliar with the subject. For example, the section on "Transparency and Explainability" could benefit from a relatable analogy (e.g., comparing model interpretability to a "black box" in a financial audit).  
+- **Continuity friction:** The transition from abstract standards (ISO/IEC 42001/27001) to implementation steps feels abrupt. A bridge paragraph linking the theoretical framework to practical application would improve flow.  
+
+**Character & UK voice authenticity:**  
+- **Irrelevant:** The chapter is non-fiction and does not feature characters or dialogue, so this criterion does not apply. However, the language is professional and aligns with the "British executive non-fiction" tone specified in the series bible.  
+
+**Specific line/scene suggestions:**  
+1. **"Transparency and Explainability" section:** Add a line like, *"Imagine a bank’s AI system denying a loan application—without transparency, customers and regulators would be left in the dark, much like a black box in a financial audit."* This makes the concept relatable.  
+2. **"Implementation Steps" section:** Merge Step 1 ("Audit Current Practices") with Step 2 ("Develop Training Programs") into a single paragraph, emphasizing that audits inform training needs. This avoids redundancy and improves continuity.  
+3. **Case study:** Expand the National Treasury example by mentioning a specific outcome (e.g., "reduced fraud detection time by 30%") to highlight tangible benefits of compliance.  
+
+**Score: 8.5/10**
+<!-- /CHAPTER:04-mapping-agentic-architectures-to-iso-iec-42001-2 -->
