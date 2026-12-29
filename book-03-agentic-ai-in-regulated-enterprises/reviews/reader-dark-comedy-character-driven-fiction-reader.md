@@ -13,17 +13,19 @@ chapter_scores:
   01-inside-the-late-2026-ai-security-crisis: 7.5
   02-why-slideware-fails-bank-security-reviews-the-90: 7.5
   03-the-frontier-deployment-engine-air-gapped-custod: 6.5
+  04-mapping-agentic-architectures-to-iso-iec-42001-2: 7.5
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
 - 02-why-slideware-fails-bank-security-reviews-the-90
 - 03-the-frontier-deployment-engine-air-gapped-custod
-updated_at: '2026-12-29T03:08:46.806826+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/03-the-frontier-deployment-engine-air-gapped-custod.md
+- 04-mapping-agentic-architectures-to-iso-iec-42001-2
+updated_at: '2026-12-29T03:11:06.089566+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/04-mapping-agentic-architectures-to-iso-iec-42001-2.md
 ---
 
 # Reader Review: Dark Comedy & Character-Driven Fiction Reader
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Overall Book Score:** **7.2 / 10** (3 chapter(s) reviewed)
+**Overall Book Score:** **7.2 / 10** (4 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -96,3 +98,29 @@ The chapter’s opening problem statement—air-gapped systems in regulated indu
 
 **Score: 6.5/10**
 <!-- /CHAPTER:03-the-frontier-deployment-engine-air-gapped-custod -->
+
+<!-- CHAPTER:04-mapping-agentic-architectures-to-iso-iec-42001-2 -->
+### Mapping Agentic Architectures to ISO/IEC 42001 & 27001 (`04-mapping-agentic-architectures-to-iso-iec-42001-2`)
+*Score:* **7.5/10** · *Updated:* 2026-12-29 03:11 UTC
+
+**What hooked you:**  
+The chapter’s technical depth and practical relevance to regulated industries (e.g., UK central government, financial services) immediately establish authority. The case study of the National Treasury’s AI initiative offers a concrete example of standards in action, which grounds the content in real-world application. The structured approach to aligning agentic AI with ISO/IEC 42001 and 27001 is clear and methodical, appealing to professionals seeking actionable compliance strategies.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+The chapter lacks narrative tension or emotional engagement, as expected for non-fiction. However, the prose occasionally feels overly formulaic (e.g., “Implementing stringent security controls is essential. According to ISO/IEC 27001…”), which risks sounding like a generated list of compliance steps rather than a lived professional experience. The absence of character-driven examples (e.g., a CIO navigating a compliance audit) weakens the connection to the reader’s potential challenges.  
+
+**Character & UK voice authenticity:**  
+No characters are present, as this is non-fiction. The UK voice is professional and precise, aligning with the target audience (CIOs, CTOs). However, the tone is slightly academic; injecting a more conversational tone (e.g., “Let’s break down how ISO/IEC 42001 applies to your day-to-day”) might make the content more relatable to practitioners.  
+
+**Specific line/scene suggestions:**  
+- **Line:** “Implementing stringent security controls is essential. According to ISO/IEC 27001…”  
+  **Suggestion:** Replace with a more active voice: “ISO/IEC 27001 demands that we treat security controls as non-negotiable—think of them as the skeleton of your AI’s compliance framework.”  
+- **Line:** “Maintaining accountability and traceability requires meticulous documentation practices.”  
+  **Suggestion:** Add a real-world analogy: “Imagine your AI system as a courtroom—every decision needs a witness (logs), a judge (governance board), and a public record (traceability).”  
+- **Case Study:** Expand the National Treasury example by naming a specific department or challenge (e.g., “The Treasury’s Fraud Division used ISO/IEC 42001 to audit AI-driven tax fraud detection tools, reducing false positives by 30%”).  
+
+**Score: 7.5/10**  
+
+**Additional Notes:**  
+The chapter excels in technical accuracy and structure but lacks the narrative hooks or relatable scenarios that would engage a broader audience. For a non-fiction target, this is acceptable, but adding human-centric analogies or brief case studies with named departments/roles could elevate its impact.
+<!-- /CHAPTER:04-mapping-agentic-architectures-to-iso-iec-42001-2 -->
