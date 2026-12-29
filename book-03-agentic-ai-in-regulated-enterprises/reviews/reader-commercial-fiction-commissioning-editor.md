@@ -7,20 +7,22 @@ persona: Commercial Fiction Commissioning Editor
 title: Commercial Fiction Commissioning Editor — Agentic AI Inside Regulated Enterprises
 book_id: book-03-agentic-ai-in-regulated-enterprises
 status: open
-score: 8.0
+score: 7.8
 chapter_scores:
   01-inside-the-late-2026-ai-security-crisis: 8.2
   02-why-slideware-fails-bank-security-reviews-the-90: 7.8
+  03-the-frontier-deployment-engine-air-gapped-custod: 7.5
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
 - 02-why-slideware-fails-bank-security-reviews-the-90
-updated_at: '2026-12-29T03:07:54.259144+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/02-why-slideware-fails-bank-security-reviews-the-90.md
+- 03-the-frontier-deployment-engine-air-gapped-custod
+updated_at: '2026-12-29T03:10:10.816843+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/03-the-frontier-deployment-engine-air-gapped-custod.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Overall Book Score:** **8.0 / 10** (2 chapter(s) reviewed)
+**Overall Book Score:** **7.8 / 10** (3 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -76,3 +78,26 @@ The opening hook—“the dreaded 900-question gauntlet”—immediately establi
 
 **Score: 7.8/10**
 <!-- /CHAPTER:02-why-slideware-fails-bank-security-reviews-the-90 -->
+
+<!-- CHAPTER:03-the-frontier-deployment-engine-air-gapped-custod -->
+### The Frontier Deployment Engine: Air-Gapped Custody & Inspectable Hardware (`03-the-frontier-deployment-engine-air-gapped-custod`)
+*Score:* **7.5/10** · *Updated:* 2026-12-29 03:10 UTC
+
+**What hooked you:**  
+The chapter’s clear problem-solution structure (air-gapped AI deployment in regulated sectors) immediately establishes relevance for the target audience (enterprise architects, CIOs). The "Case Study" section effectively grounds the technical framework in a real-world example, offering tangible value. The use of terms like "cryptographic anchors" and "inspectable hardware" feels purposeful, aligning with the series’ focus on actionable governance patterns.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Lack of narrative tension:** The prose is purely expository, with no conflict, stakes, or human-centric challenges (e.g., no mention of resistance from stakeholders, implementation hurdles, or ethical dilemmas). While this is expected in non-fiction, the absence of a "problem-solution" story arc (even within the case study) risks feeling like a technical spec sheet.  
+- **Overly dense paragraphs:** Sections like "Design Principles" and "Implementation Details" are packed with jargon-heavy lists. For example, "Cryptographic Anchors" is explained in a single sentence without illustrating why this matters to a reader. The prose never slows to let the audience *feel* the significance of these concepts.  
+
+**Character & UK voice authenticity:**  
+- **No characters:** As a non-fiction chapter, this is irrelevant. However, if the series ever shifts to narrative case studies or interviews, the West Midlands UK voice would need to avoid overly formal phrasing (e.g., "rigorous validation processes" could be softened to "thorough checks" for a more relatable tone).  
+
+**Specific line/scene suggestions:**  
+1. **"Modular Components":** Replace the dry list with a metaphor (e.g., "Like a Swiss Army knife for AI, each module can be swapped in or out without disrupting the whole system").  
+2. **Case Study:** Add a brief quote from the UK bank’s CTO (e.g., "This engine gave us the security we needed without slowing down our AI projects").  
+3. **"Continuous Monitoring":** Use a concrete example: "Imagine a tamper alert triggering during a routine audit, stopping a breach before it could even be noticed."  
+4. **Break up dense sections:** Use subheadings like "Why Air-Gapping Matters" or "The Human Side of Compliance" to introduce relatable angles.  
+
+**Score: 7.5/10**
+<!-- /CHAPTER:03-the-frontier-deployment-engine-air-gapped-custod -->
