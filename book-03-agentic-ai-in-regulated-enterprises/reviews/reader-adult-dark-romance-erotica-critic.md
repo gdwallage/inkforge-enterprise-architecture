@@ -15,6 +15,7 @@ chapter_scores:
   04-mapping-agentic-architectures-to-iso-iec-42001-2: 6.8
   05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu: 7.5
   06-ai-work-measuring-real-adoption-spend-and-readin: 7.5
+  07-building-an-ai-champions-network-pre-sales-accel: 7.8
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
 - 02-why-slideware-fails-bank-security-reviews-the-90
@@ -22,13 +23,14 @@ chapters_reviewed:
 - 04-mapping-agentic-architectures-to-iso-iec-42001-2
 - 05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu
 - 06-ai-work-measuring-real-adoption-spend-and-readin
-updated_at: '2026-12-29T03:17:34.379928+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/06-ai-work-measuring-real-adoption-spend-and-readin.md
+- 07-building-an-ai-champions-network-pre-sales-accel
+updated_at: '2026-12-29T03:20:54.213488+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/07-building-an-ai-champions-network-pre-sales-accel.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Overall Book Score:** **7.4 / 10** (6 chapter(s) reviewed)
+**Overall Book Score:** **7.4 / 10** (7 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -182,3 +184,27 @@ The chapter’s opening effectively sets up the stakes of AI implementation in r
 
 **Score: 7.5/10**
 <!-- /CHAPTER:06-ai-work-measuring-real-adoption-spend-and-readin -->
+
+<!-- CHAPTER:07-building-an-ai-champions-network-pre-sales-accel -->
+### Building an AI Champions Network & Pre-Sales Accelerator Lab (`07-building-an-ai-champions-network-pre-sales-accel`)
+*Score:* **7.8/10** · *Updated:* 2026-12-29 03:20 UTC
+
+**What hooked you:**  
+The chapter opens with a vivid, high-stakes scene in a central government department, effectively establishing the importance of the initiative. The structured breakdown of goals (education, advocacy, acceleration) and the Pre-Sales Accelerator Lab’s dual purpose provides clear, actionable value for readers. The technical depth (e.g., model interpretability, regulatory compliance) aligns with the target audience’s professional needs.
+
+**Where tension dipped or felt artificial:**  
+- **Pacing:** The middle sections (e.g., "Creating the AI Champions Network," "Setting Up the Pre-Sales Accelerator Lab") are dense with procedural details, which may feel slow for a non-fiction audience expecting practical takeaways. The absence of narrative tension (e.g., challenges in building the network, conflicts between stakeholders) reduces urgency.  
+- **Dialogue authenticity:** Dr. Thompson’s dialogue is professional but lacks regional West Midlands flavor. Phrases like “We need buy-in from key stakeholders” feel generic; adding colloquialisms (e.g., “We’ve got to get the buy-in from the big cheeses”) could ground her in the UK context.  
+- **Character believability:** Dr. Thompson is competent but underdeveloped. A brief mention of her personal stake in the initiative (e.g., “Having seen AI fail in a previous project, she’s determined to avoid repeating mistakes”) would humanize her.  
+
+**Character & UK voice authenticity:**  
+- The West Midlands dialect is absent. Technical jargon is appropriate, but the voice could benefit from subtle regional markers (e.g., “lads,” “chaps,” or contractions like “we’re” instead of “we are”).  
+- The AI champions’ diversity (IT, legal, compliance) is well-structured, but their individual voices are monolithic. A short quote from a finance department representative using local slang (“We’re all in this together, mate”) would add authenticity.  
+
+**Specific line/scene suggestions:**  
+1. **Dialogue tweak:** Replace “By establishing a network of champions who understand both the capabilities and limitations of agentic AI…” with “We’re not just ticking boxes—we’re building a team of folks who’ll fight for this tech *and* know when it’s not the right tool for the job.”  
+2. **Add tension:** Insert a brief conflict, e.g., “One champion from legal hesitated: ‘What if this AI opens a can of worms we can’t close?’ Dr. Thompson paused. ‘Then we’ll close it—*together*.’”  
+3. **Regional flavor:** In the finance department example, replace “predictive maintenance system” with “a nifty little tool to keep those boilers from blowing up—no more guesswork, eh?”  
+
+**Score: 7.8/10**
+<!-- /CHAPTER:07-building-an-ai-champions-network-pre-sales-accel -->
