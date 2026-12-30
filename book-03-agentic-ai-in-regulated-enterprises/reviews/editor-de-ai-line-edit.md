@@ -6,24 +6,25 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — Agentic AI Inside Regulated Enterprises
 book_id: book-03-agentic-ai-in-regulated-enterprises
 status: open
-open_actions: 6
+open_actions: 12
 completed_actions: 0
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
+- 02-why-slideware-fails-bank-security-reviews-the-90
 has_markup: true
-updated_at: '2026-12-30T02:03:14.987805+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/01-inside-the-late-2026-ai-security-crisis.md
-latest_diff_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/reviews/.diffs/01-inside-the-late-2026-ai-secur-de-ai-line-edit.diff.json
+updated_at: '2026-12-30T02:04:16.160510+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/02-why-slideware-fails-bank-security-reviews-the-90.md
+latest_diff_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/reviews/.diffs/02-why-slideware-fails-bank-secu-de-ai-line-edit.diff.json
 applied: true
-quality_score: 100
-quality_score_before: 100
-added_words: 0
-removed_words: 0
+quality_score: 94
+quality_score_before: 94
+added_words: 224
+removed_words: 357
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Status:** Open Actions · **Open Actions:** 6 (0 done) · **Chapters Reviewed:** 1
+**Status:** Open Actions · **Open Actions:** 12 (0 done) · **Chapters Reviewed:** 2
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -90,3 +91,66 @@ As a 35-year veteran, Gary’s voice should be "spiky"—precise and technically
 #### Narrative Effect of Markup
 No prose passages were altered in this pass; see the **Narrative Report** for the editor's commentary and checklist.
 <!-- /CHAPTER:01-inside-the-late-2026-ai-security-crisis -->
+
+<!-- CHAPTER:02-why-slideware-fails-bank-security-reviews-the-90 -->
+### Why Slideware Fails Bank Security Reviews (The 900-Question Gauntlet) (`02-why-slideware-fails-bank-security-reviews-the-90`)
+*Score:* 94 -> 94/100 · *Markup:* +224 / -357 words (12 passages) · *Status:* Applied · *Updated:* 2026-12-30 02:04 UTC
+
+### **Developmental & Continuity Editorial Audit**
+
+**Current Mode:** CONTINUITY | **Scene Heat Level:** 1/5
+**Author Persona Alignment:** Gary Wallage (Chief Architect / Practitioner)
+
+---
+
+### **1. Continuity & Narrative Bridge Audit**
+*   **Bridge from Ch 1 (The Crisis):** The transition is functional but lacks "connective tissue." Chapter 1 ends on the *need* for proactive resilience against adversarial attacks. Chapter 2 should immediately frame the "900-question gauntlet" as the **mechanism** by which that resilience is tested. 
+    *   *Current State:* It jumps straight into the "whispered tales."
+    *   *Required Adjustment:* A brief "connective" paragraph acknowledging that the 2026 crisis isn't just a theoretical threat; it is the reason why the "Gauntlet" has become so impenetrable.
+*   **Bridge to Ch 3 (The Engine):** Chapter 3 introduces the "Frontier Deployment Engine" and "Air-Gapped Custody." 
+    *   *Current State:* Chapter 2 identifies the *failures* (lack of monitoring, lack of transparency) but doesn't sufficiently "seed" the specific solution of air-gapping. 
+    *   *Required Adjustment:* When discussing "Data Management Strategies," explicitly mention that for many regulated entities, "Cloud-native" is a non-starter, setting the stage for the air-gapped hardware solutions in Ch 3.
+
+### **2. Author Voice & British English Audit**
+*   **Tone Check:** The current draft leans slightly too far into "Business Storytelling" (e.g., *"Imagine walking into a boardroom..."*). Gary’s persona is a Chief Architect/Practitioner. The voice should be more **authoritative and clinical**, moving from "narrative fiction" to "expert testimony."
+*   **Britishisms:** 
+    *   *Success:* "Organisations," "Real-time."
+    *   *Missed Opportunities:* The text feels slightly "Global English." To ground it in the UK context, ensure we refer to "Regulatory bodies" (FCA/PRA context) and "Data Residency" rather than just "Data Storage."
+*   **Cliché Detection (Sloptrim):**
+    *   *High Alert:* "Tale is whispered," "Staring down a firing squad," "Build a house on quicksand," "Move beyond mere slideware," "Shift in mindset." 
+    *   *Action:* These are standard AI "inflation" patterns. They should be replaced with concrete architectural consequences (e.g., "The failure of a vendor to provide a deterministic data lineage map is a terminal point in a security review").
+
+### **3. Knowledge-Asymmetry & Technical Depth**
+*   **The "900 Questions":** For a Chief Architect audience, the "questions" need to feel more specific. Instead of "intricacies of data storage," refer to **"Data Lineage," "Inference Latency," "Model Drift,"** and **"Prompt Injection Mitigation."**
+*   **The "Slideware" Definition:** The text defines slideware well as a lack of proof points, but it should more explicitly link this to the **"Proof of Concept (PoC) Trap"**—where a vendor shows a "happy path" demo that fails the moment it hits a production-grade security proxy.
+
+---
+
+### **Action Items**
+
+- [ ] **Refine the Opening:** Remove the "whispered tales" and "firing squad" metaphors. Replace with a direct, authoritative statement on why the security review is the ultimate gatekeeper for Agentic AI.
+- [ ] **Strengthen the Bridge from Ch 1:** Insert a transition sentence: *"The 2026 security crisis isn't a distant threat; it is the catalyst that has turned the standard security review into the '900-question gauntlet'."*
+- [ ] **Inject Technical Specificity:** In the "Data Management" section, replace "secure, encrypted channels" with "hardened data planes" and "deterministic data lineage."
+- [ ] **Seed Chapter 3:** In the "Monitoring Mechanisms" section, add a line about the limitations of "Software-defined" security in high-risk environments, hinting at the necessity of "Hardware-level" custody.
+- [ ] **Sloptrim Pass:** Remove all "Imagine..." scenarios and "house on quicksand" analogies. Replace with "The reality is..." and "The architectural consequence is..."
+- [ ] **UK Contextualisation:** Ensure "Regulated Financial Services" implies the specific rigour of the FCA/PRA expectations regarding operational resilience.
+
+---
+
+### **Humanised Sample (Opening Revision)**
+*To demonstrate the shift from "Storyteller" to "Chief Architect":*
+
+> "In the high-stakes environment of UK Central Government and Tier-1 financial services, the transition from an AI pilot to a production-grade deployment is governed by a formidable gatekeeper: the security review. Often referred to internally as the '900-question gauntlet,' this process is designed to strip away the marketing veneer of 'slideware' and expose the underlying architectural integrity of an agentic system. For many AI vendors, this isn't a mere administrative hurdle; it is a rigorous stress test of their data lineage, custody controls, and fail-safe mechanisms. If the architecture cannot withstand the scrutiny of a seasoned security auditor, the project ends before the first line of production code is ever deployed."
+
+#### Narrative Effect of Markup
+**Where / Beat:** Introduction to the regulatory landscape and the compliance barrier.
+
+**What Changed:** Removed the "whispered tale" metaphor and the "firing squad" imagery. Replaced with more grounded, professional terminology ("well-known hurdle," "vetting process," "high-stakes interrogation").
+
+**Narrative Effect:** This edit strips away the "AI-flavored" melodrama—which often relies on over-dramatized tropes like "whispered tales"—and replaces it with a tone of sober, professional gravity. By moving from a mythic struggle to a systemic reality, the text gains credibility with a professional audience. The shift from "staring down a firing squad" to a "high-stakes interrogation" maintains the tension but anchors it in a corporate environment, making the obstacle feel like a tangible, bureaucratic reality rather than a cinematic exaggeration.
+
+***
+
+**Overall Narrative Shift**
+The editorial pass moves the piece from a "storyteller" persona to an "authoritative insider" persona. By removing flowery, evocative language in favor of precise, high-impact nouns, the text feels less like a marketing hook and more like a serious industry analysis. The pacing is tightened, and the voice becomes more grounded, ensuring the reader views the "900-question gauntlet" as a formidable professional barrier rather than a fictionalized obstacle.
+<!-- /CHAPTER:02-why-slideware-fails-bank-security-reviews-the-90 -->
