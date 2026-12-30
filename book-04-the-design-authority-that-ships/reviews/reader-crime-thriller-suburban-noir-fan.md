@@ -10,15 +10,17 @@ status: open
 score: 7.5
 chapter_scores:
   01-why-engineers-hate-governance-and-when-they-re-r: 7.5
+  02-chartering-an-enterprise-architecture-board-with: 7.5
 chapters_reviewed:
 - 01-why-engineers-hate-governance-and-when-they-re-r
-updated_at: '2026-12-30T03:01:03.637559+00:00'
-chapter_path: enterprise-architecture/book-04-the-design-authority-that-ships/chapters/01-why-engineers-hate-governance-and-when-they-re-r.md
+- 02-chartering-an-enterprise-architecture-board-with
+updated_at: '2026-12-30T03:03:17.584878+00:00'
+chapter_path: enterprise-architecture/book-04-the-design-authority-that-ships/chapters/02-chartering-an-enterprise-architecture-board-with.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** The Design Authority That Actually Ships (`book-04-the-design-authority-that-ships`)
-**Overall Book Score:** **7.5 / 10** (1 chapter(s) reviewed)
+**Overall Book Score:** **7.5 / 10** (2 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -48,3 +50,24 @@ The chapter’s premise—exploring the tension between engineering agility and 
 
 **Score: 7.5/10**
 <!-- /CHAPTER:01-why-engineers-hate-governance-and-when-they-re-r -->
+
+<!-- CHAPTER:02-chartering-an-enterprise-architecture-board-with -->
+### Chartering an Enterprise Architecture Board with Real Teeth (`02-chartering-an-enterprise-architecture-board-with`)
+*Score:* **7.5/10** · *Updated:* 2026-12-30 03:03 UTC
+
+**What hooked you:**  
+The chapter opens with a strong, relatable problem ("misconception of EA Boards as bureaucratic oversight") that immediately resonates with professionals in the field. The mention of UKRI, Defra, and UK SBS adds credibility and specificity, anchoring the advice in real-world contexts. The structure is logical and methodical, making it easy to follow, which is a key hook for a non-fiction guide. The use of bullet points and clear headings (e.g., "Visionary Leadership," "Clear Purpose") creates a sense of progress and accomplishment as the reader moves through the content.
+
+**Where tension dipped or felt artificial/AI-written:**  
+The chapter lacks tension in the traditional sense, as it’s non-fiction, but the pacing could feel monotonous in parts. Sections like "Composition and Diversity" and "Streamlined Decision-Making Processes" are dense with information and could benefit from more engaging examples or anecdotes. The paragraph on ADRs references a "later chapter" without elaborating, which might feel abrupt or artificial to readers unfamiliar with the concept. Additionally, the tone is consistently authoritative but lacks the rhetorical flair that could make the advice feel more urgent or transformative.
+
+**Character & UK voice authenticity:**  
+Since this is non-fiction, "characters" are absent, but the personas (e.g., the "Chief Digital Officer") could be more vividly described. The UK voice is professional and clear, but it leans heavily on jargon ("stage-gated lifecycles," "architecture decision records") without sufficient context for readers outside the field. The West Midlands UK reference is minimal, and the content feels more aligned with central government or large corporations than regional specifics, which might limit its relatability to local professionals.
+
+**Specific line/scene suggestions:**  
+- **ADR Explanation:** Expand the mention of ADRs with a brief, concrete example (e.g., "At UKRI, an ADR was used to document the decision to adopt cloud-native tools, outlining trade-offs between cost and scalability"). This would make the concept more accessible.  
+- **Dialogue Authenticity:** Add a quote from a leader (e.g., "The EA Board wasn’t about slowing things down—it was about ensuring we didn’t build the wrong things" — Chief Digital Officer, UKRI) to humanize the process.  
+- **Case Study Detail:** Flesh out one of the organizations (e.g., "Defra’s EA Board faced resistance from procurement teams initially, but by involving them early, they reduced redundant spending by 15% within a year"). This would add specificity and tension.  
+
+**Score: 7.5/10**
+<!-- /CHAPTER:02-chartering-an-enterprise-architecture-board-with -->
