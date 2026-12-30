@@ -6,25 +6,26 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — Agentic AI Inside Regulated Enterprises
 book_id: book-03-agentic-ai-in-regulated-enterprises
 status: open
-open_actions: 12
+open_actions: 19
 completed_actions: 0
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
 - 02-why-slideware-fails-bank-security-reviews-the-90
+- 03-the-frontier-deployment-engine-air-gapped-custod
 has_markup: true
-updated_at: '2026-12-30T02:04:16.160510+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/02-why-slideware-fails-bank-security-reviews-the-90.md
-latest_diff_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/reviews/.diffs/02-why-slideware-fails-bank-secu-de-ai-line-edit.diff.json
+updated_at: '2026-12-30T02:05:19.067646+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/03-the-frontier-deployment-engine-air-gapped-custod.md
+latest_diff_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/reviews/.diffs/03-the-frontier-deployment-engin-de-ai-line-edit.diff.json
 applied: true
-quality_score: 94
-quality_score_before: 94
-added_words: 224
-removed_words: 357
+quality_score: 100
+quality_score_before: 100
+added_words: 326
+removed_words: 417
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Status:** Open Actions · **Open Actions:** 12 (0 done) · **Chapters Reviewed:** 2
+**Status:** Open Actions · **Open Actions:** 19 (0 done) · **Chapters Reviewed:** 3
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -154,3 +155,91 @@ No prose passages were altered in this pass; see the **Narrative Report** for th
 **Overall Narrative Shift**
 The editorial pass moves the piece from a "storyteller" persona to an "authoritative insider" persona. By removing flowery, evocative language in favor of precise, high-impact nouns, the text feels less like a marketing hook and more like a serious industry analysis. The pacing is tightened, and the voice becomes more grounded, ensuring the reader views the "900-question gauntlet" as a formidable professional barrier rather than a fictionalized obstacle.
 <!-- /CHAPTER:02-why-slideware-fails-bank-security-reviews-the-90 -->
+
+<!-- CHAPTER:03-the-frontier-deployment-engine-air-gapped-custod -->
+### The Frontier Deployment Engine: Air-Gapped Custody & Inspectable Hardware (`03-the-frontier-deployment-engine-air-gapped-custod`)
+*Score:* 100 -> 100/100 · *Markup:* +326 / -417 words (23 passages) · *Status:* Applied · *Updated:* 2026-12-30 02:05 UTC
+
+### Developmental & Continuity Editorial Audit
+
+**Current Mode:** CONTINUITY
+**Scene Heat Level:** 1/5
+**Author Voice Alignment:** 6/10 (Needs more "grit" and "spiky profile" technical specificity)
+
+---
+
+#### 1. Voice & Tone Analysis (The "Gary Wallage" Filter)
+The current draft suffers from **"Marketing Smoothing."** It reads like a high-level white paper produced by a PR firm rather than a practitioner’s "playbook." Gary’s persona is defined by 35 years of "boots on the ground" experience in UK Government and Finance. 
+
+*   **AI Cliché Alert:** Phrases like *"In the realm of," "no easy feat," "staying true to," "cutting-edge,"* and *"landscape continues to evolve"* are high-frequency AI markers. They must be excised to maintain the "British Executive" authority.
+*   **The "Spiky Profile" Gap:** The text is too polite. A Chief Architect's voice should be more opinionated about *why* certain things fail. For example, instead of saying air-gapping is "critical," the text should explain the *architectural friction* of maintaining an air-gapped state while trying to achieve the "agentic" (autonomous) goals of the AI.
+
+#### 2. Technical & Domain Accuracy (UK Enterprise Context)
+*   **"Inspectable Hardware" Ambiguity:** The draft mentions "specialized sensors embedded in the hardware." In a UK banking/government context, "sensors" sounds like industrial IoT. For an Enterprise Architect, "inspectability" refers to **Hardware Root of Trust (RoT), TPMs (Trusted Platform Modules), HSMs (Hardware Security Modules), and Secure Boot sequences.** The text needs to pivot from "sensors" to "verifiable hardware state."
+*   **Custody vs. Residency:** The text conflates "custody" with "isolation." In UK regulated finance, *Data Residency* (where it sits) and *Data Custody* (who controls the keys) are distinct. The "Frontier Deployment Engine" needs to address the **Key Management Service (KMS)** aspect of custody.
+
+#### 3. Continuity & Pacing
+*   **Bridge from Ch 2:** The transition is functional but lacks "connective tissue." Chapter 2 ends on the "900-question gauntlet." Chapter 3 should start by acknowledging that the *only* way to survive that gauntlet is the architecture described here.
+*   **Bridge to Ch 4:** The transition to ISO 42001 is well-placed, but the "Frontier Deployment Engine" needs to be explicitly framed as the *technical implementation* of the *governance* that follows in Chapter 4.
+
+---
+
+#### 4. Specific "Slop" & Style Edits
+*   **Pattern §1 (Staging):** The "Conclusion" section is a classic AI "wrap-up." It repeats the premise of the chapter. In a professional non-fiction book, the conclusion should be a **"Transition to Action"**—summarising the architectural trade-offs rather than a summary of the feelings.
+*   **Pattern §3 (Inflation):** "Robust, modular framework" is a filler phrase. Describe *how* it is modular (e.g., "decoupled inference nodes").
+
+---
+
+### `- [ ]` Action Items
+
+- [ ] **Purge AI "Fluff":** Remove "In the realm of," "no easy feat," "cutting-edge," and "staying true to." Replace with direct, declarative statements.
+- [ ] **Harden the Hardware Specs:** Replace "specialized sensors" with references to **Hardware Root of Trust (RoT)**, **Trusted Execution Environments (TEEs)**, and **Attestation Services**. This aligns with the "Enterprise Architecture" expertise.
+- [ ] **Refine the "Frontier Deployment Engine" Definition:** Ensure it is presented as an *architectural pattern* or *framework*, not a commercial product. Use terms like "Reference Architecture" or "Deployment Blueprint."
+- [ ] **Strengthen the Case Study:** Instead of "a major UK bank," use "A Tier-1 UK Retail Bank" or "A UK Government Department." Add a specific "Architectural Win"—e.g., "Reduced the security review cycle from 18 months to 4 months by providing verifiable hardware logs."
+- [ ] **Inject "Spiky" Realism:** Add a brief mention of the *trade-offs*. (e.g., "While air-gapping introduces latency and complicates real-time telemetry, it is the non-negotiable baseline for [X] type of data.")
+- [ ] **UK Context Check:** Ensure "Data Residency" and "Sovereignty" are mentioned as the primary drivers for the "Frontier" approach in the UK context.
+- [ ] **Bridge Reinforcement:** Add a sentence in the opening paragraph explicitly linking back to the "900-question gauntlet" mentioned in Chapter 2.
+
+#### Narrative Effect of Markup
+### Narrative Effect of the Markup
+
+**Change 1**
+*   **Where / Beat:** Introduction of the problem/solution.
+*   **What Changed:** Replaced the "Enter the [Product]" trope with a more integrated transition and tightened the description of regulatory hurdles.
+*   **Narrative Effect:** Removes the "marketing pitch" vibe. By eliminating the dramatic "Enter the..." phrasing, the transition from the problem (regulatory hurdles) to the solution (the Engine) feels organic and professional rather than scripted by a bot.
+
+**Change 2**
+*   **Where / Beat:** Data integrity and security protocols.
+*   **What Changed:** Streamlined the explanation of data flow and removed redundant "This means that" connectors.
+*   **Narrative Effect:** Strengthens the "Expert Voice." It assumes the reader is technically literate, removing the "over-explaining" tone typical of AI and replacing it with a concise, authoritative summary of custodial integrity.
+
+**Change 3**
+*   **Where / Beat:** Core design principles.
+*   **What Changed:** Tightened the lead-in sentence and improved the flow of the list items.
+*   **Narrative Effect:** Increases information density. By getting to the principles faster, the text feels more purposeful and less like a "filler" paragraph, allowing the reader to focus on the technical specifications.
+
+**Change 4**
+*   **Where / Beat:** Implementation workflow.
+*   **What Changed:** Swapped the generic "implementation... involves" for a more active "deployment... follows a structured four-stage process."
+*   **Narrative Effect:** Enhances the sense of reliability. Using the word "structured" implies a proven, repeatable methodology, which builds more trust in a high-stakes enterprise environment than the more passive original phrasing.
+
+**Change 5**
+*   **Where / Beat:** The "Inspectability" feature.
+*   **What Changed:** Replaced the awkward, non-native "inspective capability" with the more natural "inspectability."
+*   **Narrative Effect:** Corrects a "translation-style" error. This is a key humanization edit; it replaces a clunky, machine-generated phrase with a standard industry term, making the text feel authored by a human technical writer.
+
+**Change 6**
+*   **Where / Beat:** Summary of benefits (Bullet points).
+*   **What Changed:** Refined the internal logic of the bullet points to ensure smoother flow and more precise vocabulary (e.g., "wider network," "necessary assurance").
+*   **Narrative Effect:** Softens the "staccato" delivery of the list. The edits ensure that each bullet point feels like a cohesive benefit rather than a disconnected fact, improving the overall "rhythm" of the page.
+
+**Change 7**
+*   **Where / Beat:** Conclusion.
+*   **What Changed:** Removed the "In the realm of..." cliché and replaced it with a direct summary of operational challenges.
+*   **Narrative Effect:** Eliminates the "AI-generated" signature. The original opening was a classic AI trope; the new version grounds the conclusion in reality, moving from a "storyteller" tone to an "executive summary" tone.
+
+***
+
+**Overall Narrative Shift**
+The editorial pass successfully shifts the text from a **"Generic AI Technical Manual"** to a **"Human-Authored Executive White Paper."** By stripping away common AI linguistic crutches (like "Enter the..." and "In the realm of..."), the narrative now carries a more grounded, authoritative, and professional weight. The pacing is faster and more direct, favoring clarity and technical gravitas over flowery, repetitive transitions.
+<!-- /CHAPTER:03-the-frontier-deployment-engine-air-gapped-custod -->
