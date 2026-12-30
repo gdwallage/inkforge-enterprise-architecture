@@ -1,6 +1,7 @@
 ---
 chapter_number: 5
-title: "Multi-Jurisdiction Compliance (UK, EU, and GCC Regulators: SAMA, CBUAE, QCB, CBB)"
+title: 'Multi-Jurisdiction Compliance (UK, EU, and GCC Regulators: SAMA, CBUAE, QCB,
+  CBB)'
 published: false
 ---
 

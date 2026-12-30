@@ -6,27 +6,28 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — Agentic AI Inside Regulated Enterprises
 book_id: book-03-agentic-ai-in-regulated-enterprises
 status: open
-open_actions: 27
+open_actions: 37
 completed_actions: 0
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
 - 02-why-slideware-fails-bank-security-reviews-the-90
 - 03-the-frontier-deployment-engine-air-gapped-custod
 - 04-mapping-agentic-architectures-to-iso-iec-42001-2
+- 05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu
 has_markup: true
-updated_at: '2026-12-30T02:06:30.554491+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/04-mapping-agentic-architectures-to-iso-iec-42001-2.md
-latest_diff_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/reviews/.diffs/04-mapping-agentic-architectures-de-ai-line-edit.diff.json
+updated_at: '2026-12-30T02:08:48.966327+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu.md
+latest_diff_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/reviews/.diffs/05-multi-jurisdiction-compliance-de-ai-line-edit.diff.json
 applied: true
-quality_score: 94
-quality_score_before: 94
-added_words: 242
-removed_words: 310
+quality_score: 88
+quality_score_before: 88
+added_words: 0
+removed_words: 0
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Status:** Open Actions · **Open Actions:** 27 (0 done) · **Chapters Reviewed:** 4
+**Status:** Open Actions · **Open Actions:** 37 (0 done) · **Chapters Reviewed:** 5
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -351,3 +352,55 @@ The current draft provides a solid structural skeleton but suffers from "Textboo
 **Overall Narrative Shift**
 The editorial pass successfully moves the text from a "passive-academic" tone to an "authoritative-operational" voice. By removing common AI-generated filler (e.g., "paramount," "necessitates," "making sure") and replacing it with high-impact professional terminology ("baseline," "telemetry," "upskill"), the text now speaks with the confidence of a subject matter expert. The pacing is tighter, the metaphors are more evocative, and the subtext shifts from *explaining* compliance to *demanding* it as a foundational requirement.
 <!-- /CHAPTER:04-mapping-agentic-architectures-to-iso-iec-42001-2 -->
+
+<!-- CHAPTER:05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu -->
+### Multi-Jurisdiction Compliance (UK, EU, and GCC Regulators: SAMA, CBUAE, QCB, CBB) (`05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu`)
+*Score:* 88 -> 88/100 · *Markup:* +0 / -0 words (0 passages) · *Status:* Applied · *Updated:* 2026-12-30 02:08 UTC
+
+### **Developmental & Continuity Editorial Audit**
+
+**Project:** *Enterprise Architecture in Practice* (Book 3)
+**Chapter:** 5 — Multi-Jurisdiction Compliance
+**Current Heat Level:** 1/5 (Analytical/Technical)
+
+---
+
+### **1. Voice & Tone Audit (The "Gary Wallage" Filter)**
+The current draft suffers from **"Consultant Smoothing"**—a common AI tendency to wrap technical concepts in soft, decorative adjectives. For a 35-year veteran with a "spiky" profile, the prose should be more "dense with fact" and less "padded with fluff."
+
+*   **AI Slop Detected:** "labyrinthine challenge," "fraught with," "meticulous attention to detail," "pivotal role," "bedrock upon which." These are high-frequency AI markers that dilute the authority of the text.
+*   **British English Check:** Correct. (e.g., "organisations," "centralised").
+*   **Spiky Profile Alignment:** The text is currently too "round." It needs more "architectural friction"—the specific, annoying contradictions between a SAMA requirement and a UK GDPR requirement.
+
+### **2. Continuity & Bridge Analysis**
+*   **Inbound Bridge (Ch 4):** Ch 4 ends on "scaffolding for secure, ethical deployment." Ch 5 should immediately pick up that scaffolding and show how it stretches or breaks when pulled across borders.
+*   **Outbound Bridge (Ch 6):** Ch 6 begins with "the journey... is fraught with challenges." Ch 5’s conclusion should pivot from *how to design* for these regions to *how to measure* the success of those designs (setting up the metrics in Ch 6).
+
+### **3. Knowledge-Asymmetry & Technical Accuracy**
+*   **Homomorphic Encryption:** While technically valid, it is often a "buzzword" in enterprise architecture because of the massive computational overhead for real-time agentic inference. A "spiky" architect would likely qualify this as a "frontier" or "niche" application rather than a standard stack consideration.
+*   **Federated Learning:** Excellent inclusion for the NHS case study. It aligns perfectly with the "Data Sovereignty" theme.
+*   **GCC Regulators:** The mention of SAMA/CBUAE is good, but the text lacks the "Architecture" meat—specifically the tension between **Cloud Sovereignty** (keeping data in-country) and **Agentic Orchestration** (which often requires high-availability global endpoints).
+
+---
+
+### **4. Action Items**
+
+#### **Structural & Content Edits**
+- [ ] **Strip the "Introductory Fluff":** Delete the first paragraph entirely. Start directly with the "Regulatory Mosaic." Replace "In the complex world of..." with a hard statement about the conflict between UK/EU data sovereignty and GCC residency requirements.
+- [ ] **Deepen the GCC Analysis:** Instead of just listing the regulators, briefly mention the *Data Residency* vs. *Compute Locality* conflict. This is the core architectural headache for a bank operating in both London and Riyadh.
+- [ ] **Refine "Separation of Concerns":** In an EA context, this is too broad. Reframe this as **"Data Sovereignty via Compute Locality"**—the ability to run the agent's "brain" (inference) in a different jurisdiction than the "memory" (the database).
+- [ ] **Qualify the Tech Stack:** Add a "Practitioner’s Note" or a parenthetical regarding Homomorphic Encryption. Acknowledge the latency trade-offs to maintain the "35-year practitioner" credibility.
+- [ ] **Strengthen the HSBC Case Study:** Move away from "transparent communication" (soft) toward "architectural decoupling" (hard). How did they actually split the data? (e.g., Localized API gateways, regionalized inference nodes).
+
+#### **Style & Slop Trim**
+- [ ] **Remove "Labyrinthine":** Replace with a more precise architectural term like "fragmented" or "non-contiguous."
+- [ ] **Remove "Pivotal Role":** Replace with "is a primary determinant" or "is fundamental to."
+- [ ] **Remove "Bedrock":** Replace with "baseline" or "foundation."
+- [ ] **Rewrite the Conclusion:** Ensure the final sentence explicitly mentions "measuring the efficacy of these controls," which provides the direct "hook" into Chapter 6’s metrics.
+
+#### **Continuity Check**
+- [ ] **Bridge Check:** Ensure the transition from Ch 4's "ISO Scaffolding" is explicit. *“If Chapter 4 provided the scaffolding, Chapter 5 explores how that scaffolding must adapt to the varying pressures of global jurisdictions.”*
+
+#### Narrative Effect of Markup
+No prose passages were altered in this pass; see the **Narrative Report** for the editor's commentary and checklist.
+<!-- /CHAPTER:05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu -->
