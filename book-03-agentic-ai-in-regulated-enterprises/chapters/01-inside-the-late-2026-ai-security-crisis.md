@@ -1,6 +1,6 @@
 ---
 chapter_number: 1
-title: "Inside the Late-2026 AI Security Crisis"
+title: Inside the Late-2026 AI Security Crisis
 published: false
 ---
 
