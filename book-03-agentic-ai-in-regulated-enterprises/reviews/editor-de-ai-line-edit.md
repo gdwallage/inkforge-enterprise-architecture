@@ -6,7 +6,7 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — Agentic AI Inside Regulated Enterprises
 book_id: book-03-agentic-ai-in-regulated-enterprises
 status: open
-open_actions: 37
+open_actions: 44
 completed_actions: 0
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
@@ -14,20 +14,21 @@ chapters_reviewed:
 - 03-the-frontier-deployment-engine-air-gapped-custod
 - 04-mapping-agentic-architectures-to-iso-iec-42001-2
 - 05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu
+- 06-ai-work-measuring-real-adoption-spend-and-readin
 has_markup: true
-updated_at: '2026-12-30T02:08:48.966327+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu.md
-latest_diff_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/reviews/.diffs/05-multi-jurisdiction-compliance-de-ai-line-edit.diff.json
+updated_at: '2026-12-30T02:09:56.515767+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/06-ai-work-measuring-real-adoption-spend-and-readin.md
+latest_diff_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/reviews/.diffs/06-ai-work-measuring-real-adopti-de-ai-line-edit.diff.json
 applied: true
-quality_score: 88
-quality_score_before: 88
-added_words: 0
-removed_words: 0
+quality_score: 94
+quality_score_before: 94
+added_words: 166
+removed_words: 300
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Status:** Open Actions · **Open Actions:** 37 (0 done) · **Chapters Reviewed:** 5
+**Status:** Open Actions · **Open Actions:** 44 (0 done) · **Chapters Reviewed:** 6
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -404,3 +405,99 @@ The current draft suffers from **"Consultant Smoothing"**—a common AI tendency
 #### Narrative Effect of Markup
 No prose passages were altered in this pass; see the **Narrative Report** for the editor's commentary and checklist.
 <!-- /CHAPTER:05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu -->
+
+<!-- CHAPTER:06-ai-work-measuring-real-adoption-spend-and-readin -->
+### AI@Work: Measuring Real Adoption, Spend, and Readiness (`06-ai-work-measuring-real-adoption-spend-and-readin`)
+*Score:* 94 -> 94/100 · *Markup:* +166 / -300 words (20 passages) · *Status:* Applied · *Updated:* 2026-12-30 02:09 UTC
+
+### Editorial Audit: Chapter 6 — AI@Work: Measuring Real Adoption, Spend, and Readiness
+
+**Current Mode:** CONTINUITY | **Scene Heat Level:** 1/5
+**Status:** Developmental Audit Complete
+
+---
+
+### 1. Voice & Tone Analysis (The "Gary Wallage" Filter)
+The current draft suffers from **"Standard AI Synthesis."** It reads like a high-quality summary produced by a generalist model rather than a 35-year veteran Chief Architect providing a "playbook." 
+
+*   **The "Slop" Factor:** Phrases like *"fraught with challenges," "meticulous planning," "at the heart of any successful,"* and *"stay ahead of the curve"* are high-frequency AI clichés. They add no information and dilute the authority of the text.
+*   **British English Authenticity:** The spelling is correct, but the *cadence* is too "Global Corporate." A UK executive audience expects a more understated, direct, and slightly more "matter-of-fact" tone. We need to move away from "flowery transitions" toward "architectural precision."
+*   **Spiky Profile Alignment:** As an author with a "spiky profile," the writing should lean into **precision over fluff**. Instead of "fostering a culture," the text should focus on "establishing the governance mechanisms that enable knowledge sharing."
+
+### 2. Continuity & Structural Integrity
+*   **The Bridge (Ch 5 $\rightarrow$ Ch 6):** The transition is currently non-existent. Chapter 5 ends on the technical complexity of federated learning and cross-jurisdictional compliance. Chapter 6 should begin by acknowledging that *once* you have solved the "permission to play" (compliance), the next hurdle is "proving the value" (measurement).
+*   **The Bridge (Ch 6 $\rightarrow$ Ch 7):** There is a significant **tonal whiplash** coming. Chapter 7 opens with a narrative scene (Dr. Eliza Thompson). Chapter 6 ends with a very dry, academic summary. We need to "prime" the reader for the narrative shift by mentioning the *human* element of champions and the *operational* reality of the "Accelerator Lab" in the final paragraphs of Ch 6.
+*   **Knowledge Asymmetry:** The mention of NIST is appropriate, but for a UK Government/Finance audience, referencing the **UK AI Safety Institute (AISI)** or specific **NCSC** guidance would ground the text more effectively in the local context.
+
+### 3. Technical & Content Audit
+*   **Metrics:** The metrics provided (Adoption, Spend, Efficiency) are "Level 1" metrics. For a Chief Architect audience, we need "Level 2" metrics:
+    *   *Token Cost per Transaction* (Unit Economics).
+    *   *Model Drift/Accuracy Decay* (Reliability).
+    *   *Human-in-the-loop (HITL) Intervention Rate* (Safety/Governance).
+*   **Case Studies:** 
+    *   **HSBC:** Feels like a marketing press release. It needs more "Architectural" detail—how did they actually structure the telemetry? 
+    *   **HMRC:** This is a stronger example. It should lean harder into the "Air-Gapped" architecture mentioned in Chapter 3 to maintain series continuity.
+
+---
+
+### 4. Action Items
+
+- [ ] **Bridge the Gap:** Rewrite the opening of Ch 6 to link the "Regulatory Compliance" of Ch 5 to the "Operational Measurement" of Ch 6. (e.g., *"Compliance provides the license to operate; measurement provides the justification to scale."*)
+- [ ] **Purge AI Clichés:** Remove "fraught with challenges," "meticulous planning," "stay ahead of the curve," and "underscores the importance." Replace with direct, active verbs.
+- [ ] **Elevate the Metrics:** Add a "Technical Architecture" section to the metrics. Include *Model Latency, Token Economics, and HITL Intervention Frequency.*
+- [ ] **Inject UK Context:** Swap/supplement the NIST reference with a nod to the UK’s specific regulatory stance or the NCSC’s role in AI security.
+- [ ] **Refine Case Study 1:** Rewrite the HSBC example to focus less on "customer satisfaction scores" and more on the *architectural telemetry* used to monitor the agentic framework.
+- [ ] **Narrative Priming:** Adjust the conclusion of Ch 6 to mention that "metrics alone are insufficient; they require a human network to interpret and act upon them," which leads directly into the "Champions Network" of Ch 7.
+- [ ] **ServiceNow Integration:** Since the series bible mentions ServiceNow APM/CSDM, briefly mention how these metrics can be ingested into a CMDB or an Enterprise Service Management (ESM) layer for "single pane of glass" visibility.
+
+---
+
+### 5. Sample "Humanized" Rewrite (Opening Paragraph)
+
+**Original:** *In regulated enterprises such as UK central government bodies and financial services firms, the journey from theoretical discussions about artificial intelligence (AI) to practical implementation is fraught with challenges.*
+
+**InkForge Revision:** *For UK government departments and regulated financial institutions, the transition from AI pilot projects to production-grade agentic systems is rarely a straight line. While the initial focus is often on regulatory "permission to play," the real challenge lies in the operational "proof of value." To move beyond slideware, architects must establish rigorous measurement mechanisms that track not just whether the AI is running, but how it is performing against commercial and safety benchmarks.*
+
+#### Narrative Effect of Markup
+### Narrative Effect of the Markup
+
+**Change 1**
+*   **Where / Beat:** Introduction of the regulatory landscape.
+*   **What Changed:** Replaced "fraught with challenges" and "boundaries" with "operational hurdles" and "guardrails."
+*   **Narrative Effect:** Shifts the voice from "academic/generic" to "industry-authoritative." By replacing the cliché "fraught with challenges" with "operational hurdles," the text feels more grounded in real-world business problems rather than a theoretical essay.
+
+**Change 2**
+*   **Where / Beat:** Transition to specific metrics.
+*   **What Changed:** Removed the "At the heart of..." fluff and streamlined the description of quantitative/qualitative metrics.
+*   **Narrative Effect:** Increases information density and improves pacing. It removes the "AI-generated" tendency to use flowery metaphors to introduce a list, moving straight to the value proposition for the reader.
+
+**Change 3**
+*   **Where / Beat:** Methodology for tracking.
+*   **What Changed:** Changed "measure these metrics" (a tautology) to "monitor these metrics" and swapped "Leverage" for "Utilise."
+*   **Narrative Effect:** Improves logical precision and linguistic "humanity." Correcting the tautology ("measure metrics") removes a common hallmark of unedited AI text, making the writing feel more polished and intentional.
+
+**Change 4**
+*   **Where / Beat:** Transition to Case Studies.
+*   **What Changed:** Replaced "consider two case studies" with "function in a production environment."
+*   **Narrative Effect:** Shifts the subtext from a "classroom" setting to a "professional" setting. "Production environment" is a high-signal term that builds credibility with a technical/executive audience.
+
+**Change 5**
+*   **Where / Beat:** HSBC Case Study.
+*   **What Changed:** Replaced "embarked on a digital transformation initiative" with "implemented a digital transformation initiative" and tightened the cost-saving sentence.
+*   **Narrative Effect:** Improves "Active Voice" and momentum. "Embarked on" is a common AI filler; "Implemented" is a concrete action. The edit makes the success story feel more direct and less like a narrative "journey."
+
+**Change 6**
+*   **Where / Beat:** HMRC Case Study.
+*   **What Changed:** Streamlined the "Initially skeptical" phrasing and tightened the monitoring description.
+*   **Narrative Effect:** Enhances flow and reduces "wordiness." By removing unnecessary clauses, the regulatory hurdle is presented as a solved problem rather than a long-winded explanation, keeping the reader focused on the solution.
+
+**Change 7**
+*   **Where / Beat:** Conclusion/Summary.
+*   **What Changed:** Removed "continue to embrace" and "crucial to have... in place," replacing them with "adopt" and "are essential."
+*   **Narrative Effect:** Strengthens the "Call to Action." The edit strips away the "soft" language of AI-generated summaries, replacing it with a definitive, authoritative closing statement that reinforces the chapter's core thesis.
+
+***
+
+**Overall Narrative Shift**
+The editorial pass moves the text from a **"Generic AI Assistant"** voice—characterized by flowery metaphors, redundant phrasing, and passive "journey" narratives—to a **"Consultative Expert"** voice. By stripping away linguistic fluff and utilizing industry-specific terminology (e.g., "guardrails," "production environment"), the prose gains authority, improves information density, and establishes a more professional, "human-in-the-loop" credibility suitable for a corporate whitepaper or technical guide.
+<!-- /CHAPTER:06-ai-work-measuring-real-adoption-spend-and-readin -->
