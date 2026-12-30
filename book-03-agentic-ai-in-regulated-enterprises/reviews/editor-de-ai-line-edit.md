@@ -6,7 +6,7 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — Agentic AI Inside Regulated Enterprises
 book_id: book-03-agentic-ai-in-regulated-enterprises
 status: open
-open_actions: 44
+open_actions: 50
 completed_actions: 0
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
@@ -15,20 +15,21 @@ chapters_reviewed:
 - 04-mapping-agentic-architectures-to-iso-iec-42001-2
 - 05-multi-jurisdiction-compliance-uk-eu-and-gcc-regu
 - 06-ai-work-measuring-real-adoption-spend-and-readin
+- 07-building-an-ai-champions-network-pre-sales-accel
 has_markup: true
-updated_at: '2026-12-30T02:09:56.515767+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/06-ai-work-measuring-real-adoption-spend-and-readin.md
-latest_diff_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/reviews/.diffs/06-ai-work-measuring-real-adopti-de-ai-line-edit.diff.json
-applied: true
-quality_score: 94
-quality_score_before: 94
-added_words: 166
-removed_words: 300
+updated_at: '2026-12-30T02:10:49.868844+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/07-building-an-ai-champions-network-pre-sales-accel.md
+latest_diff_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/reviews/.diffs/07-building-an-ai-champions-netw-de-ai-line-edit.diff.json
+applied: false
+quality_score: 100
+quality_score_before: 100
+added_words: 0
+removed_words: 0
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Status:** Open Actions · **Open Actions:** 44 (0 done) · **Chapters Reviewed:** 6
+**Status:** Open Actions · **Open Actions:** 50 (0 done) · **Chapters Reviewed:** 7
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -501,3 +502,51 @@ The current draft suffers from **"Standard AI Synthesis."** It reads like a high
 **Overall Narrative Shift**
 The editorial pass moves the text from a **"Generic AI Assistant"** voice—characterized by flowery metaphors, redundant phrasing, and passive "journey" narratives—to a **"Consultative Expert"** voice. By stripping away linguistic fluff and utilizing industry-specific terminology (e.g., "guardrails," "production environment"), the prose gains authority, improves information density, and establishes a more professional, "human-in-the-loop" credibility suitable for a corporate whitepaper or technical guide.
 <!-- /CHAPTER:06-ai-work-measuring-real-adoption-spend-and-readin -->
+
+<!-- CHAPTER:07-building-an-ai-champions-network-pre-sales-accel -->
+### Building an AI Champions Network & Pre-Sales Accelerator Lab (`07-building-an-ai-champions-network-pre-sales-accel`)
+*Score:* 100 -> 100/100 · *Markup:* +0 / -0 words (0 passages) · *Status:* Preview (Not Yet Applied) · *Updated:* 2026-12-30 02:10 UTC
+
+### Editorial Audit: Chapter 7 — Building an AI Champions Network & Pre-Sales Accelerator Lab
+
+**Current Mode:** CONTINUITY | **Scene Heat Level:** 1/5
+**Status:** Developmental Audit Complete
+
+---
+
+#### 1. Voice & Tone Analysis (British Executive Non-Fiction)
+The current draft suffers from a "Narrative Drift." While the goal is to make the content engaging, the text has veered into a "Corporate Fable" style that feels slightly at odds with the authoritative, practitioner-led tone established in the Series Bible. 
+
+*   **The "Dr. Eliza Thompson" Problem:** In a non-fiction book for CIOs and Enterprise Architects, creating a fictional character to "act out" the concepts can feel like a distraction. It moves the reader from *learning a framework* to *watching a play*. 
+*   **British Nuance:** The spelling is correct (`programme`, `organisational`), but the cadence is overly "American Corporate." Phrases like "the air is charged with energy" and "palpable sense of enthusiasm" are high-inflation AI tropes. A British executive audience prefers "pragmatic momentum" over "infectious spirit."
+
+#### 2. AI Slop & Cliché Detection (Humanizer/Sloptrim)
+Several "High-Tier" AI patterns were detected:
+*   **§1 Staging:** "The air is charged with energy..." (Signals importance without adding a technical fact).
+*   **§3 Inflation:** "The lab’s success hinges on its ability to bridge the gap..." (A standard AI "bridge" cliché).
+*   **§4 Rhythm by Rule:** The "Educate, Advocate, Accelerate" triad is clean, but the surrounding sentences follow a repetitive "Action -> Result" structure that feels machine-generated.
+*   **§5 Conclusion Fluff:** The final paragraph is a classic AI "wrap-up" that repeats the premise without offering a final, sharp insight.
+
+#### 3. Knowledge-Asymmetry & Technical Depth
+For an audience of Enterprise Architects, the "Pre-Sales Accelerator Lab" description is currently too "thin." 
+*   **Missing Meat:** We need to mention *how* the lab interacts with the **Security Gateway** or **Data Sovereignty** requirements. 
+*   **Regulated Context:** In a UK Government or Banking context, a "Sandbox" isn't just "securely isolated"—it involves specific **Data Residency** protocols and **Confidential Computing** (e.g., Azure Confidential Computing or AWS Nitro Enclaves). The draft should hint at these "hard" constraints to maintain Gary's authority.
+
+#### 4. Continuity & Pacing
+*   **Bridge from Ch 6:** The transition from "Measuring Success" (HMRC example) to "Building Champions" is logical. However, the text should explicitly link back to the *need* for champions as a result of the complexities identified in the measurement phase.
+*   **Bridge to Ch 8:** The "Pre-Sales Accelerator Lab" provides the perfect setup for "Human-in-the-Loop" (Ch 8). The lab is where the *models* are built; Ch 8 is where the *governance* of those models is codified. The draft should end by highlighting the "Risk of Autonomy" to set up the next chapter.
+
+---
+
+### Action Items
+
+- [ ] **Structural Pivot:** Convert the "Dr. Eliza Thompson" narrative into a **"Case Study"** or **"Operational Model"** block. Instead of "She says," use "The objective is..." or "In practice, the lead architect ensures..."
+- [ ] **Trim AI Slop:** Remove "the air is charged with energy," "palpable sense of enthusiasm," and "bridge the gap." Replace with concrete descriptions of *operational friction* and *process flow*.
+- [ ] **Inject Technical Specificity:** Add a sentence or two regarding the **Data Residency** or **Confidential Computing** requirements within the "Sandbox Environment" section to satisfy the "Regulated Enterprise" requirement.
+- [ ] **Refine the "Pre-Sales" Definition:** Clarify that the "Pre-Sales" aspect refers to the **Internal Procurement/Business Case** pipeline—how the lab helps a business unit move from a "Proof of Concept" (PoC) to a "Production-Ready" business case.
+- [ ] **Strengthen the Conclusion:** Remove the "journey towards... isn't just about..." flowery language. Replace with a **"Key Takeaways for Architects"** bulleted list or a sharp, 3-sentence summary of the "Champions + Lab" synergy.
+- [ ] **Continuity Hook:** Add a concluding sentence to the chapter that explicitly mentions the risk of "unsupervised autonomy," creating a direct "hook" into the Human-in-the-Loop gates of Chapter 8.
+
+#### Narrative Effect of Markup
+No prose passages were altered in this pass; see the **Narrative Report** for the editor's commentary and checklist.
+<!-- /CHAPTER:07-building-an-ai-champions-network-pre-sales-accel -->
