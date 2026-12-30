@@ -6,26 +6,27 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — Agentic AI Inside Regulated Enterprises
 book_id: book-03-agentic-ai-in-regulated-enterprises
 status: open
-open_actions: 19
+open_actions: 27
 completed_actions: 0
 chapters_reviewed:
 - 01-inside-the-late-2026-ai-security-crisis
 - 02-why-slideware-fails-bank-security-reviews-the-90
 - 03-the-frontier-deployment-engine-air-gapped-custod
+- 04-mapping-agentic-architectures-to-iso-iec-42001-2
 has_markup: true
-updated_at: '2026-12-30T02:05:19.067646+00:00'
-chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/03-the-frontier-deployment-engine-air-gapped-custod.md
-latest_diff_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/reviews/.diffs/03-the-frontier-deployment-engin-de-ai-line-edit.diff.json
+updated_at: '2026-12-30T02:06:30.554491+00:00'
+chapter_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/chapters/04-mapping-agentic-architectures-to-iso-iec-42001-2.md
+latest_diff_path: enterprise-architecture/book-03-agentic-ai-in-regulated-enterprises/reviews/.diffs/04-mapping-agentic-architectures-de-ai-line-edit.diff.json
 applied: true
-quality_score: 100
-quality_score_before: 100
-added_words: 326
-removed_words: 417
+quality_score: 94
+quality_score_before: 94
+added_words: 242
+removed_words: 310
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** Agentic AI Inside Regulated Enterprises (`book-03-agentic-ai-in-regulated-enterprises`)
-**Status:** Open Actions · **Open Actions:** 19 (0 done) · **Chapters Reviewed:** 3
+**Status:** Open Actions · **Open Actions:** 27 (0 done) · **Chapters Reviewed:** 4
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -243,3 +244,110 @@ The current draft suffers from **"Marketing Smoothing."** It reads like a high-l
 **Overall Narrative Shift**
 The editorial pass successfully shifts the text from a **"Generic AI Technical Manual"** to a **"Human-Authored Executive White Paper."** By stripping away common AI linguistic crutches (like "Enter the..." and "In the realm of..."), the narrative now carries a more grounded, authoritative, and professional weight. The pacing is faster and more direct, favoring clarity and technical gravitas over flowery, repetitive transitions.
 <!-- /CHAPTER:03-the-frontier-deployment-engine-air-gapped-custod -->
+
+<!-- CHAPTER:04-mapping-agentic-architectures-to-iso-iec-42001-2 -->
+### Mapping Agentic Architectures to ISO/IEC 42001 & 27001 (`04-mapping-agentic-architectures-to-iso-iec-42001-2`)
+*Score:* 94 -> 94/100 · *Markup:* +242 / -310 words (12 passages) · *Status:* Applied · *Updated:* 2026-12-30 02:06 UTC
+
+This is a **Developmental & Continuity Editorial Audit** for Chapter 4 of *Enterprise Architecture in Practice*.
+
+### **Executive Summary**
+The current draft provides a solid structural skeleton but suffers from "Textbook Syndrome." It explains *what* the standards are rather than *how* an Enterprise Architect maps a non-linear, autonomous agentic workflow onto a linear, audit-heavy compliance framework. It lacks the "practitioner's grit" established in the Series Bible. It feels like a summary of a brochure rather than a masterclass by a 35-year veteran.
+
+---
+
+### **1. Voice & British English Audit**
+*   **Spelling/Grammar:** The draft currently uses Americanisms (e.g., "organization," "programs"). These must be corrected to "organisation" and "programmes" to align with the UK-centric persona.
+*   **Cadence:** The prose is currently "smooth" in a way that suggests AI. It uses balanced triads and "not only... but also" constructions too frequently. Gary’s voice should be more "spiky"—direct, authoritative, and slightly more understated.
+*   **Tone:** It is currently too "polite." In UK Government/Finance, the tension isn't just about *following* the rules; it's about the *friction* of trying to do so with cutting-edge tech. The tone needs to shift from "Here is the standard" to "Here is how we survive the audit."
+
+### **2. Continuity & Flow Audit**
+*   **Bridge from Ch 3 (The Frontier Deployment Engine):** The transition is currently weak. Chapter 3 ends on "Inspectable Hardware" and "Air-Gapped Custody." Chapter 4 should begin by acknowledging that while the *hardware* is secured, the *logic* (the agentic workflow) still needs a governance wrapper. It should feel like moving from the "Physical/Infrastructure" layer to the "Governance/Policy" layer.
+*   **Bridge to Ch 5 (Multi-Jurisdiction):** The conclusion of Ch 4 needs to explicitly set up the "Regulatory Heterogeneity" of Ch 5. It should hint that while ISO is the global baseline, the "local flavour" of regulators (SAMA, CBUAE, etc.) will demand specific regional nuances that ISO doesn't fully cover.
+
+### **3. Knowledge-Asymmetry & Technical Depth**
+*   **The "Expert" Gap:** The draft mentions "encryption techniques like AES-256." For an audience of CIOs and Enterprise Architects, this is "Intro to IT" level. It doesn't add value. 
+    *   *Correction:* Shift the focus to **Key Management Systems (KMS)**, **Hardware Security Modules (HSM)**, or **Confidential Computing (TEEs)**. This is where the real architectural trade-offs live.
+*   **Agentic Specificity:** The draft treats "Agentic AI" like a standard software application. It fails to address the unique challenge of *autonomy*. How do you map a "non-deterministic" agentic path to a "deterministic" audit log? This is the core "pain point" of the chapter and is currently missing.
+
+### **4. AI Slop & Cliché Detection**
+*   **Pattern §1 (Staging):** "In the complex world of..." is a classic AI opening. It should be cut.
+*   **Pattern §3 (Inflation):** "Paramount," "meticulous attention," "solid foundation," and "navigating these waters" are high-frequency AI filler. 
+*   **Pattern §4 (Formatting):** The "Implementation Steps" list is too generic. It reads like a "Top 5 Tips" blog post rather than a professional playbook.
+
+---
+
+### **Action Items**
+
+**Voice & Style**
+- [ ] **Convert to British English:** Systematically replace "organization" $\rightarrow$ "organisation", "programs" $\rightarrow$ "programmes", and "behavior" $\rightarrow$ "behaviour".
+- [ ] **De-clutter Openings:** Remove "In the complex world of..." and "Compliance is paramount." Start with a punchy, practitioner-led statement about the friction between autonomy and oversight.
+- [ ] **Inject "Spiky" Authority:** Replace generic adjectives (meticulous, robust, paramount) with specific architectural verbs (rationalise, harden, decouple, gate).
+
+**Content & Depth**
+- [ ] **Elevate Technical Specs:** Replace the AES-256 mention with a discussion on **Data Sovereignty** and **Confidential Computing** (e.g., Azure Confidential Computing or AWS Nitro Enclaves) as the "how" for ISO 27001 compliance.
+- [ ] **Address Non-Determinism:** Add a section on "Auditing the Path, not just the Result." Explain how to log the *reasoning chain* (Chain of Thought) of an agent to satisfy ISO 42001's "Explainability" requirement.
+- [ ] **Refine Case Study:** The "National Treasury" example is currently too vague. If it's a composite or a specific project, add a "Technical Win" (e.g., "They reduced risk identification latency by X% while maintaining a 100% audit trail on agentic decisions").
+
+**Continuity**
+- [ ] **Strengthen Ch 3 Bridge:** Add a transitional paragraph: *"While the Frontier Deployment Engine secures the 'where' and 'how' of the hardware, Chapter 4 addresses the 'who' and 'why'—the governance framework required to make these systems palatable to a Chief Risk Officer."*
+- [ ] **Strengthen Ch 5 Bridge:** Update the conclusion to state: *"However, ISO provides the global baseline; the true challenge arises when these architectures must survive the specific, often conflicting, demands of regional regulators like SAMA or the CBUAE."*
+
+#### Narrative Effect of Markup
+### Narrative Effect of the Markup
+
+**Change 1**
+*   **Where / Beat:** Introduction of regulatory context.
+*   **What Changed:** Replaced "compliance is paramount" with "compliance is the baseline" and streamlined the transition from theory to practice.
+*   **Narrative Effect:** Shifts the tone from "academic warning" to "operational reality." Using "baseline" establishes a more grounded, professional authority, signaling to the reader that compliance isn't just a goal—it is the starting point.
+
+**Change 2**
+*   **Where / Beat:** Defining ISO standards.
+*   **What Changed:** Tightened the description of ISO/IEC 42001 and 27001; added a clarifying "one governs... while the other secures" distinction.
+*   **Narrative Effect:** Improves clarity and "scannability." By creating a clear binary between the two standards, the reader can immediately grasp the distinction between *logic integrity* and *infrastructure security* without wading through dense prose.
+
+**Change 3**
+*   **Where / Beat:** Transition to core pillars.
+*   **What Changed:** Replaced "identify key components" with "focus on five core pillars" and sharpened the descriptions of data and security.
+*   **Narrative Effect:** Strengthens the structural hierarchy of the argument. "Pillars" creates a more stable, authoritative framework for the reader, while "security perimeter" and "block unauthorised entry" add specific, actionable stakes.
+
+**Change 4**
+*   **Where / Beat:** Data Protection deep dive.
+*   **What Changed:** Swapped "critical" for "non-negotiable" and "identify vulnerabilities early" for "before they can be exploited."
+*   **Narrative Effect:** Heightens the sense of urgency and professional stakes. "Non-negotiable" removes any ambiguity, while "before they can be exploited" moves the narrative from a passive observation to a proactive defense posture.
+
+**Change 5**
+*   **Where / Beat:** Transparency and Explainability.
+*   **What Changed:** Introduced the "black box" metaphor and replaced "making it possible to understand" with "making the 'black box' of AI legible."
+*   **Narrative Effect:** Humanizes the technical content. The "black box" metaphor provides a visual anchor for the reader, making a complex abstract concept (interpretability) feel more tangible and intellectually accessible.
+
+**Change 6**
+*   **Where / Beat:** Security Controls.
+*   **What Changed:** Replaced "Implementing... is essential" with "Stringent security is a prerequisite" and swapped "surveillance" for "telemetry."
+*   **Narrative Effect:** Refines the professional "voice." "Prerequisite" is punchier and more decisive. Replacing "surveillance" (which can have negative connotations) with "telemetry" aligns the text with modern technical standards and high-level corporate vocabulary.
+
+**Change 7**
+*   **Where / Beat:** Accountability and Traceability.
+*   **What Changed:** Swapped "meticulous documentation" for "disciplined documentation" and emphasized "human oversight."
+*   **Narrative Effect:** Shifts the focus from the *process* (writing things down) to the *culture* (discipline). Highlighting "human oversight" provides a crucial subtext of safety and control that is essential for trust in AI systems.
+
+**Change 8**
+*   **Where / Beat:** Ethics and Social Impact.
+*   **What Changed:** Replaced "Ethics cannot be overlooked" with "Ethics must be proactive" and expanded on "societal expectations."
+*   **Narrative Effect:** Moves from a defensive, "check-the-box" stance to a leadership-oriented stance. It suggests that the organization isn't just avoiding trouble, but is actively shaping the technology to be socially responsible.
+
+**Change 9**
+*   **Where / Beat:** Actionable Steps / Conclusion.
+*   **What Changed:** Used "baseline," "upskill," and "formalise" to replace more generic verbs.
+*   **Narrative Effect:** Increases the "consultancy" authority of the text. "Upskill" and "baseline" are high-value professional terms that make the advice feel more modern, practical, and ready for executive-level implementation.
+
+**Change 10**
+*   **Where / Beat:** Case Study (National Treasury).
+*   **What Changed:** Streamlined the transition and replaced "As a result" with "Consequently."
+*   **Narrative Effect:** Polishes the final "proof point." "Consequently" provides a more sophisticated, formal flow that avoids the repetitive "AI-style" transition of "As a result," ensuring the case study feels like a natural conclusion rather than a tacked-on example.
+
+***
+
+**Overall Narrative Shift**
+The editorial pass successfully moves the text from a "passive-academic" tone to an "authoritative-operational" voice. By removing common AI-generated filler (e.g., "paramount," "necessitates," "making sure") and replacing it with high-impact professional terminology ("baseline," "telemetry," "upskill"), the text now speaks with the confidence of a subject matter expert. The pacing is tighter, the metaphors are more evocative, and the subtext shifts from *explaining* compliance to *demanding* it as a foundational requirement.
+<!-- /CHAPTER:04-mapping-agentic-architectures-to-iso-iec-42001-2 -->
