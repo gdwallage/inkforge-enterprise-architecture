@@ -8,24 +8,26 @@ title: UK West Midlands Authenticity Beta Reader — Replacing Legacy ERP Withou
   the Organisation
 book_id: book-05-legacy-erp-exit-playbook
 status: open
-score: 7.6
+score: 7.5
 chapter_scores:
   02-information-architecture-first-separating-natura: 8.5
   04-managing-systems-integrators-when-incentives-div: 7.8
   05-pragmatic-principle-conformance-vs-benefit-reali: 7.5
   06-cutover-parallel-run-and-operational-readiness: 6.5
+  07-post-go-live-debt-servicing-shared-service-charg: 7.2
 chapters_reviewed:
 - 02-information-architecture-first-separating-natura
 - 04-managing-systems-integrators-when-incentives-div
 - 05-pragmatic-principle-conformance-vs-benefit-reali
 - 06-cutover-parallel-run-and-operational-readiness
-updated_at: '2027-01-01T07:38:59.460555+00:00'
-chapter_path: enterprise-architecture/book-05-legacy-erp-exit-playbook/chapters/06-cutover-parallel-run-and-operational-readiness.md
+- 07-post-go-live-debt-servicing-shared-service-charg
+updated_at: '2027-01-01T07:45:27.879642+00:00'
+chapter_path: enterprise-architecture/book-05-legacy-erp-exit-playbook/chapters/07-post-go-live-debt-servicing-shared-service-charg.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** Replacing Legacy ERP Without Breaking the Organisation (`book-05-legacy-erp-exit-playbook`)
-**Overall Book Score:** **7.6 / 10** (4 chapter(s) reviewed)
+**Overall Book Score:** **7.5 / 10** (5 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -164,3 +166,34 @@ The chapter's characters are portrayed in a believable and relatable manner, mai
 
 The chapter provides a comprehensive overview of the key phases of an enterprise transformation, with a strong focus on technical details and strategic planning. However, there are areas where the tension feels slightly reduced, and the dialogue could benefit from a touch more human interaction. Overall, it is a solid and informative chapter that should be well-received by the target audience.
 <!-- /CHAPTER:06-cutover-parallel-run-and-operational-readiness -->
+
+<!-- CHAPTER:07-post-go-live-debt-servicing-shared-service-charg -->
+### Post-Go-Live Debt Servicing & Shared-Service Charging Models (`07-post-go-live-debt-servicing-shared-service-charg`)
+*Score:* **7.2/10** · *Updated:* 2027-01-01 07:45 UTC
+
+**Score: 7.2/10**
+
+### (1) What hooked you
+
+The introduction to the post-go-live phase in the chapter on "Debt Servicing and Shared-Service Charging Models" was engaging and well-paced. The chapter begins with a clear and relevant problem statement, which sets up the reader's expectation for what's to come. The introduction to the shared-service charging models section was particularly strong, providing a concise overview of the key considerations and their importance. The chapter also maintained a good balance of technical detail and practical advice, which kept the reader interested and informed.
+
+### (2) Where tension dipped or felt artificial/AI-written
+
+The chapter felt somewhat static in terms of tension and AI-written elements. While the discussion of data integrity and regulatory compliance was important, it lacked the dynamic tension of real-world challenges that could have made the chapter more engaging. For instance, the chapter could have benefited from a more detailed scenario or case study where the characters (the CIO, COO, or other stakeholders) are faced with a specific challenge or obstacle. The chapter also felt a bit too focused on process and less on the human factors that often drive real-life decisions and challenges.
+
+### (3) Character & UK voice authenticity
+
+The characters in the chapter felt authentic, especially the CIO and COO, who are central to the post-go-live phase. Their perspectives and concerns were clearly articulated, aligning with the expected roles of these executives in the UK central government context. The language used was clear and appropriate for a British executive audience, with a touch of the West Midlands accent that felt natural and relatable. The chapter did a good job of establishing the context and the stakes involved, which helped ground the characters and their motivations.
+
+### (4) Specific line/scene suggestions
+
+- **Introduction to Debt Servicing:** The section titled "Ensuring Robust Data Migration" could benefit from a real-world example or scenario. For instance, a scenario could describe a situation where the data migration process is delayed due to unforeseen issues, leading to potential delays in the implementation of the new ERP system. This would add a layer of realism and help demonstrate how the characters would need to navigate such challenges.
+
+- **Shared-Service Charging Models:** The section titled "Cost Allocation Accuracy" could include a hypothetical case study where the organization is found to have misallocated costs, leading to a dispute with one of the business units. This would add depth and demonstrate how the characters would need to handle such situations to maintain transparency and accountability.
+
+### (5) Explicit numeric rating
+
+**Score: 7.2/10**
+
+The chapter provided a good overview of the post-go-live phase, with clear and relevant content. However, it could benefit from more dynamic scenarios and human-focused challenges to increase the tension and authenticity. The language and tone were authentic, but the chapter could be enriched with more real-world examples and scenarios.
+<!-- /CHAPTER:07-post-go-live-debt-servicing-shared-service-charg -->
