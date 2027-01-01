@@ -8,22 +8,24 @@ title: UK West Midlands Authenticity Beta Reader — Replacing Legacy ERP Withou
   the Organisation
 book_id: book-05-legacy-erp-exit-playbook
 status: open
-score: 7.9
+score: 7.6
 chapter_scores:
   02-information-architecture-first-separating-natura: 8.5
   04-managing-systems-integrators-when-incentives-div: 7.8
   05-pragmatic-principle-conformance-vs-benefit-reali: 7.5
+  06-cutover-parallel-run-and-operational-readiness: 6.5
 chapters_reviewed:
 - 02-information-architecture-first-separating-natura
 - 04-managing-systems-integrators-when-incentives-div
 - 05-pragmatic-principle-conformance-vs-benefit-reali
-updated_at: '2027-01-01T07:30:53.754992+00:00'
-chapter_path: enterprise-architecture/book-05-legacy-erp-exit-playbook/chapters/05-pragmatic-principle-conformance-vs-benefit-reali.md
+- 06-cutover-parallel-run-and-operational-readiness
+updated_at: '2027-01-01T07:38:59.460555+00:00'
+chapter_path: enterprise-architecture/book-05-legacy-erp-exit-playbook/chapters/06-cutover-parallel-run-and-operational-readiness.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** Replacing Legacy ERP Without Breaking the Organisation (`book-05-legacy-erp-exit-playbook`)
-**Overall Book Score:** **7.9 / 10** (3 chapter(s) reviewed)
+**Overall Book Score:** **7.6 / 10** (4 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -126,3 +128,39 @@ The characters felt authentic, especially the central government department's pe
 
 Overall, the chapter was well-paced and maintained a high level of tension. The use of dialogue and character insights added depth and authenticity. However, there was a moment where the narrative could have been more engaging and personal to keep the tension levels higher. Otherwise, the chapter was a strong addition to the series.
 <!-- /CHAPTER:05-pragmatic-principle-conformance-vs-benefit-reali -->
+
+<!-- CHAPTER:06-cutover-parallel-run-and-operational-readiness -->
+### Cutover, Parallel Run, and Operational Readiness (`06-cutover-parallel-run-and-operational-readiness`)
+*Score:* **6.5/10** · *Updated:* 2027-01-01 07:38 UTC
+
+**Score: 6.5/10**
+
+### (1) What Hooked You
+
+The chapter begins with a strong sense of urgency and the impending pressure of the cutover, which immediately drew me in. The use of specific examples like payroll and financial reporting operations being meticulously mapped out provided a concrete foundation for the complex concepts being discussed. The chapter's structure, with clear sections for cutover planning, parallel run strategy, and operational readiness, helped maintain the reader's interest by breaking down the process into manageable parts.
+
+### (2) Where Tension Dipped or Felt Artificial/AI- Written
+
+The chapter is generally well-paced and maintains a good balance of detail and overview. However, there were moments where the tension felt slightly reduced, especially in the discussion of redundancy and failover mechanisms. The language used to describe these strategies was quite technical, and at times, it felt somewhat distant from the human aspect of the teams working on the project.
+
+### (3) Character & UK Voice Authenticity
+
+The chapter's characters are portrayed in a believable and relatable manner, maintaining a tone that is both professional and human. The use of British English, particularly in the dialogue and descriptions, felt authentic to the West Midlands setting. The characters' interactions and decisions felt grounded in the real-world challenges faced by teams in the described scenarios.
+
+### (4) Specific Line/Scene Suggestions
+
+- **Dialogue authenticity:** The dialogue in the cutover planning section felt quite formal and professional, which is appropriate but could be enhanced by adding a few more casual exchanges to make it feel more natural. For example:
+  > "I understand the pressure, but we need to ensure that every detail is ironed out. Let's schedule another dry run this week to catch any last-minute issues."
+
+- **Character believability:** In the parallel run strategy section, adding some internal conflict or interpersonal dynamics could make the scenario feel more realistic. For example:
+  > "I'm worried about the new system's reliability. What if something goes wrong during the transition, and we can't recover from it?"
+
+- **Tension:** In the operational readiness section, a brief moment of doubt or resistance from an employee could add depth to the character and increase tension. For example:
+  > "I'm still skeptical about the new system. I've seen firsthand how unreliable the old one was. How do we convince others to trust it?"
+
+### (5) Explicit Numeric Rating
+
+**Score: 6.5/10**
+
+The chapter provides a comprehensive overview of the key phases of an enterprise transformation, with a strong focus on technical details and strategic planning. However, there are areas where the tension feels slightly reduced, and the dialogue could benefit from a touch more human interaction. Overall, it is a solid and informative chapter that should be well-received by the target audience.
+<!-- /CHAPTER:06-cutover-parallel-run-and-operational-readiness -->
