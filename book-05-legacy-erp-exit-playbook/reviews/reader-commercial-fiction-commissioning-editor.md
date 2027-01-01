@@ -8,20 +8,22 @@ title: Commercial Fiction Commissioning Editor — Replacing Legacy ERP Without 
   the Organisation
 book_id: book-05-legacy-erp-exit-playbook
 status: open
-score: 8.0
+score: 7.8
 chapter_scores:
   01-why-legacy-erp-programmes-slip-by-years: 8.5
   02-information-architecture-first-separating-natura: 7.5
+  04-managing-systems-integrators-when-incentives-div: 7.5
 chapters_reviewed:
 - 01-why-legacy-erp-programmes-slip-by-years
 - 02-information-architecture-first-separating-natura
-updated_at: '2027-01-01T05:33:52.283604+00:00'
-chapter_path: enterprise-architecture/book-05-legacy-erp-exit-playbook/chapters/02-information-architecture-first-separating-natura.md
+- 04-managing-systems-integrators-when-incentives-div
+updated_at: '2027-01-01T07:25:12.505171+00:00'
+chapter_path: enterprise-architecture/book-05-legacy-erp-exit-playbook/chapters/04-managing-systems-integrators-when-incentives-div.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** Replacing Legacy ERP Without Breaking the Organisation (`book-05-legacy-erp-exit-playbook`)
-**Overall Book Score:** **8.0 / 10** (2 chapter(s) reviewed)
+**Overall Book Score:** **7.8 / 10** (3 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -84,3 +86,39 @@ The character portrayal felt authentic, especially given the UK setting and the 
 
 This chapter effectively communicated the importance of separating natural person data from legal entity data in ERP system transitions. The narrative was compelling, the issues were well-articulated, and the tone was authoritative. Minor tweaks to the language and a few specific examples could further enhance its impact.
 <!-- /CHAPTER:02-information-architecture-first-separating-natura -->
+
+<!-- CHAPTER:04-managing-systems-integrators-when-incentives-div -->
+### Managing Systems Integrators When Incentives Diverge (`04-managing-systems-integrators-when-incentives-div`)
+*Score:* **7.5/10** · *Updated:* 2027-01-01 07:25 UTC
+
+### Review of Chapter: Managing Systems Integrators When Incentives Diverge
+
+**1. What Hooked You?**
+The chapter starts strong with a clear introduction to the high-stakes scenario of enterprise software replacements, particularly the transition from Oracle EBS to SHARP in UK government shared services. The opening lines effectively set the tone for the chapter's focus on the alignment issues between legacy systems and new technology stacks.
+
+**2. Where Tension Dipped or Felt Artificial/AI-Generated**
+- **Tension Dip**: There are moments where the tension seems to dissipate a bit. For instance, when discussing the misalignment of incentives between the CIO and the systems integrator, the chapter could benefit from more specific examples or case studies to illustrate the points more vividly.
+- **AI-Generated Elements**: The chapter feels well-written and avoids any AI-generated elements. However, the language is very formal and could be more conversational to engage a broader audience.
+
+**3. Character and UK Voice Authenticity**
+- **Character Believability**: The characters (CIO, integrator, project sponsor) are well-defined and their motivations are clear. The language used is authentic and reflects the professional and sometimes bureaucratic nature of UK government and enterprise architecture.
+- **UK Voice Authenticity**: The tone is very formal and appropriate for the setting. The language is clear and precise, which is typical of British executive non-fiction.
+
+**4. Specific Line/Scene Suggestions**
+- **Dialogue Authenticity**: The dialogue between the CIO and the integrator could be more engaging. For example:
+  > "We need to be sure that the customizations you propose won't cause any unforeseen issues," the CIO said, her tone firm but not adversarial.
+  > "I understand your concerns," the integrator replied, "but we can ensure that any customizations are thoroughly tested to minimize risks."
+
+- **Engaging Scene**: Integrate a scene where the project sponsor and the integrator are having a heated discussion about the scope of the project. This could help drive home the point about the importance of clear expectations and governance frameworks.
+  > "We can't afford to have scope creep," the project sponsor argued. "The integration must be completed within the budget and timeline we've set."
+  > "I know, but we need to be flexible," the integrator countered. "The system must be tailored to the specific needs of the UK government, and we can't compromise on that."
+
+**5. Explicit Numeric Rating**
+****Score: 7.5/10****
+
+- The chapter effectively sets the scene and provides a solid foundation for the discussion on managing systems integrators.
+- However, there are some areas where more vivid examples or engaging dialogue could strengthen the narrative.
+- The language is appropriate and formal, which is good for the genre and setting.
+- The pacing is solid, but could benefit from more specific case studies or examples to keep the reader engaged.
+- The conclusion is strong, summarizing the key points and providing actionable advice.
+<!-- /CHAPTER:04-managing-systems-integrators-when-incentives-div -->
