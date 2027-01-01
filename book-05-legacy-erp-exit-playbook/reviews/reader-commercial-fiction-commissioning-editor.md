@@ -8,24 +8,26 @@ title: Commercial Fiction Commissioning Editor — Replacing Legacy ERP Without 
   the Organisation
 book_id: book-05-legacy-erp-exit-playbook
 status: open
-score: 7.5
+score: 7.7
 chapter_scores:
   01-why-legacy-erp-programmes-slip-by-years: 8.5
   02-information-architecture-first-separating-natura: 7.5
   04-managing-systems-integrators-when-incentives-div: 7.5
   05-pragmatic-principle-conformance-vs-benefit-reali: 6.5
+  06-cutover-parallel-run-and-operational-readiness: 8.5
 chapters_reviewed:
 - 01-why-legacy-erp-programmes-slip-by-years
 - 02-information-architecture-first-separating-natura
 - 04-managing-systems-integrators-when-incentives-div
 - 05-pragmatic-principle-conformance-vs-benefit-reali
-updated_at: '2027-01-01T07:32:34.388968+00:00'
-chapter_path: enterprise-architecture/book-05-legacy-erp-exit-playbook/chapters/05-pragmatic-principle-conformance-vs-benefit-reali.md
+- 06-cutover-parallel-run-and-operational-readiness
+updated_at: '2027-01-01T07:40:34.410061+00:00'
+chapter_path: enterprise-architecture/book-05-legacy-erp-exit-playbook/chapters/06-cutover-parallel-run-and-operational-readiness.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** Replacing Legacy ERP Without Breaking the Organisation (`book-05-legacy-erp-exit-playbook`)
-**Overall Book Score:** **7.5 / 10** (4 chapter(s) reviewed)
+**Overall Book Score:** **7.7 / 10** (5 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -152,3 +154,34 @@ The author does a good job of portraying the perspectives of different stakehold
 
 Overall, the chapter is well-structured and informative, but the pacing and flow could be improved for a more cohesive reading experience. The author's grasp of the subject matter is strong, and the tone is appropriate for the intended audience. However, there are some areas where the text could benefit from a bit more detail and smoother transitions.
 <!-- /CHAPTER:05-pragmatic-principle-conformance-vs-benefit-reali -->
+
+<!-- CHAPTER:06-cutover-parallel-run-and-operational-readiness -->
+### Cutover, Parallel Run, and Operational Readiness (`06-cutover-parallel-run-and-operational-readiness`)
+*Score:* **8.5/10** · *Updated:* 2027-01-01 07:40 UTC
+
+### Feedback for Chapter 2 - Cutover, Parallel Run, and Operational Readiness
+
+**Overall Experience:**
+The chapter provides a comprehensive overview of the cutover planning, parallel run strategy, and operational readiness phases. The content is well-structured and detailed, making it easy for readers to understand the complexities involved in a major system transition. The pacing is steady, with clear explanations of each phase, and the tone is authoritative and professional, which is appropriate for the target audience of Enterprise Architects and transformation leaders.
+
+**What Hooked You:**
+The chapter starts strong with an introduction that clearly outlines the importance of these phases in a transformation program. The opening paragraphs set the stage well by explaining the necessity of these steps and their potential impact on the entire organization. The subsequent sections delve into the specifics of each phase, providing a logical progression from cutover planning through parallel run strategy and operational readiness.
+
+**Where Tension Dipped or Felt AI- or Artificially-Written:**
+The chapter feels very grounded and real, with no AI-written or overly contrived elements. The language is clear and professional, making it easy to follow the detailed processes described. However, there is a slight risk of the tension feeling too static at times, as the content is very factual and procedural. This could lead to the reader feeling like they are reading a manual rather than engaging in a narrative exploration.
+
+**Character & UK Voice Authenticity:**
+The characters in this chapter are well-defined, especially in their roles and responsibilities. The use of UK English is authentic and consistent throughout the chapter. The tone is professional and authoritative, which aligns well with the target audience. The dialogue feels natural and fits the context, with no noticeable AI or contrived elements.
+
+**Specific Line/Scene Suggestions:**
+- **Line:** "Our team collaborates closely with all affected departments, including HR, finance, procurement, and customer support."
+  - **Suggestion:** Add a bit more detail about the specific challenges or benefits of this collaboration. For example, "Our team collaborates closely with all affected departments, including HR, finance, procurement, and customer support. This collaboration ensures that all critical processes are thoroughly mapped out and that the needs of each department are considered, especially those with high transaction volumes like tax processing or contract management, to minimize disruption during the transition."
+- **Scene:** "We conduct multiple dry runs using simulated production environments to test every aspect of the cutover process."
+  - **Suggestion:** Include specific examples of what was tested during these dry runs. For example, "We conduct multiple dry runs using simulated production environments to test every aspect of the cutover process, including system performance under load, data migration accuracy, and the integration of legacy systems with new applications."
+
+**Score: 8.5/10**
+
+**Notes:**
+- The chapter feels very procedural and might benefit from a few more anecdotes or personal stories to break up the factual narrative and make it more engaging.
+- Consider adding more context around the challenges faced by employees during the transition, such as the need for cross-training and mindset shifts, to add depth and realism.
+<!-- /CHAPTER:06-cutover-parallel-run-and-operational-readiness -->
