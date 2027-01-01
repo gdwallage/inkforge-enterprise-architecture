@@ -8,20 +8,22 @@ title: Dark Comedy & Character-Driven Fiction Reader — Replacing Legacy ERP Wi
   Breaking the Organisation
 book_id: book-05-legacy-erp-exit-playbook
 status: open
-score: 5.7
+score: 6.3
 chapter_scores:
   02-information-architecture-first-separating-natura: 7.8
   05-pragmatic-principle-conformance-vs-benefit-reali: 3.5
+  06-cutover-parallel-run-and-operational-readiness: 7.5
 chapters_reviewed:
 - 02-information-architecture-first-separating-natura
 - 05-pragmatic-principle-conformance-vs-benefit-reali
-updated_at: '2027-01-01T07:28:02.453093+00:00'
-chapter_path: enterprise-architecture/book-05-legacy-erp-exit-playbook/chapters/05-pragmatic-principle-conformance-vs-benefit-reali.md
+- 06-cutover-parallel-run-and-operational-readiness
+updated_at: '2027-01-01T07:35:53.657888+00:00'
+chapter_path: enterprise-architecture/book-05-legacy-erp-exit-playbook/chapters/06-cutover-parallel-run-and-operational-readiness.md
 ---
 
 # Reader Review: Dark Comedy & Character-Driven Fiction Reader
 **Book:** Replacing Legacy ERP Without Breaking the Organisation (`book-05-legacy-erp-exit-playbook`)
-**Overall Book Score:** **5.7 / 10** (2 chapter(s) reviewed)
+**Overall Book Score:** **6.3 / 10** (3 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -86,3 +88,31 @@ The UK voice authenticity felt quite solid, with phrases like "SOX" and "CSDM" u
 
 **Score: 3.5/10**
 <!-- /CHAPTER:05-pragmatic-principle-conformance-vs-benefit-reali -->
+
+<!-- CHAPTER:06-cutover-parallel-run-and-operational-readiness -->
+### Cutover, Parallel Run, and Operational Readiness (`06-cutover-parallel-run-and-operational-readiness`)
+*Score:* **7.5/10** · *Updated:* 2027-01-01 07:35 UTC
+
+### Reader Simulation Feedback
+
+#### What Hooked You:
+The opening of the chapter is well-paced and engaging, drawing you into the complexities and challenges of a legacy ERP replacement. The detailed scenario mapping and stakeholder communication plans are compelling, and the dry runs with simulated environments provide a clear and tangible sense of the thorough planning involved. 
+
+#### Where Tension Dipped or Felt Artificial/ AI-Written:
+The description of the parallel run strategy and operational readiness feels a bit more procedural and less character-driven. There's a risk that the tension and authenticity might be lost in the more technical details. For instance, the section on redundant infrastructure and regular backups could benefit from a bit more human touch to make it feel more authentic.
+
+#### Character & UK Voice Authenticity:
+The characters are well-defined and believable, especially the team members who are actively engaged in the transition. The use of British English is spot-on and adds authenticity. The character of the team leader, who is overseeing the transition, comes across as authoritative and experienced, which is fitting for a transformation leader.
+
+#### Specific Line/Scene Suggestions:
+- **Line 100:** "We use a structured approach to identify critical processes and their dependencies." — This line could be tightened. Perhaps: "We employ a structured approach to pinpoint critical processes and their dependencies."
+
+- **Line 150:** "Cross-training becomes paramount." — This could be more vivid: "Cross-training becomes imperative."
+
+- **Line 200:** "Every department’s needs must be considered, especially those with high transaction volumes like tax processing or contract management." — This could be more engaging: "Every department’s needs must be considered, especially those with high transaction volumes, such as tax processing or contract management."
+
+#### End with an explicit numeric rating:
+**Score: 7.5/10**
+
+This chapter effectively sets up the cutover and operational readiness phases, providing a solid foundation for the reader to understand the complexities involved. However, the tension and authenticity could be enhanced by incorporating more character-driven moments and human touches. The technical details are well-covered, but they might benefit from a bit more narrative flair to make the read more engaging.
+<!-- /CHAPTER:06-cutover-parallel-run-and-operational-readiness -->
