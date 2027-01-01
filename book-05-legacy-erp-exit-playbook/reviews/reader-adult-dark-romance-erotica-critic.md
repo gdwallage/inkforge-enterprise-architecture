@@ -8,20 +8,22 @@ title: Adult / Dark Romance & Erotica Critic — Replacing Legacy ERP Without Br
   the Organisation
 book_id: book-05-legacy-erp-exit-playbook
 status: open
-score: 7.0
+score: 7.2
 chapter_scores:
   02-information-architecture-first-separating-natura: 7.5
   03-identity-is-not-an-afterthought-mandating-gov-uk: 6.5
+  04-managing-systems-integrators-when-incentives-div: 7.5
 chapters_reviewed:
 - 02-information-architecture-first-separating-natura
 - 03-identity-is-not-an-afterthought-mandating-gov-uk
-updated_at: '2027-01-01T05:55:18.015835+00:00'
-chapter_path: enterprise-architecture/book-05-legacy-erp-exit-playbook/chapters/03-identity-is-not-an-afterthought-mandating-gov-uk.md
+- 04-managing-systems-integrators-when-incentives-div
+updated_at: '2027-01-01T07:15:27.591755+00:00'
+chapter_path: enterprise-architecture/book-05-legacy-erp-exit-playbook/chapters/04-managing-systems-integrators-when-incentives-div.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** Replacing Legacy ERP Without Breaking the Organisation (`book-05-legacy-erp-exit-playbook`)
-**Overall Book Score:** **7.0 / 10** (2 chapter(s) reviewed)
+**Overall Book Score:** **7.2 / 10** (3 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -81,3 +83,29 @@ The characters are well-defined and believable, especially given the context of 
 
 The chapter provides a solid foundation for the narrative, but it can be improved by adding more emotional depth and engaging the reader more directly. The technical sections could benefit from more narrative flourishes to keep the reader interested. Overall, it is a strong chapter but could be more compelling.
 <!-- /CHAPTER:03-identity-is-not-an-afterthought-mandating-gov-uk -->
+
+<!-- CHAPTER:04-managing-systems-integrators-when-incentives-div -->
+### Managing Systems Integrators When Incentives Diverge (`04-managing-systems-integrators-when-incentives-div`)
+*Score:* **7.5/10** · *Updated:* 2027-01-01 07:15 UTC
+
+**Score: 7.5/10**
+
+### 1. What Hooked You
+The opening paragraph effectively sets the stage by highlighting the high-stakes nature of enterprise software replacements and the potential misalignment of incentives. The use of specific examples like transitioning from Oracle EBS to SHARP in UK government shared services provides a relatable context and immediately draws the reader in.
+
+### 2. Where Tension Dipped or Felt Artificial/AI-Written
+- **Paragraph 3**: The shift from describing the challenge to introducing the solution (setting clear expectations) feels somewhat artificial. It could be smoother if the narrative flows more naturally from the challenge to the solution. Consider a transition sentence that bridges these two ideas.
+- **Paragraph 7**: The section on leveraging independent oversight feels a bit out of place. While the concept is valid, it introduces a new idea that might have been better integrated earlier in the chapter.
+
+### 3. Character & UK Voice Authenticity
+- **Voice**: The text reads well in a professional, British context. The use of terms like "CIO," "ERP," and "KPI" is appropriate and authentic.
+- **Authenticity**: The dialogue and interactions between characters are not explicitly detailed, but the descriptions of roles and responsibilities are realistic and believable.
+
+### 4. Specific Line/Scene Suggestions
+- **Paragraph 3**: "These projects are not just about upgrading technology; they represent fundamental shifts in how organisations operate." This sentence is strong but could benefit from a more vivid example or anecdote to illustrate the point.
+- **Paragraph 5**: "For example, when an integrator proposes a customised solution tailored to meet specific business requirements, it can lead to higher costs and longer implementation times." This could be expanded with a real-world scenario or a hypothetical case study to make it more engaging.
+- **Paragraph 7**: "Independent oversight provides an unbiased perspective on project performance and helps maintain objectivity among internal stakeholders." This could be more compelling if it included a specific example or a real-world instance where independent oversight made a significant difference.
+
+### 5. End with an Explicit Numeric Rating
+**Score: 7.5/10**
+<!-- /CHAPTER:04-managing-systems-integrators-when-incentives-div -->
