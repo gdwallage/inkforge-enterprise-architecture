@@ -15,19 +15,21 @@ chapter_scores:
   04-managing-systems-integrators-when-incentives-div: 7.5
   05-pragmatic-principle-conformance-vs-benefit-reali: 6.5
   06-cutover-parallel-run-and-operational-readiness: 8.5
+  07-post-go-live-debt-servicing-shared-service-charg: 7.5
 chapters_reviewed:
 - 01-why-legacy-erp-programmes-slip-by-years
 - 02-information-architecture-first-separating-natura
 - 04-managing-systems-integrators-when-incentives-div
 - 05-pragmatic-principle-conformance-vs-benefit-reali
 - 06-cutover-parallel-run-and-operational-readiness
-updated_at: '2027-01-01T07:40:34.410061+00:00'
-chapter_path: enterprise-architecture/book-05-legacy-erp-exit-playbook/chapters/06-cutover-parallel-run-and-operational-readiness.md
+- 07-post-go-live-debt-servicing-shared-service-charg
+updated_at: '2027-01-01T07:47:35.796830+00:00'
+chapter_path: enterprise-architecture/book-05-legacy-erp-exit-playbook/chapters/07-post-go-live-debt-servicing-shared-service-charg.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** Replacing Legacy ERP Without Breaking the Organisation (`book-05-legacy-erp-exit-playbook`)
-**Overall Book Score:** **7.7 / 10** (5 chapter(s) reviewed)
+**Overall Book Score:** **7.7 / 10** (6 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -185,3 +187,71 @@ The characters in this chapter are well-defined, especially in their roles and r
 - The chapter feels very procedural and might benefit from a few more anecdotes or personal stories to break up the factual narrative and make it more engaging.
 - Consider adding more context around the challenges faced by employees during the transition, such as the need for cross-training and mindset shifts, to add depth and realism.
 <!-- /CHAPTER:06-cutover-parallel-run-and-operational-readiness -->
+
+<!-- CHAPTER:07-post-go-live-debt-servicing-shared-service-charg -->
+### Post-Go-Live Debt Servicing & Shared-Service Charging Models (`07-post-go-live-debt-servicing-shared-service-charg`)
+*Score:* **7.5/10** · *Updated:* 2027-01-01 07:47 UTC
+
+### Reader Simulation Feedback for Chapter (Post-Go-Live Debt Servicing & Shared-Service Charging Models)
+
+#### Overall Experience
+The chapter introduces several important topics related to post-go-live ERP systems, particularly focusing on debt servicing and shared-service charging models. The writing is generally clear and maintains a good pace, with a few notable moments where the reader could have leaned in further.
+
+**Score: 7.5/10**
+
+---
+
+### 1. What Hooked You
+- The introduction of the chapter on post-go-live debt servicing was well-executed, setting up the critical importance of accurate debt management within the new ERP system.
+- The shared-charge service model section provided a practical breakdown of key considerations and solutions, making it easy for readers to understand the complexities involved.
+- The concluding remarks about continuous improvement and the importance of KPIs were compelling, providing a clear roadmap for future work.
+
+**Example:**
+- "The post-go-live phase in an ERP system is critical, and ensuring that the new system accurately manages debt servicing is paramount. This involves robust data migration, accurate configuration of debt management modules, and seamless integration with finance and legal teams to enforce regulatory compliance."
+
+---
+
+### 2. Where Tension Dipped or Felt Artificial/ AI-Written
+- The chapter maintains a solid pace overall, but there are a few moments where tension could be heightened. For instance, the regulatory compliance section could benefit from more concrete examples or case studies to illustrate the importance of compliance tools and risk assessments.
+- The dialogue within the chapter feels somewhat stilted and lacks the natural flow one might expect in a real-world scenario. While the information is accurate, the language sometimes feels formal and less conversational.
+
+**Example:**
+- "To stay compliant, it is essential to invest in advanced analytics and monitoring tools capable of detecting anomalies indicative of non-compliance."
+
+---
+
+### 3. Character & UK Voice Authenticity
+- The chapter is written in a clear, authoritative style that aligns well with the target audience of Enterprise Architects, CIOs, and CTOs. The language is formal and precise, which is appropriate for the content.
+- The overall tone and voice are consistent with the British Executive Nonfiction genre, which is clean and professional. The writer uses idiomatic expressions and colloquialisms appropriately, making it feel natural to a UK audience.
+
+**Example:**
+- "Ensuring robust data migration from legacy systems is crucial to maintaining accuracy and integrity in the new ERP system."
+
+---
+
+### 4. Specific Line/Scene Suggestions
+- The chapter could benefit from more vivid examples and case studies to illustrate the challenges and solutions. For instance, a section on a real-world example where a shared-service charging model had to be adjusted in response to a regulatory change could add depth and credibility.
+- In the shared-service charging models section, a brief example of how a hybrid approach (fixed charges for infrastructure + variable charges for specific services) was implemented and the outcomes could help readers grasp the concept better.
+
+**Example:**
+- "Consider the case of XYZ Corp, which implemented a hybrid approach with fixed charges for infrastructure support and variable charges for specific services. This model allowed them to strike a balance between fairness and operational efficiency, reducing disputes and fostering a culture of responsibility."
+
+---
+
+### 5. Final Rating
+The chapter provides a solid overview of post-go-live debt servicing and shared-service charging models, with accurate information and a clear structure. However, there is room for improvement in terms of tension and authenticity, particularly in the dialogue and real-world examples.
+
+**Final Score: 7.5/10**
+
+---
+
+### Specific Feedback Points
+- **Dialogue**: Consider adding more conversational elements to the dialogue, such as character thoughts, reactions, and interactions. This can make the text feel more natural and engaging.
+- **Real-World Examples**: Include more detailed case studies or examples to illustrate the challenges and solutions. This can help readers understand the practical implications of the information.
+- **Tension**: Introduce more tension or challenges within the chapter, such as regulatory changes or unexpected issues that arise during the implementation phase. This can make the content feel more realistic and engaging.
+
+---
+
+### Summary
+The chapter is well-written and provides valuable insights into post-go-live ERP systems. With a few adjustments in terms of dialogue authenticity and real-world examples, it can be even more compelling and engaging for the target audience.
+<!-- /CHAPTER:07-post-go-live-debt-servicing-shared-service-charg -->
