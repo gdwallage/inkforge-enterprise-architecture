@@ -13,17 +13,19 @@ chapter_scores:
   02-information-architecture-first-separating-natura: 7.8
   05-pragmatic-principle-conformance-vs-benefit-reali: 3.5
   06-cutover-parallel-run-and-operational-readiness: 7.5
+  07-post-go-live-debt-servicing-shared-service-charg: 6.5
 chapters_reviewed:
 - 02-information-architecture-first-separating-natura
 - 05-pragmatic-principle-conformance-vs-benefit-reali
 - 06-cutover-parallel-run-and-operational-readiness
-updated_at: '2027-01-01T07:35:53.657888+00:00'
-chapter_path: enterprise-architecture/book-05-legacy-erp-exit-playbook/chapters/06-cutover-parallel-run-and-operational-readiness.md
+- 07-post-go-live-debt-servicing-shared-service-charg
+updated_at: '2027-01-01T07:42:43.266320+00:00'
+chapter_path: enterprise-architecture/book-05-legacy-erp-exit-playbook/chapters/07-post-go-live-debt-servicing-shared-service-charg.md
 ---
 
 # Reader Review: Dark Comedy & Character-Driven Fiction Reader
 **Book:** Replacing Legacy ERP Without Breaking the Organisation (`book-05-legacy-erp-exit-playbook`)
-**Overall Book Score:** **6.3 / 10** (3 chapter(s) reviewed)
+**Overall Book Score:** **6.3 / 10** (4 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -116,3 +118,37 @@ The characters are well-defined and believable, especially the team members who 
 
 This chapter effectively sets up the cutover and operational readiness phases, providing a solid foundation for the reader to understand the complexities involved. However, the tension and authenticity could be enhanced by incorporating more character-driven moments and human touches. The technical details are well-covered, but they might benefit from a bit more narrative flair to make the read more engaging.
 <!-- /CHAPTER:06-cutover-parallel-run-and-operational-readiness -->
+
+<!-- CHAPTER:07-post-go-live-debt-servicing-shared-service-charg -->
+### Post-Go-Live Debt Servicing & Shared-Service Charging Models (`07-post-go-live-debt-servicing-shared-service-charg`)
+*Score:* **6.5/10** · *Updated:* 2027-01-01 07:42 UTC
+
+**Score: 6.5/10**
+
+### (1) What hooked you
+
+The introduction to debt servicing and shared-service charging models provided clear, actionable insights that kept me engaged. The focus on key factors such as data migration, regulatory compliance, and cost allocation accuracy kept the narrative compelling and relevant to the enterprise architecture context. The use of real-world examples and best practices made the content both relatable and informative.
+
+### (2) Where tension dipped or felt artificial/AI-written
+
+The tension in the chapter dipped slightly in the "Data Integrity and Validation" section. While the points about data cleansing and validation checks are valid, the flow could have been more engaging. The text feels a bit dense and could benefit from more varied examples or case studies to keep the reader interested.
+
+### (3) Character & UK voice authenticity
+
+The character voice was authentic and resonated with the professional, authoritative tone of an Enterprise Architect. The use of phrases like "CIO," "COO," and "ERP" was appropriate and maintained the UK executive nonfiction style. The references to regulatory compliance and financial management were spot on, fitting the UK government and financial services setting.
+
+### (4) Specific line/scene suggestions
+
+- **Introduction to Debt Servicing:**
+  - "Ensuring robust data migration from legacy systems... [could be] reinforced with an example of a common challenge faced by companies transitioning from legacy systems to ERP."
+  
+- **Shared-Service Charging Models:**
+  - "Developing detailed reporting mechanisms... [could be] illustrated with a diagram or a quick example of how a typical dashboard might look, showing different cost allocation metrics."
+  
+- **Data Integrity and Validation:**
+  - "Regular stress testing using simulated scenarios... [could be] complemented with a real-world example of a company that encountered such issues and how they were resolved."
+
+### (5) Explicit numeric rating
+
+**Score: 6.5/10**
+<!-- /CHAPTER:07-post-go-live-debt-servicing-shared-service-charg -->
