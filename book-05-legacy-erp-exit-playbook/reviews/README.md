@@ -1,6 +1,6 @@
 # Reviews & Editorial Scorecard — Replacing Legacy ERP Without Breaking the Organisation
 
-- **Average Reader Score:** **7.1 / 10**
+- **Average Reader Score:** **7.0 / 10**
 - **Total Open Editor Actions:** **0**
 
 ## Reader Reviews & Scores
@@ -8,7 +8,7 @@
 | :--- | :--- | :---: | :---: |
 | [Crime Thriller & Suburban Noir Fan](./reader-crime-thriller-suburban-noir-fan.md) | open | 6 | **6.9/10** |
 | [Dark Comedy & Character-Driven Fiction Reader](./reader-dark-comedy-character-driven-fiction-reader.md) | open | 5 | **6.0/10** |
-| [Adult / Dark Romance & Erotica Critic](./reader-adult-dark-romance-erotica-critic.md) | open | 6 | **7.2/10** |
+| [Adult / Dark Romance & Erotica Critic](./reader-adult-dark-romance-erotica-critic.md) | open | 7 | **7.1/10** |
 | [UK West Midlands Authenticity Beta Reader](./reader-uk-west-midlands-authenticity-beta-reader.md) | open | 5 | **7.5/10** |
 | [Commercial Fiction Commissioning Editor](./reader-commercial-fiction-commissioning-editor.md) | open | 6 | **7.7/10** |
 
