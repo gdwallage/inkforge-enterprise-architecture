@@ -8,26 +8,28 @@ title: Adult / Dark Romance & Erotica Critic — Replacing Legacy ERP Without Br
   the Organisation
 book_id: book-05-legacy-erp-exit-playbook
 status: open
-score: 7.3
+score: 7.2
 chapter_scores:
   02-information-architecture-first-separating-natura: 7.5
   03-identity-is-not-an-afterthought-mandating-gov-uk: 6.5
   04-managing-systems-integrators-when-incentives-div: 7.5
   05-pragmatic-principle-conformance-vs-benefit-reali: 7.5
   06-cutover-parallel-run-and-operational-readiness: 7.5
+  07-post-go-live-debt-servicing-shared-service-charg: 6.5
 chapters_reviewed:
 - 02-information-architecture-first-separating-natura
 - 03-identity-is-not-an-afterthought-mandating-gov-uk
 - 04-managing-systems-integrators-when-incentives-div
 - 05-pragmatic-principle-conformance-vs-benefit-reali
 - 06-cutover-parallel-run-and-operational-readiness
-updated_at: '2027-01-01T07:37:34.183759+00:00'
-chapter_path: enterprise-architecture/book-05-legacy-erp-exit-playbook/chapters/06-cutover-parallel-run-and-operational-readiness.md
+- 07-post-go-live-debt-servicing-shared-service-charg
+updated_at: '2027-01-01T07:44:02.284519+00:00'
+chapter_path: enterprise-architecture/book-05-legacy-erp-exit-playbook/chapters/07-post-go-live-debt-servicing-shared-service-charg.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** Replacing Legacy ERP Without Breaking the Organisation (`book-05-legacy-erp-exit-playbook`)
-**Overall Book Score:** **7.3 / 10** (5 chapter(s) reviewed)
+**Overall Book Score:** **7.2 / 10** (6 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -179,3 +181,28 @@ The chapter felt solid and engaging, with a clear sense of tension building as t
 
 The chapter is well-written and provides a clear and detailed overview of critical phases in a large-scale transformation program. While there are some areas where the tension could be enhanced or the language could be more engaging, the overall experience is strong and informative. The pacing is effective, and the character development is solid, making the reader feel like they are part of the team.
 <!-- /CHAPTER:06-cutover-parallel-run-and-operational-readiness -->
+
+<!-- CHAPTER:07-post-go-live-debt-servicing-shared-service-charg -->
+### Post-Go-Live Debt Servicing & Shared-Service Charging Models (`07-post-go-live-debt-servicing-shared-service-charg`)
+*Score:* **6.5/10** · *Updated:* 2027-01-01 07:44 UTC
+
+### Reader Simulation Feedback for Chapter: Introduction to Debt Servicing & Shared-Service Charging Models
+
+#### What Hooked Me:
+The chapter starts with a clear and concise introduction to the post-go-live phase, highlighting the critical tasks for CIOs and COOs. The introduction is well-paced and engaging, setting the stage for the subsequent sections. The use of specific examples and challenges (like ensuring robust data migration and accurate cost allocation) is particularly effective in grabbing the reader's attention.
+
+#### Where Tension Dipped or Felt Artificial/AI- written:
+- **Character Believability**: While the characters are introduced well, some of the dialogue feels a bit formal and academic, which might not reflect the casual, practical tone of the post-go-live environment. The characters could benefit from more natural interactions and less formal jargon.
+- **Dialogue Authenticity**: The dialogue between the characters feels somewhat stiff and doesn't capture the urgency and practicality of the post-go-live phase. The tone is more academic and less reflective of the real-world challenges faced by CIOs and COOs.
+
+#### Character & UK Voice Authenticity:
+The characters are introduced effectively and provide a clear picture of the roles and responsibilities involved in post-go-live tasks. The use of British English is appropriate and helps maintain the professional tone. However, the characters feel somewhat detached from the real-world scenarios, which might be due to the formal nature of the language used.
+
+#### Specific Line/Scene Suggestions:
+- **Introduction to Debt Servicing**: The opening paragraph could be enhanced by adding more vivid details. For example, instead of "ensure that the new enterprise resource planning (ERP) system can accurately manage debt servicing," try "make sure the new ERP system accurately tracks and manages the complex financial transactions related to debt servicing, including compliance with service level agreements (SLAs)."
+- **Shared-Service Charging Models**: Add a practical example or case study to illustrate how the cost allocation and transparency mechanisms work in a real-world scenario. For instance, "Consider a scenario where a shared services organization is responsible for managing a high-volume of transactions for several business units. By allocating costs fairly based on usage metrics and providing detailed reporting, the organization can maintain transparency and accountability."
+- **Data Integrity and Validation**: Include a brief example or a real-world scenario to demonstrate the importance of data validation. For example, "In a real-world example, a financial services company faced issues with inconsistent data causing delays in billing. By implementing thorough data validation checks, the company was able to resolve the issues and ensure accurate billing processes."
+
+#### End with an explicit numeric rating:
+**Score: 6.5/10**
+<!-- /CHAPTER:07-post-go-live-debt-servicing-shared-service-charg -->
