@@ -8,24 +8,26 @@ title: Crime Thriller & Suburban Noir Fan — Replacing Legacy ERP Without Break
   the Organisation
 book_id: book-05-legacy-erp-exit-playbook
 status: open
-score: 7.6
+score: 7.4
 chapter_scores:
   03-identity-is-not-an-afterthought-mandating-gov-uk: 7.5
   04-managing-systems-integrators-when-incentives-div: 7.8
   05-pragmatic-principle-conformance-vs-benefit-reali: 7.5
   06-cutover-parallel-run-and-operational-readiness: 7.5
+  07-post-go-live-debt-servicing-shared-service-charg: 6.5
 chapters_reviewed:
 - 03-identity-is-not-an-afterthought-mandating-gov-uk
 - 04-managing-systems-integrators-when-incentives-div
 - 05-pragmatic-principle-conformance-vs-benefit-reali
 - 06-cutover-parallel-run-and-operational-readiness
-updated_at: '2027-01-01T07:34:41.567124+00:00'
-chapter_path: enterprise-architecture/book-05-legacy-erp-exit-playbook/chapters/06-cutover-parallel-run-and-operational-readiness.md
+- 07-post-go-live-debt-servicing-shared-service-charg
+updated_at: '2027-01-01T07:41:39.991107+00:00'
+chapter_path: enterprise-architecture/book-05-legacy-erp-exit-playbook/chapters/07-post-go-live-debt-servicing-shared-service-charg.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** Replacing Legacy ERP Without Breaking the Organisation (`book-05-legacy-erp-exit-playbook`)
-**Overall Book Score:** **7.6 / 10** (4 chapter(s) reviewed)
+**Overall Book Score:** **7.4 / 10** (5 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -162,3 +164,32 @@ The characters are well-defined and fit the genre. The protagonist's experience 
 
 This chapter effectively sets up the critical phases of a legacy ERP replacement, with strong hooks and tension. The specific suggestions provided should help further enhance the narrative's impact.
 <!-- /CHAPTER:06-cutover-parallel-run-and-operational-readiness -->
+
+<!-- CHAPTER:07-post-go-live-debt-servicing-shared-service-charg -->
+### Post-Go-Live Debt Servicing & Shared-Service Charging Models (`07-post-go-live-debt-servicing-shared-service-charg`)
+*Score:* **6.5/10** · *Updated:* 2027-01-01 07:41 UTC
+
+**Score: 6.5/10**
+
+### 1. What Hooked You
+
+The introduction to the post-go-live phase in this chapter is well-structured and effectively hooks the reader. The criticality of accurately managing debt servicing and its implications for compliance and operational efficiency are compelling reasons to delve into the chapter. The introduction sets up the stakes and the urgency, which is a strong start for readers interested in enterprise architecture and financial management.
+
+### 2. Where Tension Dipped or Felt Artificial/AI-Writer
+
+The chapter introduces several key concepts and tasks, such as data migration, compliance, and cost allocation, but there is a risk of the tension feeling somewhat mechanical or formulaic. For instance, the discussion on cost allocation accuracy could benefit from more vivid examples or specific case studies to make the concepts more engaging and relatable.
+
+### 3. Character & UK Voice Authenticity
+
+The chapter is written in a clear, authoritative British voice, which feels authentic and professional. The language is crisp and concise, appropriate for a professional audience. However, there could be a slight gap between the tone and the specific context of a post-go-live phase in a shared services environment, which might not resonate as deeply with a broader audience. For a more vivid depiction, adding specific examples or anecdotes could help bridge this gap.
+
+### 4. Specific Line/Scene Suggestions
+
+- **Dialogue Authenticity Example**: "The finance team leader, Sarah, was already on her third cup of coffee when she received the initial report from the data migration team. She leaned forward, her eyes narrowing. 'What were the errors in the data?'" This adds a layer of realism and immediacy to the scene.
+
+### 5. Explicit Numeric Rating
+
+**Score: 6.5/10**
+
+This chapter provides a good foundation in post-go-live debt servicing and shared-service charging models, balancing technical detail with a compelling narrative. However, it could benefit from more engaging examples and vivid scenarios to maintain reader interest and authenticity.
+<!-- /CHAPTER:07-post-go-live-debt-servicing-shared-service-charg -->
